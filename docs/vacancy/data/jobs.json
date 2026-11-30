@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-29T20:36:48.703943+00:00",
+  "generated_at": "2026-11-30T08:31:59.644548+00:00",
   "sources_attempted": 6,
   "sources_healthy": 6,
-  "raw_jobs": 1357,
-  "matching_jobs": 74,
+  "raw_jobs": 1360,
+  "matching_jobs": 73,
   "source_status": [
     {
       "name": "Grab",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 446
+      "jobs": 444
     },
     {
       "name": "Publicis Groupe",
@@ -33,7 +33,7 @@
       "name": "NielsenIQ",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 411
+      "jobs": 416
     },
     {
       "name": "Visa",
@@ -251,15 +251,6 @@
       "source_verified": true
     },
     {
-      "id": "sr-744000150586969",
-      "title": "Assistant Marketing Manager, Mobility",
-      "company": "Grab",
-      "location": "Petaling Jaya, Malaysia",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000150586969-assistant-marketing-manager-mobility",
-      "published_at": "2026-09-21T02:19:16.540Z",
-      "source_verified": true
-    },
-    {
       "id": "sr-744000131809679",
       "title": "Associate, BD & Strategic Partnerships",
       "company": "Grab",
@@ -392,6 +383,15 @@
       "location": "Bangkok, Thailand",
       "url": "https://jobs.smartrecruiters.com/Grab/744000135167151-associate-user-growth-grabmart",
       "published_at": "2026-07-01T05:12:14.685Z",
+      "source_verified": true
+    },
+    {
+      "id": "sr-744000164222199",
+      "title": "Business Development Specialist",
+      "company": "Grab",
+      "location": "Petaling Jaya, Malaysia",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000164222199-business-development-specialist",
+      "published_at": "2026-11-30T04:12:20.332Z",
       "source_verified": true
     },
     {
@@ -698,15 +698,6 @@
       "location": "Bangkok, Thailand",
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000163629636-director-revenue-growth-management-rgm-analytics-insights",
       "published_at": "2026-11-25T08:51:30.533Z",
-      "source_verified": true
-    },
-    {
-      "id": "sr-744000156225889",
-      "title": "Panel Communication Specialist (Data Management Chinese Speaker)",
-      "company": "NielsenIQ",
-      "location": "Kuala Lumpur, Malaysia",
-      "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000156225889-panel-communication-specialist-data-management-chinese-speaker",
-      "published_at": "2026-10-19T03:34:12.933Z",
       "source_verified": true
     }
   ]
