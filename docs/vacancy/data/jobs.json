@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-30T08:31:59.644548+00:00",
+  "generated_at": "2026-12-01T02:18:03.651930+00:00",
   "sources_attempted": 6,
   "sources_healthy": 6,
-  "raw_jobs": 1360,
+  "raw_jobs": 1359,
   "matching_jobs": 73,
   "source_status": [
     {
       "name": "Grab",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 444
+      "jobs": 442
     },
     {
       "name": "Publicis Groupe",
@@ -33,7 +33,7 @@
       "name": "NielsenIQ",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 416
+      "jobs": 417
     },
     {
       "name": "Visa",
@@ -413,12 +413,12 @@
       "source_verified": true
     },
     {
-      "id": "sr-744000154367990",
+      "id": "sr-744000164262119",
       "title": "Communications Senior Manager (Product)",
       "company": "Grab",
       "location": "Singapore, Singapore",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000154367990-communications-senior-manager-product",
-      "published_at": "2026-10-08T08:04:33.177Z",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000164262119-communications-senior-manager-product",
+      "published_at": "2026-11-30T10:02:59.936Z",
       "source_verified": true
     },
     {
