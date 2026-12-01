@@ -3078,5 +3078,55 @@
     "source": "YAHOO_FINANCE_RESEARCH_ONLY",
     "recorded_at": "2026-11-27T22:14:23.231112+00:00",
     "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "ACES",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-01T00:00:00+00:00",
+    "signal_close": 362.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-01T04:02:58.409187+00:00",
+    "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "SCMA",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-01T00:00:00+00:00",
+    "signal_close": 146.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-01T04:02:58.409210+00:00",
+    "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "ADRO",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-01T00:00:00+00:00",
+    "signal_close": 2570.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-01T04:02:58.409219+00:00",
+    "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "MBMA",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-01T00:00:00+00:00",
+    "signal_close": 378.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-01T04:02:58.409226+00:00",
+    "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "ARTO",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-01T00:00:00+00:00",
+    "signal_close": 585.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-01T04:02:58.409233+00:00",
+    "outcome": "PENDING"
   }
 ]
