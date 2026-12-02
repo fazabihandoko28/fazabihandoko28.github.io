@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-01T02:18:03.651930+00:00",
+  "generated_at": "2026-12-02T02:44:55.575669+00:00",
   "sources_attempted": 6,
   "sources_healthy": 6,
-  "raw_jobs": 1359,
-  "matching_jobs": 73,
+  "raw_jobs": 1349,
+  "matching_jobs": 71,
   "source_status": [
     {
       "name": "Grab",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 442
+      "jobs": 439
     },
     {
       "name": "Publicis Groupe",
@@ -33,7 +33,7 @@
       "name": "NielsenIQ",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 417
+      "jobs": 410
     },
     {
       "name": "Visa",
@@ -116,15 +116,6 @@
       "source_verified": true
     },
     {
-      "id": "sr-744000163404017",
-      "title": "Internship in Communication & Media",
-      "company": "Bosch Group",
-      "location": "Petaling Jaya, Malaysia",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163404017-internship-in-communication-media",
-      "published_at": "2026-11-24T08:35:14.803Z",
-      "source_verified": true
-    },
-    {
       "id": "sr-744000163602459",
       "title": "[BDO] Internal Communication & Admin Intern",
       "company": "Bosch Group",
@@ -185,15 +176,6 @@
       "location": "Marikina City, Philippines",
       "url": "https://jobs.smartrecruiters.com/Grab/744000156513931-assistant-manager-driver-acquisition-strategy",
       "published_at": "2026-10-20T09:51:35.607Z",
-      "source_verified": true
-    },
-    {
-      "id": "sr-744000154048609",
-      "title": "Assistant Manager, GMS and Campaign - Food",
-      "company": "Grab",
-      "location": "Bangkok, Thailand",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000154048609-assistant-manager-gms-and-campaign-food",
-      "published_at": "2026-10-07T09:13:21.883Z",
       "source_verified": true
     },
     {
@@ -386,12 +368,12 @@
       "source_verified": true
     },
     {
-      "id": "sr-744000164222199",
+      "id": "sr-744000164469740",
       "title": "Business Development Specialist",
       "company": "Grab",
       "location": "Petaling Jaya, Malaysia",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000164222199-business-development-specialist",
-      "published_at": "2026-11-30T04:12:20.332Z",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000164469740-business-development-specialist",
+      "published_at": "2026-12-01T05:53:13.826Z",
       "source_verified": true
     },
     {
