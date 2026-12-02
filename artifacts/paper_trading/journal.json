@@ -3128,5 +3128,55 @@
     "source": "YAHOO_FINANCE_RESEARCH_ONLY",
     "recorded_at": "2026-12-01T04:02:58.409233+00:00",
     "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "PGAS",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-02T00:00:00+00:00",
+    "signal_close": 1600.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-02T11:56:25.219374+00:00",
+    "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "BBCA",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-02T00:00:00+00:00",
+    "signal_close": 6175.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-02T11:56:25.219407+00:00",
+    "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "HMSP",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-02T00:00:00+00:00",
+    "signal_close": 675.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-02T11:56:25.219420+00:00",
+    "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "BREN",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-02T00:00:00+00:00",
+    "signal_close": 2930.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-02T11:56:25.219430+00:00",
+    "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "ULTJ",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-02T00:00:00+00:00",
+    "signal_close": 2010.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-02T11:56:25.219440+00:00",
+    "outcome": "PENDING"
   }
 ]
