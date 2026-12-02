@@ -1,12 +1,24 @@
 {
-  "generated_at": "2026-12-01T18:16:08.222915+00:00",
+  "generated_at": "2026-12-02T23:30:53.007330+00:00",
   "policy": "HIGH_CONFIDENCE_CAUSAL_ONLY",
   "selected_tickers": [
-    "BDMN",
-    "UNTR",
-    "GJTL",
-    "MPMX",
-    "BJTM"
+    "TMAS",
+    "SIMP",
+    "INDF",
+    "ANTM",
+    "SRTG"
   ],
-  "catalysts": []
+  "catalysts": [
+    {
+      "scope": "IHSG",
+      "direction": "POSITIVE",
+      "confidence": "HIGH",
+      "score": 7,
+      "headline": "IHSG Berbalik Menguat Setelah Sempat Tertekan di Awal Perdagangan - cwibc.co.id",
+      "source": "cwibc.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mMDVFcUFLQ2p2OUo5ZVZtaElHaVRMLTBlTTRCTDJUNUpnU0UxVFc2WlVZYXJfc1ZxMFRoV3JrZmRKQWprZXdTMTZwX1BZdDU5U0N3c3pvYy0wSzFCVXE3OThJMA?oc=5",
+      "published_at": "2026-12-02T02:50:13+00:00",
+      "note": "Likely index news catalyst based on explicit causal headline language. Hidden when causal evidence is weak."
+    }
+  ]
 }
