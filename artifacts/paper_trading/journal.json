@@ -3178,5 +3178,45 @@
     "source": "YAHOO_FINANCE_RESEARCH_ONLY",
     "recorded_at": "2026-12-02T11:56:25.219440+00:00",
     "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "GGRM",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-03T00:00:00+00:00",
+    "signal_close": 17400.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-03T16:00:01.448419+00:00",
+    "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "TPIA",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-03T00:00:00+00:00",
+    "signal_close": 1425.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-03T16:00:01.448446+00:00",
+    "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "PRDA",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-03T00:00:00+00:00",
+    "signal_close": 3350.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-03T16:00:01.448455+00:00",
+    "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "ULTJ",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-03T00:00:00+00:00",
+    "signal_close": 2000.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-03T16:00:01.448462+00:00",
+    "outcome": "PENDING"
   }
 ]
