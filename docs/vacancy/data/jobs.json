@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-02T02:44:55.575669+00:00",
+  "generated_at": "2026-12-03T07:33:03.051745+00:00",
   "sources_attempted": 6,
   "sources_healthy": 6,
-  "raw_jobs": 1349,
-  "matching_jobs": 71,
+  "raw_jobs": 1355,
+  "matching_jobs": 72,
   "source_status": [
     {
       "name": "Grab",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 439
+      "jobs": 437
     },
     {
       "name": "Publicis Groupe",
@@ -33,7 +33,7 @@
       "name": "NielsenIQ",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 410
+      "jobs": 418
     },
     {
       "name": "Visa",
@@ -59,6 +59,15 @@
       "location": "Medan, Indonesia",
       "url": "https://jobs.smartrecruiters.com/Grab/744000122667128-city-partnership-assistant-manager-medan",
       "published_at": "2026-04-24T12:06:12.866Z",
+      "source_verified": true
+    },
+    {
+      "id": "sr-744000164957479",
+      "title": "Country GrabKios Commercial Manager",
+      "company": "Grab",
+      "location": "Jakarta, Indonesia",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000164957479-country-grabkios-commercial-manager",
+      "published_at": "2026-12-03T06:11:50.586Z",
       "source_verified": true
     },
     {
@@ -89,12 +98,30 @@
       "source_verified": true
     },
     {
+      "id": "sr-744000164950319",
+      "title": "Marketing Partnership Manager",
+      "company": "Grab",
+      "location": "Jakarta, Indonesia",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000164950319-marketing-partnership-manager",
+      "published_at": "2026-12-03T04:31:24.973Z",
+      "source_verified": true
+    },
+    {
       "id": "sr-744000160861909",
       "title": "Merchant Business Growth, Assistant Manager",
       "company": "Grab",
       "location": "Jakarta, Indonesia",
       "url": "https://jobs.smartrecruiters.com/Grab/744000160861909-merchant-business-growth-assistant-manager",
       "published_at": "2026-11-10T12:19:27.548Z",
+      "source_verified": true
+    },
+    {
+      "id": "sr-744000164947209",
+      "title": "Partner Acquisition & Engagement Associate",
+      "company": "Grab",
+      "location": "Jakarta, Indonesia",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000164947209-partner-acquisition-engagement-associate",
+      "published_at": "2026-12-03T03:25:38.188Z",
       "source_verified": true
     },
     {
@@ -116,12 +143,12 @@
       "source_verified": true
     },
     {
-      "id": "sr-744000163602459",
-      "title": "[BDO] Internal Communication & Admin Intern",
+      "id": "sr-744000164947509",
+      "title": "Internship 2027, Engineering in Manufacturing (Connector Assembly), Power Solutions (HmjP/MOE1.2)",
       "company": "Bosch Group",
-      "location": "Ho Chi Minh, Vietnam",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163602459-bdo-internal-communication-admin-intern",
-      "published_at": "2026-11-25T03:09:56.409Z",
+      "location": "Rayong, Thailand",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164947509-internship-2027-engineering-in-manufacturing-connector-assembly-power-solutions-hmjp-moe1-2",
+      "published_at": "2026-12-03T03:32:54.195Z",
       "source_verified": true
     },
     {
@@ -161,15 +188,6 @@
       "source_verified": true
     },
     {
-      "id": "sr-744000152580719",
-      "title": "Assistant Manager, Commercial Operations (Deal Desk)",
-      "company": "Grab",
-      "location": "Petaling Jaya, Malaysia",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000152580719-assistant-manager-commercial-operations-deal-desk",
-      "published_at": "2026-09-30T01:52:53.102Z",
-      "source_verified": true
-    },
-    {
       "id": "sr-744000156513931",
       "title": "Assistant Manager, Driver Acquisition Strategy",
       "company": "Grab",
@@ -194,6 +212,15 @@
       "location": "Pasig City, Philippines",
       "url": "https://jobs.smartrecruiters.com/Grab/744000159814909-assistant-manager-lending-commercial",
       "published_at": "2026-11-05T09:15:09.104Z",
+      "source_verified": true
+    },
+    {
+      "id": "sr-744000164957269",
+      "title": "Assistant Manager, Marketing, GrabRentals",
+      "company": "Grab",
+      "location": "Singapore, Singapore",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000164957269-assistant-manager-marketing-grabrentals",
+      "published_at": "2026-12-03T06:08:44.092Z",
       "source_verified": true
     },
     {
@@ -242,12 +269,12 @@
       "source_verified": true
     },
     {
-      "id": "sr-744000153509469",
+      "id": "sr-744000164769759",
       "title": "Associate, Business Development",
       "company": "Grab",
       "location": "HCMC, Vietnam",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000153509469-associate-business-development",
-      "published_at": "2026-10-05T13:32:40.078Z",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000164769759-associate-business-development",
+      "published_at": "2026-12-02T10:50:49.512Z",
       "source_verified": true
     },
     {
@@ -662,24 +689,6 @@
       "location": "Ho Chi Minh City, Vietnam",
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000159032509-cs-lead-vietnam-consumer-insights-brand",
       "published_at": "2026-11-02T02:40:04.985Z",
-      "source_verified": true
-    },
-    {
-      "id": "sr-744000163631559",
-      "title": "Director, Revenue Growth Management (RGM) Analytics & Insights ",
-      "company": "NielsenIQ",
-      "location": "Kuala Lumpur, Malaysia",
-      "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000163631559-director-revenue-growth-management-rgm-analytics-insights",
-      "published_at": "2026-11-25T08:55:51.431Z",
-      "source_verified": true
-    },
-    {
-      "id": "sr-744000163629636",
-      "title": "Director, Revenue Growth Management (RGM) Analytics & Insights ",
-      "company": "NielsenIQ",
-      "location": "Bangkok, Thailand",
-      "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000163629636-director-revenue-growth-management-rgm-analytics-insights",
-      "published_at": "2026-11-25T08:51:30.533Z",
       "source_verified": true
     }
   ]
