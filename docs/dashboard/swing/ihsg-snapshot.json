@@ -1,15 +1,15 @@
 {
   "symbol": "IHSG",
   "source_symbol": "^JKSE",
-  "price": 5410.69,
-  "previous_close": 5413.14,
-  "change": -2.45,
-  "change_pct": -0.045,
-  "market_date": "2026-12-04",
-  "quote_at": "2026-12-04T00:00:00+07:00",
-  "updated_at": "2026-12-04T20:46:12.266755+07:00",
+  "price": 5413.14,
+  "previous_close": 5434.58,
+  "change": -21.45,
+  "change_pct": -0.395,
+  "market_date": "2026-12-03",
+  "quote_at": "2026-12-03T00:00:00+07:00",
+  "updated_at": "2026-12-05T01:07:08.274582+07:00",
   "quote_type": "LAST_CLOSE",
-  "market_state": "CLOSED_AFTER_HOURS",
+  "market_state": "CLOSED_WEEKEND",
   "stale": true,
   "policy": "LIVE_WHEN_OPEN_LAST_CLOSE_WHEN_CLOSED"
 }
