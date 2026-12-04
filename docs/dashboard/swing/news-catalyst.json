@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-04T02:39:30.098487+00:00",
+  "generated_at": "2026-12-04T13:44:13.053909+00:00",
   "policy": "HIGH_CONFIDENCE_CAUSAL_ONLY",
   "selected_tickers": [
-    "ANTM",
-    "MPMX",
-    "JRPT",
-    "BJTM",
-    "WOOD"
+    "ACES",
+    "AGII",
+    "WIIM",
+    "AMMN",
+    "ANTM"
   ],
   "catalysts": []
 }
