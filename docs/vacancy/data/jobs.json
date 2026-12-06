@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-06T07:40:56.326180+00:00",
+  "generated_at": "2026-12-06T20:36:25.493803+00:00",
   "sources_attempted": 6,
   "sources_healthy": 6,
-  "raw_jobs": 1356,
-  "matching_jobs": 75,
+  "raw_jobs": 1346,
+  "matching_jobs": 74,
   "source_status": [
     {
       "name": "Grab",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 430
+      "jobs": 425
     },
     {
       "name": "Publicis Groupe",
@@ -33,7 +33,7 @@
       "name": "NielsenIQ",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 426
+      "jobs": 421
     },
     {
       "name": "Visa",
@@ -68,15 +68,6 @@
       "location": "Jakarta, Indonesia",
       "url": "https://jobs.smartrecruiters.com/Grab/744000164957479-country-grabkios-commercial-manager",
       "published_at": "2026-12-03T06:11:50.586Z",
-      "source_verified": true
-    },
-    {
-      "id": "sr-744000163097839",
-      "title": "Intern [GIP] - Commercial & Business Development",
-      "company": "Grab",
-      "location": "Jakarta, Indonesia",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000163097839-intern-gip-commercial-business-development",
-      "published_at": "2026-11-22T17:15:18.308Z",
       "source_verified": true
     },
     {
