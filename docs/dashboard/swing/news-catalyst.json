@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-04T13:44:13.053909+00:00",
+  "generated_at": "2026-12-07T10:41:31.923533+00:00",
   "policy": "HIGH_CONFIDENCE_CAUSAL_ONLY",
   "selected_tickers": [
-    "ACES",
-    "AGII",
-    "WIIM",
-    "AMMN",
-    "ANTM"
+    "LPPF",
+    "JRPT",
+    "ANTM",
+    "ARCI",
+    "BDMN"
   ],
   "catalysts": []
 }
