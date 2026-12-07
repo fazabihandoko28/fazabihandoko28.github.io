@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-06T20:36:25.493803+00:00",
+  "generated_at": "2026-12-07T08:21:38.868803+00:00",
   "sources_attempted": 6,
   "sources_healthy": 6,
-  "raw_jobs": 1346,
+  "raw_jobs": 1348,
   "matching_jobs": 74,
   "source_status": [
     {
       "name": "Grab",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 425
+      "jobs": 427
     },
     {
       "name": "Publicis Groupe",
@@ -59,15 +59,6 @@
       "location": "Medan, Indonesia",
       "url": "https://jobs.smartrecruiters.com/Grab/744000122667128-city-partnership-assistant-manager-medan",
       "published_at": "2026-04-24T12:06:12.866Z",
-      "source_verified": true
-    },
-    {
-      "id": "sr-744000164957479",
-      "title": "Country GrabKios Commercial Manager",
-      "company": "Grab",
-      "location": "Jakarta, Indonesia",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000164957479-country-grabkios-commercial-manager",
-      "published_at": "2026-12-03T06:11:50.586Z",
       "source_verified": true
     },
     {
@@ -224,6 +215,15 @@
       "source_verified": true
     },
     {
+      "id": "sr-744000165599889",
+      "title": "Assistant Manager, Partner Success & Communications",
+      "company": "Grab",
+      "location": "Pasig City, Philippines",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000165599889-assistant-manager-partner-success-communications",
+      "published_at": "2026-12-07T02:06:51.703Z",
+      "source_verified": true
+    },
+    {
       "id": "sr-744000159539640",
       "title": "Assistant Marketing Manager",
       "company": "Grab",
@@ -287,21 +287,21 @@
       "source_verified": true
     },
     {
+      "id": "sr-744000165634651",
+      "title": "Associate, Business Development - eCommerce",
+      "company": "Grab",
+      "location": "Da Nang, Vietnam",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000165634651-associate-business-development-ecommerce",
+      "published_at": "2026-12-07T02:58:29.580Z",
+      "source_verified": true
+    },
+    {
       "id": "sr-744000162448536",
       "title": "Associate, Business Development - eCommerce",
       "company": "Grab",
       "location": "HCMC, Vietnam",
       "url": "https://jobs.smartrecruiters.com/Grab/744000162448536-associate-business-development-ecommerce",
       "published_at": "2026-11-19T07:25:11.276Z",
-      "source_verified": true
-    },
-    {
-      "id": "sr-744000162219359",
-      "title": "Associate, Business Development - eCommerce",
-      "company": "Grab",
-      "location": "HCMC, Vietnam",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000162219359-associate-business-development-ecommerce",
-      "published_at": "2026-11-18T04:34:21.116Z",
       "source_verified": true
     },
     {
@@ -395,12 +395,21 @@
       "source_verified": true
     },
     {
-      "id": "sr-744000164469740",
+      "id": "sr-744000165651447",
       "title": "Business Development Specialist",
       "company": "Grab",
       "location": "Petaling Jaya, Malaysia",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000164469740-business-development-specialist",
-      "published_at": "2026-12-01T05:53:13.826Z",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000165651447-business-development-specialist",
+      "published_at": "2026-12-07T03:22:08.469Z",
+      "source_verified": true
+    },
+    {
+      "id": "sr-744000165672519",
+      "title": "Commercial Lead (F&B)",
+      "company": "Grab",
+      "location": "Singapore, Singapore",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000165672519-commercial-lead-f-b",
+      "published_at": "2026-12-07T04:41:52.985Z",
       "source_verified": true
     },
     {
@@ -476,12 +485,12 @@
       "source_verified": true
     },
     {
-      "id": "sr-744000163802009",
+      "id": "sr-744000165674199",
       "title": "Intern, Talent Acquisition",
       "company": "Grab",
       "location": "Singapore, Singapore",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000163802009-intern-talent-acquisition",
-      "published_at": "2026-11-26T02:54:57.912Z",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000165674199-intern-talent-acquisition",
+      "published_at": "2026-12-07T05:22:25.599Z",
       "source_verified": true
     },
     {
@@ -500,15 +509,6 @@
       "location": "Petaling Jaya, Malaysia",
       "url": "https://jobs.smartrecruiters.com/Grab/744000152892756-lead-product-marketing-manager",
       "published_at": "2026-10-01T10:20:24.710Z",
-      "source_verified": true
-    },
-    {
-      "id": "sr-744000163563459",
-      "title": "Lead, Commercial, Managed Accounts (F&B)",
-      "company": "Grab",
-      "location": "Singapore, Singapore",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000163563459-lead-commercial-managed-accounts-f-b",
-      "published_at": "2026-11-25T00:52:39.800Z",
       "source_verified": true
     },
     {
