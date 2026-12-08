@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-07T08:21:38.868803+00:00",
+  "generated_at": "2026-12-08T02:07:57.895648+00:00",
   "sources_attempted": 6,
   "sources_healthy": 6,
-  "raw_jobs": 1348,
-  "matching_jobs": 74,
+  "raw_jobs": 1355,
+  "matching_jobs": 76,
   "source_status": [
     {
       "name": "Grab",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 427
+      "jobs": 432
     },
     {
       "name": "Publicis Groupe",
@@ -33,7 +33,7 @@
       "name": "NielsenIQ",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 421
+      "jobs": 423
     },
     {
       "name": "Visa",
@@ -53,6 +53,15 @@
       "source_verified": true
     },
     {
+      "id": "sr-744000165695350",
+      "title": "Associate, GrabMart Merchant Marketing",
+      "company": "Grab",
+      "location": "Jakarta, Indonesia",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000165695350-associate-grabmart-merchant-marketing",
+      "published_at": "2026-12-07T08:51:04.524Z",
+      "source_verified": true
+    },
+    {
       "id": "sr-744000122667128",
       "title": "City Partnership Assistant Manager Medan",
       "company": "Grab",
@@ -68,15 +77,6 @@
       "location": "Jakarta, Indonesia",
       "url": "https://jobs.smartrecruiters.com/Grab/744000163097879-intern-gip-creative-marketing-campaign-communications",
       "published_at": "2026-11-22T17:19:16.000Z",
-      "source_verified": true
-    },
-    {
-      "id": "sr-744000165197891",
-      "title": "Intern [GIP] - Marketing (Batam)",
-      "company": "Grab",
-      "location": "Batam, Indonesia",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000165197891-intern-gip-marketing-batam",
-      "published_at": "2026-12-04T09:55:17.354Z",
       "source_verified": true
     },
     {
@@ -140,6 +140,15 @@
       "location": "Rayong, Thailand",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164947509-internship-2027-engineering-in-manufacturing-connector-assembly-power-solutions-hmjp-moe1-2",
       "published_at": "2026-12-03T03:32:54.195Z",
+      "source_verified": true
+    },
+    {
+      "id": "sr-744000165727623",
+      "title": "Office of Executive Management (OFE) & Business Development",
+      "company": "Bosch Group",
+      "location": "Petaling Jaya, Malaysia",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165727623-office-of-executive-management-ofe-business-development",
+      "published_at": "2026-12-07T11:11:02.772Z",
       "source_verified": true
     },
     {
@@ -404,12 +413,12 @@
       "source_verified": true
     },
     {
-      "id": "sr-744000165672519",
+      "id": "sr-744000165868573",
       "title": "Commercial Lead (F&B)",
       "company": "Grab",
       "location": "Singapore, Singapore",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000165672519-commercial-lead-f-b",
-      "published_at": "2026-12-07T04:41:52.985Z",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000165868573-commercial-lead-f-b",
+      "published_at": "2026-12-08T01:09:48.218Z",
       "source_verified": true
     },
     {
@@ -563,6 +572,15 @@
       "location": "Singapore, Singapore",
       "url": "https://jobs.smartrecruiters.com/Grab/744000153419129-merchant-growth-manager-emerging",
       "published_at": "2026-10-05T07:28:33.484Z",
+      "source_verified": true
+    },
+    {
+      "id": "sr-744000165696499",
+      "title": "Merchant Growth Manager, Scaled",
+      "company": "Grab",
+      "location": "Singapore, Singapore",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000165696499-merchant-growth-manager-scaled",
+      "published_at": "2026-12-07T08:54:33.661Z",
       "source_verified": true
     },
     {
