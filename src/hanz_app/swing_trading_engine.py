@@ -445,7 +445,31 @@ IDX_HOLIDAYS_2026 = {
     "2026-12-31": "IDX Trading Holiday",
 }
 
-IDX_HOLIDAYS = dict(IDX_HOLIDAYS_2026)
+# BEI Peng-00169/BEI.POP/09-2026, with label adjustment Peng-00171/BEI.POP/09-2026.
+IDX_HOLIDAYS_2027 = {
+    "2027-01-01": "New Year's Day",
+    "2027-01-05": "Isra Mikraj",
+    "2027-02-05": "Chinese New Year Collective Leave",
+    "2027-03-08": "Nyepi",
+    "2027-03-09": "Eid al-Fitr Collective Leave",
+    "2027-03-10": "Eid al-Fitr",
+    "2027-03-11": "Eid al-Fitr",
+    "2027-03-12": "Eid al-Fitr Collective Leave",
+    "2027-03-15": "Eid al-Fitr Collective Leave",
+    "2027-03-25": "Good Friday Collective Leave",
+    "2027-03-26": "Good Friday",
+    "2027-05-06": "Ascension Day",
+    "2027-05-17": "Eid al-Adha",
+    "2027-05-18": "Eid al-Adha Collective Leave",
+    "2027-05-19": "Vesak Collective Leave",
+    "2027-05-20": "Vesak Day",
+    "2027-06-01": "Pancasila Day",
+    "2027-08-17": "Independence Day",
+    "2027-12-24": "Christmas Collective Leave",
+    "2027-12-31": "IDX Trading Holiday",
+}
+IDX_CALENDAR_YEARS = {2026, 2027}
+IDX_HOLIDAYS = {**IDX_HOLIDAYS_2026, **IDX_HOLIDAYS_2027}
 
 try:
     extra_holidays = json.loads(
@@ -477,10 +501,8 @@ def idx_trading_day(date_obj):
     if key in IDX_HOLIDAYS:
         return False, IDX_HOLIDAYS[key]
 
-    # Fail-safe: the embedded official calendar is verified for 2026.
-    # For another year, require explicit holiday data rather than
-    # pretending every weekday is a trading day.
-    if date_obj.year != 2026:
+    # Require a published calendar for that year before permitting trading days.
+    if date_obj.year not in IDX_CALENDAR_YEARS:
         return False, "IDX calendar year not verified"
 
     return True, "Trading Day"

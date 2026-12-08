@@ -11,6 +11,7 @@ const source=html.slice(start,end);
 function guards({iso="2026-10-20",year="2026",minutes=1350,trading=true,previous="2026-10-19"}={}){
   const context={
     idxStatusNow:()=>({parts:{iso,year,minutes}}),
+    idxCalendarVerified:y=>[2026,2027].includes(Number(y)),
     isIdxTradingIso:()=>trading,
     nearestTradingDay:()=>previous,
   };
@@ -34,8 +35,58 @@ test("weekend uses previous trading day",()=>{
   assert.equal(guards({iso:"2026-10-24",trading:false,previous:"2026-10-23"}).expectedCompletedIdxDate(),"2026-10-23");
 });
 test("unverified future calendar fails closed",()=>{
-  assert.equal(guards({year:"2027"}).expectedCompletedIdxDate(),"");
+  assert.equal(guards({year:"2028"}).expectedCompletedIdxDate(),"");
   assert.equal(guards().chartFreshnessStatus("2026-10-20",[candle("2026-10-20")],"").ok,false);
+});
+
+test("published 2027 calendar preserves the previous session across holidays and year rollover",()=>{
+  const first=html.indexOf("/* IDX / BEI CALENDAR");
+  const last=html.indexOf("function renderIdxMarketClock(){",first);
+  assert.ok(first>=0 && last>first);
+  const g={};
+  vm.runInNewContext(html.slice(first,last)+source,g);
+  assert.equal(g.isIdxTradingIso("2027-01-01"),false);
+  assert.equal(g.isIdxTradingIso("2027-01-04"),true);
+  assert.equal(g.isIdxTradingIso("2027-01-05"),false);
+  assert.equal(g.isIdxTradingIso("2027-03-15"),false);
+  assert.equal(g.isIdxTradingIso("2027-03-16"),true);
+  assert.equal(g.nearestTradingDay("2026-12-30",1),"2027-01-04");
+  assert.equal(g.nearestTradingDay("2027-01-04",-1),"2026-12-30");
+  assert.equal(g.isIdxTradingIso("2028-01-03"),false);
+  g.idxStatusNow=()=>({parts:{iso:"2027-01-04",year:"2027",minutes:905}});
+  assert.equal(g.expectedCompletedIdxDate(),"2026-12-30");
+});
+
+test("stale SETUP_READY ticker is excluded from the ranking and is named on the dashboard",async()=>{
+  const date="2026-12-08";
+  const g=guards({iso:date});
+  const base={state:"SETUP_READY",risk_validation:{canonical_rank_version:"CRV3_TEST"}};
+  const rows=[
+    {...base,ticker:"EDGE",daily_bar_at:"2026-12-03",updated_at:date,rank:99},
+    {...base,ticker:"DUE",daily_bar_at:date,updated_at:date,rank:60},
+    {...base,ticker:"MISSING",daily_bar_at:null,updated_at:date,rank:95}
+  ];
+  const nodes={};
+  Object.assign(g,{
+    supabase:{from:()=>({select:()=>({order:async()=>({data:rows})})})},
+    $:id=>nodes[id]??={}, window:{}, console:{log(){}},
+    riskObject:row=>row.risk_validation, hanzRankingScore:row=>row.rank,
+    foreignFlowInfo:()=>({label:"UNKNOWN"}), candidateStateLabel:()=>({label:"WAIT"}),
+    formatTime:()=>"", renderRanking(){}, renderSelectedCandidates(){},
+    renderOpportunities(){}, renderLiveSignalMonitor(){}
+  });
+  const eligibility=html.slice(html.indexOf("function hanzExecutionEligible(row){"),
+    html.indexOf("function buyStateLabel(row){"));
+  const watchlist=html.slice(html.indexOf("async function loadWatchlist(){"),
+    html.indexOf("function renderRanking(rows,"));
+  const barStatus=html.slice(html.indexOf("function hanzDailyBarStatus("),
+    html.indexOf("/* SHARED SWING BUY */"));
+  vm.runInNewContext(eligibility+barStatus+watchlist,g);
+  await g.loadWatchlist();
+  assert.equal(Array.from(g.window.__hanzSignalRows,row=>row.ticker).join(),"DUE");
+  assert.equal(g.window.__hanzCanonicalRejected[0].reason,"STALE_OR_UNKNOWN_DAILY_BAR");
+  assert.equal(nodes.excludedDailyBars.hidden,false);
+  assert.match(nodes.excludedDailyBars.textContent,/2 excluded.*EDGE, MISSING/);
 });
 test("mismatched, missing and empty chart bars fail closed",()=>{
   const g=guards();

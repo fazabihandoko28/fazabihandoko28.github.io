@@ -651,6 +651,7 @@ th{color:var(--muted)}
       </div>
       <small id="selectedCandidateCount" class="foreign-flow-meta">—</small>
     </div>
+    <p id="excludedDailyBars" class="foreign-flow-meta" role="status" hidden></p>
     <div id="selectedCandidateGrid" class="candidate-grid">
       <div class="empty">Waiting for HANZ candidates…</div>
     </div>
@@ -1154,7 +1155,8 @@ function hanzLegacyWaitEligible(row){
   return legacyWaitState && effectiveHanzAction(row)==="WAIT" && hanzRankingScore(row)>0;
 }
 
-function hanzCanonicalEligible(row){
+function hanzCanonicalEligible(row,expectedDate=expectedCompletedIdxDate()){
+  if(!hanzCurrentDailyBar(row,expectedDate)) return false;
   // V43: canonical ranking + strict fresh-entry exclusion gate.
   // Backend owns classification; frontend must honor explicit Top-5 exclusions.
   const r=riskObject(row);
@@ -1179,7 +1181,8 @@ function hanzCanonicalEligible(row){
   return canonicalV3 && score>0 && !hardBroken && !explicitlyExcluded && !excludedAction && targetSane;
 }
 
-function hanzCanonicalRejectReason(row){
+function hanzCanonicalRejectReason(row,expectedDate=expectedCompletedIdxDate()){
+  if(!hanzCurrentDailyBar(row,expectedDate)) return "STALE_OR_UNKNOWN_DAILY_BAR";
   const r=riskObject(row);
   const version=String(r.canonical_rank_version || "").toUpperCase();
   const action=effectiveHanzAction(row);
@@ -1766,6 +1769,8 @@ async function renderBacktest5y(ticker){
 
 
 function candidateStateLabel(row){
+  if(!hanzCurrentDailyBar(row,expectedCompletedIdxDate()))
+    return {label:"STALE / UNKNOWN DAILY BAR",cls:"state-watch"};
   const s=String(row?.state||"").toUpperCase();
   const action=effectiveHanzAction(row);
   if(["SWING_BUY","EARLY_CONFIRMED_BUY"].includes(s)) return hanzExecutionEligible(row)
@@ -2277,11 +2282,16 @@ function expectedCompletedIdxDate(){
   const market=idxStatusNow();
   const p=market.parts;
   // A future/unverified exchange calendar must never make a chart "current".
-  if(Number(p.year)!==2026) return "";
+  if(!idxCalendarVerified(p.year)) return "";
   const today=p.iso;
   return isIdxTradingIso(today) && p.minutes>16*60+15
     ? today
     : nearestTradingDay(today,-1);
+}
+
+function hanzCurrentDailyBar(row,expectedDate){
+  return /^\d{4}-\d{2}-\d{2}$/.test(expectedDate)
+    && String(row?.daily_bar_at || "").slice(0,10)===expectedDate;
 }
 
 function chartFreshnessStatus(sourceBarAt,candles,expectedDate){
@@ -2357,16 +2367,26 @@ async function loadWatchlist(){
   const {data,error}=await supabase
     .from("hanz_swing_signal_monitor")
     .select("*")
-    .in("state",interestingStates)
     .order("updated_at",{ascending:false});
   if(error) throw error;
 
-  const raw=data||[];
+  const expectedDate=expectedCompletedIdxDate();
+  const monitorRows=data||[];
+  const raw=monitorRows.filter(row=>interestingStates.includes(row.state));
+  const omitted=monitorRows
+    .filter(row=>!hanzCurrentDailyBar(row,expectedDate))
+    .map(row=>row.ticker)
+    .sort();
+  const status=$("excludedDailyBars");
+  status.hidden=Boolean(expectedDate)&&omitted.length===0;
+  status.textContent=expectedDate
+    ? `${omitted.length} excluded · stale or missing bar for ${expectedDate}: ${omitted.join(", ")}`
+    : "IDX calendar unavailable. Candidates are paused.";
 
   // V41: THE DASHBOARD IS DISPLAY-ONLY.
   // It accepts only candidates already ranked by the CRV2 opportunity engine.
   const all=raw
-    .filter(hanzCanonicalEligible)
+    .filter(row=>hanzCanonicalEligible(row,expectedDate))
     .slice()
     .sort((a,b)=>{
       const d=hanzRankingScore(b)-hanzRankingScore(a);
@@ -2375,10 +2395,10 @@ async function loadWatchlist(){
     });
 
   const rejected=raw
-    .filter(r=>!hanzCanonicalEligible(r))
+    .filter(r=>!hanzCanonicalEligible(r,expectedDate))
     .map(r=>({
       ticker:r?.ticker,
-      reason:hanzCanonicalRejectReason(r),
+      reason:hanzCanonicalRejectReason(r,expectedDate),
       rank:hanzRankingScore(r),
       version:riskObject(r)?.canonical_rank_version || null
     }));
@@ -2569,6 +2589,35 @@ const IDX_HOLIDAYS_2026 = {
   "2026-12-31":"IDX Trading Holiday"
 };
 
+// BEI Peng-00169/BEI.POP/09-2026 and adjustment Peng-00171/BEI.POP/09-2026.
+const IDX_HOLIDAYS_2027 = {
+  "2027-01-01":"New Year's Day",
+  "2027-01-05":"Isra Mikraj",
+  "2027-02-05":"Chinese New Year Collective Leave",
+  "2027-03-08":"Nyepi",
+  "2027-03-09":"Eid al-Fitr Collective Leave",
+  "2027-03-10":"Eid al-Fitr",
+  "2027-03-11":"Eid al-Fitr",
+  "2027-03-12":"Eid al-Fitr Collective Leave",
+  "2027-03-15":"Eid al-Fitr Collective Leave",
+  "2027-03-25":"Good Friday Collective Leave",
+  "2027-03-26":"Good Friday",
+  "2027-05-06":"Ascension Day",
+  "2027-05-17":"Eid al-Adha",
+  "2027-05-18":"Eid al-Adha Collective Leave",
+  "2027-05-19":"Vesak Collective Leave",
+  "2027-05-20":"Vesak Day",
+  "2027-06-01":"Pancasila Day",
+  "2027-08-17":"Independence Day",
+  "2027-12-24":"Christmas Collective Leave",
+  "2027-12-31":"IDX Trading Holiday",
+};
+const IDX_HOLIDAYS = {...IDX_HOLIDAYS_2026,...IDX_HOLIDAYS_2027};
+
+function idxCalendarVerified(year){
+  return Number(year)===2026 || Number(year)===2027;
+}
+
 function jakartaParts(date=new Date()){
   const parts=new Intl.DateTimeFormat("en-CA",{
     timeZone:"Asia/Jakarta",
@@ -2586,8 +2635,8 @@ function jakartaParts(date=new Date()){
 function idxTradingDayFromParts(p){
   const day=p.weekday;
   if(day==="Sat" || day==="Sun") return {open:false,reason:"Weekend"};
-  if(Number(p.year)!==2026) return {open:false,reason:"Calendar year unverified"};
-  if(IDX_HOLIDAYS_2026[p.iso]) return {open:false,reason:IDX_HOLIDAYS_2026[p.iso]};
+  if(!idxCalendarVerified(p.year)) return {open:false,reason:"Calendar year unverified"};
+  if(IDX_HOLIDAYS[p.iso]) return {open:false,reason:IDX_HOLIDAYS[p.iso]};
   return {open:true,reason:"Trading Day"};
 }
 
@@ -2632,9 +2681,9 @@ function weekdayForIso(iso){
 
 function isIdxTradingIso(iso){
   const y=Number(iso.slice(0,4));
-  if(y!==2026) return false;
+  if(!idxCalendarVerified(y)) return false;
   const wd=weekdayForIso(iso);
-  return wd!=="Sat" && wd!=="Sun" && !IDX_HOLIDAYS_2026[iso];
+  return wd!=="Sat" && wd!=="Sun" && !IDX_HOLIDAYS[iso];
 }
 
 function nearestTradingDay(iso,direction){
