@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-07T10:41:31.923533+00:00",
+  "generated_at": "2026-12-08T12:33:02.976444+00:00",
   "policy": "HIGH_CONFIDENCE_CAUSAL_ONLY",
   "selected_tickers": [
-    "LPPF",
-    "JRPT",
-    "ANTM",
-    "ARCI",
-    "BDMN"
+    "BIRD",
+    "GGRM",
+    "HMSP",
+    "ICBP",
+    "TBIG"
   ],
   "catalysts": []
 }
