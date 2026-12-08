@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-08T02:07:57.895648+00:00",
+  "generated_at": "2026-12-08T18:36:36.762829+00:00",
   "sources_attempted": 6,
   "sources_healthy": 6,
-  "raw_jobs": 1355,
-  "matching_jobs": 76,
+  "raw_jobs": 1344,
+  "matching_jobs": 75,
   "source_status": [
     {
       "name": "Grab",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 432
+      "jobs": 422
     },
     {
       "name": "Publicis Groupe",
@@ -33,7 +33,7 @@
       "name": "NielsenIQ",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 423
+      "jobs": 422
     },
     {
       "name": "Visa",
@@ -43,15 +43,6 @@
     }
   ],
   "jobs": [
-    {
-      "id": "sr-744000163135429",
-      "title": "Assistant Manager, CRM",
-      "company": "Grab",
-      "location": "Jakarta, Indonesia",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000163135429-assistant-manager-crm",
-      "published_at": "2026-11-23T03:07:21.006Z",
-      "source_verified": true
-    },
     {
       "id": "sr-744000165695350",
       "title": "Associate, GrabMart Merchant Marketing",
@@ -143,6 +134,15 @@
       "source_verified": true
     },
     {
+      "id": "sr-744000165929561",
+      "title": "Internship 2027, Marketing (DCEA/MKT)",
+      "company": "Bosch Group",
+      "location": "Amata City Rayong Industrial Estate, Thailand",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165929561-internship-2027-marketing-dcea-mkt",
+      "published_at": "2026-12-08T08:51:53.098Z",
+      "source_verified": true
+    },
+    {
       "id": "sr-744000165727623",
       "title": "Office of Executive Management (OFE) & Business Development",
       "company": "Bosch Group",
@@ -176,15 +176,6 @@
       "location": "Petaling Jaya, Malaysia",
       "url": "https://jobs.smartrecruiters.com/Grab/744000163416089-assistant-manager-business-development-partnership",
       "published_at": "2026-11-24T09:36:01.042Z",
-      "source_verified": true
-    },
-    {
-      "id": "sr-744000152374800",
-      "title": "Assistant Manager, CRM",
-      "company": "Grab",
-      "location": "Petaling Jaya, Malaysia",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000152374800-assistant-manager-crm",
-      "published_at": "2026-09-29T10:04:17.127Z",
       "source_verified": true
     },
     {
