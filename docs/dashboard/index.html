@@ -2404,6 +2404,13 @@ function emaArray(candles,period){
   });
 }
 
+function chartPresentation(row){
+  const decision=finalDecision(row).label;
+  const validated=decision==="BUY" && row?.entry_status==="ENTRY_ZONE";
+  const action=decision==="BUY" && !validated ? "WAIT" : decision;
+  return {label:`${action} · ${displaySignalStateLabel(row)}`,levels:validated ? row : {}};
+}
+
 function renderHanzFallbackChart(candles,row){
   const chartBox=$("hanzChart");
   const volumeBox=$("hanzVolume");
@@ -2416,10 +2423,14 @@ function renderHanzFallbackChart(candles,row){
   const ema20=emaArray(visible,20);
   const ema50=emaArray(visible,50);
 
-  const levels=[
-    Number(row.entry_low),Number(row.entry_high),
-    Number(row.stop_loss),Number(row.target_1),Number(row.target_2)
-  ].filter(Number.isFinite);
+  const levelDefs=[
+    ["ENTRY L",row.entry_low,"#9b8cff"],
+    ["ENTRY H",row.entry_high,"#9b8cff"],
+    ["STOP",row.stop_loss,"#ff6b78"],
+    ["T1",row.target_1,"#28e0a2"],
+    ["T2",row.target_2,"#20b8ff"]
+  ].filter(([,value])=>typeof value!=="boolean" && Number.isFinite(Number(value)) && Number(value)>0);
+  const levels=levelDefs.map(([,value])=>Number(value));
 
   let minP=Math.min(...visible.map(c=>c.low),...levels);
   let maxP=Math.max(...visible.map(c=>c.high),...levels);
@@ -2461,16 +2472,8 @@ function renderHanzFallbackChart(candles,row){
   svg+=`<path d="${pathFor(ema50)}" fill="none" stroke="#f1c75b" stroke-width="1.7"/>`;
 
   // HANZ levels
-  const levelDefs=[
-    ["ENTRY L",row.entry_low,"#9b8cff"],
-    ["ENTRY H",row.entry_high,"#9b8cff"],
-    ["STOP",row.stop_loss,"#ff6b78"],
-    ["T1",row.target_1,"#28e0a2"],
-    ["T2",row.target_2,"#20b8ff"]
-  ];
   levelDefs.forEach(([label,val,col])=>{
     const n=Number(val);
-    if(!Number.isFinite(n)) return;
     const yy=y(n);
     svg+=`<line x1="${pad.l}" x2="${width-pad.r}" y1="${yy}" y2="${yy}" stroke="${col}" stroke-width="1" stroke-dasharray="5 4"/>`;
     svg+=`<text x="${pad.l+4}" y="${yy-3}" fill="${col}" font-size="9" font-weight="700">${label} ${n}</text>`;
@@ -2523,19 +2526,21 @@ async function openHanzChart(ticker){
   const volumeLegend=$("chartVolumeLegend");
   const status=$("chartStatus");
   const row=currentSignalRow(ticker);
+  const presentation=chartPresentation(row);
+  const levels=presentation.levels;
 
   $("chartTicker").textContent=String(ticker || "—").toUpperCase();
   $("chartSubtitle").textContent=
-    `${displaySignalStateLabel(row)} · Completed Daily Candles · HANZ Direct Renderer`;
+    `${presentation.label} · Completed Daily Candles · HANZ Direct Renderer`;
 
   $("chartLevelChips").innerHTML=[
-    ["Current (Intraday/Last Trade)",price(row.price)],
-    ["Entry",row.entry_low!=null && row.entry_high!=null
-      ? `${price(row.entry_low)}–${price(row.entry_high)}`
+    ["Last recorded price",price(row.price)],
+    ["Entry",levels.entry_low!=null && levels.entry_high!=null
+      ? `${price(levels.entry_low)}–${price(levels.entry_high)}`
       : "—"],
-    ["Stop",price(row.stop_loss)],
-    ["T1",price(row.target_1)],
-    ["T2",price(row.target_2)]
+    ["Stop",price(levels.stop_loss)],
+    ["T1",price(levels.target_1)],
+    ["T2",price(levels.target_2)]
   ].map(([k,v])=>
     `<span class="chart-level-chip">${k}: ${safe(v)}</span>`
   ).join("");
@@ -2569,7 +2574,7 @@ async function openHanzChart(ticker){
     status.style.display="none";
 
     // No external chart-library dependency for this path.
-    renderHanzFallbackChart(candles,row);
+    renderHanzFallbackChart(candles,levels);
 
     const volStats=latestVolumeStats(candles);
     volumeLegend.innerHTML=[
@@ -2589,7 +2594,7 @@ async function openHanzChart(ticker){
     volumeLegend.style.display="flex";
 
     $("chartSubtitle").textContent=
-      `${displaySignalStateLabel(row)} · Completed Daily Candles through ${chartPayload.sourceBarAt} · EMA20 / EMA50 · Volume`;
+      `${presentation.label} · Completed Daily Candles through ${chartPayload.sourceBarAt} · EMA20 / EMA50 · Volume`;
 
   }catch(error){
     console.error("HANZ direct chart error:",error);

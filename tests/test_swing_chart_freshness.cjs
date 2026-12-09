@@ -4,6 +4,7 @@ const fs=require("node:fs");
 const path=require("node:path");
 const vm=require("node:vm");
 const html=fs.readFileSync(path.join(__dirname,"../docs/dashboard/swing/index.html"),"utf8");
+const intraday=fs.readFileSync(path.join(__dirname,"../docs/dashboard/index.html"),"utf8");
 const start=html.indexOf("function expectedCompletedIdxDate(){");
 const end=html.indexOf("async function openCandidateChart(index){",start);
 assert.ok(start>=0 && end>start,"freshness guards must exist in production HTML");
@@ -185,6 +186,26 @@ test("FAST status uses the last scan and market bar without claiming live Swing 
   assert.equal(nodes.fastDataStatus.textContent,"UNVERIFIED");
   assert.doesNotMatch(html,/SWING · LIVE/);
   assert.match(html,/IHSG · PRICE FRESH/);
+});
+
+test("the technical chart separates WAIT from SETUP READY and ignores empty levels",()=>{
+  const excerpt=(a,b)=>intraday.slice(intraday.indexOf(a),intraday.indexOf(b,intraday.indexOf(a)+a.length));
+  const elements={};
+  const ctx={volatilityInfo:()=>({status:"NORMAL"}),
+    $:id=>elements[id]??={},safe:String,
+    emaArray:rows=>rows.map(row=>row.close),smaVolumePoints:()=>[]};
+  vm.runInNewContext(excerpt("function displaySignalStateLabel(","function signalStateRank(")+
+    excerpt("function signalStateLabel(","function finalDecisionRank(")+
+    excerpt("function chartPresentation(","async function openHanzChart("),ctx);
+  const row={state:"SETUP_READY",risk_gate:"BLOCKED",entry_status:"UNVALIDATED_LEVELS",
+    entry_low:1350,entry_high:1360,stop_loss:1295};
+  const chart=ctx.chartPresentation(row);
+  assert.equal(chart.label,"WAIT · SETUP READY");
+  assert.deepEqual(Object.keys(chart.levels),[]);
+  const candles=[{time:"2026-12-08",open:1330,high:1350,low:1300,close:1350,volume:655500}];
+  ctx.renderHanzFallbackChart(candles,{entry_low:null,entry_high:null,stop_loss:null,target_1:null,target_2:null});
+  assert.doesNotMatch(elements.hanzChart.innerHTML,/(ENTRY L|ENTRY H|STOP|T1|T2) 0<\/text>/);
+  assert.match(elements.hanzChart.innerHTML,/>1297<\/text>/);
 });
 
 
