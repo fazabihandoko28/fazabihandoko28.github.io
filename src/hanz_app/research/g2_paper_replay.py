@@ -18,6 +18,7 @@ from hanz_app.swing_trading_engine import (
 
 
 PLAN = "hanz_g2_paper_plan"
+ENTRY = "hanz_g2_paper_entry"
 RESULT = "hanz_g2_paper_result"
 SESSION_OPEN = time(9)
 SESSION_COMPLETE = time(16, 15)
@@ -97,30 +98,65 @@ def bar_price(candles, session, field):
         return None
 
 
-def evaluate_plan(plan, charts, *, now):
-    exit_day = date.fromisoformat(plan["exit_session"])
-    completed_at = datetime.combine(exit_day, SESSION_COMPLETE, JAKARTA_TZ)
-    if now <= completed_at:
+def completed_at(session):
+    return datetime.combine(date.fromisoformat(session), SESSION_COMPLETE, JAKARTA_TZ)
+
+
+def entry_observations(plan, entries, charts, *, now):
+    session = plan["entry_session"]
+    closed_at = completed_at(session)
+    if now <= closed_at:
+        return []
+    observations = []
+    for ticker in plan["tickers"]:
+        if ticker in entries:
+            continue
+        chart = charts.get(ticker) or {}
+        stamp = _parse_timestamp(chart.get("updated_at"))
+        chart_session = str(chart.get("source_bar_at") or "")[:10]
+        if not stamp or not closed_at <= stamp <= now or chart_session < session:
+            continue
+        entry = bar_price(chart.get("candles"), session, "open")
+        if entry is not None:
+            observations.append({"entry_session": session, "ticker": ticker, "open_price": entry,
+                                 "chart_session": chart_session, "chart_updated_at": stamp.isoformat()})
+    return observations
+
+
+def evaluate_plan(plan, entries, charts, *, now):
+    exit_completed = completed_at(plan["exit_session"])
+    if now <= exit_completed:
         return None
     costs = ExecutionCosts(**{key: float(plan[key]) for key in _COST_FIELDS})
     trades = []
     for ticker in plan["tickers"]:
+        locked = entries.get(ticker)
+        if not locked or locked.get("entry_session") != plan["entry_session"]:
+            return None
         chart = charts.get(ticker) or {}
         stamp = _parse_timestamp(chart.get("updated_at"))
-        if not stamp or not completed_at <= stamp <= now or str(chart.get("source_bar_at") or "")[:10] < plan["exit_session"]:
+        if not stamp or not exit_completed <= stamp <= now or str(chart.get("source_bar_at") or "")[:10] < plan["exit_session"]:
             return None
-        candles = chart.get("candles") or []
-        entry = bar_price(candles, plan["entry_session"], "open")
-        exit_price = bar_price(candles, plan["exit_session"], "close")
-        if entry is None or exit_price is None:
+        entry = float(locked["open_price"])
+        exit_price = bar_price(chart.get("candles"), plan["exit_session"], "close")
+        if not math.isfinite(entry) or entry <= 0 or exit_price is None:
             return None
         buy_outlay = entry * (1 + costs.buy_slippage_rate) * (1 + costs.buy_fee_rate)
         sell_proceeds = exit_price * (1 - costs.sell_slippage_rate) * (1 - costs.sell_fee_rate)
         trades.append({"ticker": ticker, "entry_open": entry, "exit_close": exit_price,
+                       "entry_recorded_at": locked["recorded_at"],
                        "chart_updated_at": stamp.isoformat(),
                        "gross_return_pct": round((exit_price / entry - 1) * 100, 6),
                        "net_return_pct": round((sell_proceeds / buy_outlay - 1) * 100, 6)})
     return trades
+
+
+def read_entries(session):
+    rows = supabase_request("GET", f"{ENTRY}?" + urlencode({
+        "select": "ticker,entry_session,open_price,recorded_at",
+        "entry_session": f"eq.{session}",
+    }))
+    return {row["ticker"]: row for row in rows}
 
 
 def main():
@@ -142,18 +178,32 @@ def main():
 
     pending = supabase_request("GET", f"{PLAN}?" + urlencode({
         "select": "*,hanz_g2_paper_result()", "hanz_g2_paper_result": "is.null",
-        "exit_session": f"lte.{now.astimezone(JAKARTA_TZ).date().isoformat()}", "order": "exit_session.asc",
+        "entry_session": f"lte.{now.astimezone(JAKARTA_TZ).date().isoformat()}", "order": "entry_session.asc",
     }))
     awaiting = 0
     settled = 0
+    entries_added = 0
     for plan in pending:
-        exit_day = date.fromisoformat(plan["exit_session"])
-        if now <= datetime.combine(exit_day, SESSION_COMPLETE, JAKARTA_TZ):
+        session = plan["entry_session"]
+        if now <= completed_at(session):
+            continue
+        entries = read_entries(session)
+        due = now > completed_at(plan["exit_session"])
+        if not due and all(ticker in entries for ticker in plan["tickers"]):
             continue
         charts = supabase_request("GET", "hanz_swing_chart_data?" + urlencode({
             "select": "ticker,source_bar_at,updated_at,candles", "ticker": f"in.({','.join(plan['tickers'])})",
         }))
-        trades = evaluate_plan(plan, {chart["ticker"]: chart for chart in charts}, now=now)
+        chart_by_ticker = {chart["ticker"]: chart for chart in charts}
+        observations = entry_observations(plan, entries, chart_by_ticker, now=now)
+        if observations:
+            written = supabase_request("POST", f"{ENTRY}?on_conflict=entry_session,ticker&select=ticker",
+                                       observations, "resolution=ignore-duplicates,return=representation")
+            entries_added += len(written)
+            entries = read_entries(session)
+        if not due:
+            continue
+        trades = evaluate_plan(plan, entries, chart_by_ticker, now=now)
         if trades is None:
             awaiting += 1
             continue
@@ -161,6 +211,7 @@ def main():
             "entry_session": plan["entry_session"], "evaluated_at": now.isoformat(), "trades": trades,
         }, "resolution=ignore-duplicates,return=minimal")
         settled += 1
+    print(f"G2 PAPER ENTRIES: {entries_added} new opening prices stored")
     print(f"G2 PAPER RESULTS: {settled} completed, {awaiting} awaiting complete bars")
 
 
