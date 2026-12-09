@@ -95,6 +95,8 @@ jobs:
           set -o pipefail
           python -m hanz_app.research.g2_certification_gate | tee docs/dashboard/swing/g2-certification-gates.json
           python -m json.tool docs/dashboard/swing/g2-certification-gates.json > /dev/null
+      - name: Freeze and evaluate G2 paper cohorts
+        run: python -m hanz_app.research.g2_paper_replay
       - name: Upload actual production research evidence
         if: ${{ !cancelled() }}
         uses: actions/upload-artifact@v4
