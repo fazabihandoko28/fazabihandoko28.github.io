@@ -1,6 +1,7 @@
 """G2 read-only production Top 5 research evidence. No BUY authorization."""
 from __future__ import annotations
 
+import argparse
 import json
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
@@ -9,6 +10,7 @@ from pathlib import Path
 from hanz_app.research.generate_top5_5y_backtest import _get_monitor_rows
 from hanz_app.research.g2_monitor_adapter import _parse_timestamp, _cutoff
 from hanz_app.research.g2_monitor_adapter import select_monitor_top_five
+from hanz_app.research.g2_snapshot_archive import archive_snapshot
 
 OUT = Path("docs/dashboard/swing/g2-top5-research.json")
 
@@ -197,7 +199,7 @@ def build_report(rows, *, as_of, generated_at):
     return result
 
 
-def main():
+def main(*, archive=False):
     now = datetime.now(timezone.utc)
     rows = _get_monitor_rows()  # real Supabase REST; fail closed on network/auth errors
     if not isinstance(rows, list) or not rows:
@@ -208,7 +210,11 @@ def main():
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(result, indent=2, sort_keys=True) + "\n", encoding="utf-8")
     print(json.dumps(result, sort_keys=True))
+    if archive:
+        archive_snapshot(rows, result, as_of=now.isoformat())
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--archive", action="store_true", help="Save the frozen ranking inputs from this Actions run.")
+    main(archive=parser.parse_args().archive)

@@ -3,7 +3,7 @@ name: HANZ G2 Production Top 5 Research
 on:
   # Post-IDX-close UTC sampling; stagger away from the half-hour and add a
   # second daily opportunity because GitHub scheduled events may be delayed/dropped.
-  # Both executions remain read-only and fail closed on stale market evidence.
+  # Both runs read the market monitor and append a private research snapshot.
   schedule:
     - cron: '47 11 * * 1-5'
     - cron: '17 12 * * 1-5'
@@ -36,7 +36,7 @@ jobs:
       - name: G2 selector and adapter regression
         run: python -m unittest discover -s tests -p 'test_g2_*.py' -v
       - name: Retrieve actual production monitor and select research Top 5
-        run: python -m hanz_app.research.g2_production_top5
+        run: python -m hanz_app.research.g2_production_top5 --archive
       - name: Verify evidence safety and source
         run: |
           python - <<'PY'

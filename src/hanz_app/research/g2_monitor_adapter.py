@@ -39,12 +39,12 @@ def _cutoff(as_of):
         raise ValueError("Invalid UTC cutoff") from exc
 
 
-def select_monitor_top_five(monitor_rows, *, as_of):
-    """Adapt actual monitor field names to fail-closed G2 research selection."""
+def monitor_rank_inputs(monitor_rows, *, as_of):
+    """Return the dated inputs used by the G2 selector."""
     # Reuse existing research eligibility checks; this does NOT grant BUY.
     from hanz_app.research.generate_top5_5y_backtest import _eligible, _rank
 
-    cutoff, cutoff_day = _cutoff(as_of)
+    cutoff, _ = _cutoff(as_of)
     adapted = []
     # Exclude future records before ranking and ticker deduplication.
     valid = []
@@ -82,7 +82,16 @@ def select_monitor_top_five(monitor_rows, *, as_of):
             "snapshot_date": timestamp.date().isoformat(),
             "eligible": signature[0],
             "rank_score": signature[1],
+            "source_updated_at": timestamp.isoformat(),
+            "daily_bar_at": row.get("daily_bar_at"),
         })
+    return adapted
+
+
+def select_monitor_top_five(monitor_rows, *, as_of):
+    """Adapt actual monitor field names to fail-closed G2 research selection."""
+    _, cutoff_day = _cutoff(as_of)
+    adapted = monitor_rank_inputs(monitor_rows, as_of=as_of)
     result = select_top_five(adapted, as_of=cutoff_day)
     result["source"] = "hanz_swing_signal_monitor"
     result["source_rows"] = len(adapted)
