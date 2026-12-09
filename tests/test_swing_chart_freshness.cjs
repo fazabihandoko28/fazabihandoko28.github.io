@@ -164,6 +164,29 @@ test("matching dates never certify corrupt OHLC or zero-volume latest bars",()=>
   assert.equal(g.chartFreshnessStatus("2026-10-20",[{time:"2026-10-20"}],"2026-10-20").ok,false);
 });
 
+test("FAST status uses the last scan and market bar without claiming live Swing prices",async()=>{
+  const start=html.indexOf("function renderFastCheck(");
+  const end=html.indexOf("async function loadHealth()",start);
+  const nodes={};
+  const scan="2026-12-08T12:53:40Z";
+  const bar="2026-12-07T08:42:00Z";
+  const now=Date.parse("2026-12-09T01:03:00Z");
+  const ctx={$:id=>nodes[id]??={},formatTime:stamp=>stamp,console:{warn(){}},
+    supabase:{from:()=>({select:()=>({eq:()=>({limit:async()=>({error:new Error("offline")})})})})}};
+  assert.ok(start>=0 && end>start);
+  vm.runInNewContext(html.slice(start,end),ctx);
+  ctx.renderFastCheck({data_status:"STALE",last_scan_at:scan,last_market_bar_at:bar,symbols_monitored:191},now);
+  assert.equal(nodes.fastDataStatus.textContent,"STALE · 191 scanned");
+  assert.equal(nodes.fastScanTime.textContent,scan);
+  assert.equal(nodes.fastBarTime.textContent,bar);
+  ctx.renderFastCheck({data_status:"FRESH",last_scan_at:scan,last_market_bar_at:"2026-12-10T00:00:00Z"},now);
+  assert.equal(nodes.fastDataStatus.textContent,"UNVERIFIED");
+  await ctx.loadFastCheck();
+  assert.equal(nodes.fastDataStatus.textContent,"UNVERIFIED");
+  assert.doesNotMatch(html,/SWING · LIVE/);
+  assert.match(html,/IHSG · PRICE FRESH/);
+});
+
 
 test("PMR80 trade levels fail closed even when risk flags are spoofed",()=>{
   const pmr=fs.readFileSync(path.join(__dirname,"../docs/dashboard/swing/pmr80-radar.js"),"utf8");

@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "src/hanz_app/autonomous_watchdog.py"
+      - "src/hanz_app/dashboard_fast_status.py"
       - ".github/workflows/hanz-autonomous-watchdog.yml"
   workflow_dispatch:
   schedule:
@@ -35,3 +36,10 @@ jobs:
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
           GITHUB_TOKEN: ${{ github.token }}
         run: python -m hanz_app.autonomous_watchdog
+      - name: Publish last FAST check for the dashboard
+        if: ${{ !cancelled() }}
+        env:
+          PYTHONPATH: src
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+        run: python -m hanz_app.dashboard_fast_status

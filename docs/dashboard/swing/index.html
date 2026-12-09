@@ -623,7 +623,7 @@ th{color:var(--muted)}
           <h2>HANZ Opportunity Radar</h2>
           <p>Top 5 opportunity radar stays visible; confirmed BUY is prioritized, but strong developing setups remain visible before confirmation</p>
         </div>
-        <span class="small-tag" id="swingFreshnessLabel">SWING · UNVERIFIED</span>
+        <span class="small-tag" id="idxFreshnessLabel">IHSG · UNVERIFIED</span>
       </div>
       <div id="ranking" class="ranking"></div>
     </article>
@@ -636,7 +636,9 @@ th{color:var(--muted)}
         </div>
       </div>
       <div class="status-row"><span>Main Worker</span><strong id="mainWorkerStatus">—</strong></div>
-      <div class="status-row"><span>Fast Engine</span><strong>60 sec</strong></div>
+      <div class="status-row"><span>FAST last check</span><strong id="fastDataStatus">UNVERIFIED</strong></div>
+      <div class="status-row"><span>FAST scan time</span><strong id="fastScanTime">—</strong></div>
+      <div class="status-row"><span>FAST last market bar</span><strong id="fastBarTime">—</strong></div>
       <div class="status-row"><span>Trigger</span><strong>1m</strong></div>
       <div class="status-row"><span>Confirmation</span><strong>5m</strong></div>
       <div class="status-row"><span>Auto Trailing</span><strong>Per Position</strong></div>
@@ -2758,12 +2760,41 @@ function hanzIndexObservation(){
 function hanzIndexGate(){
   const status=hanzIndexFreshness(hanzIndexObservation());
   window.__hanzIndexStatus=status;
-  const label=document.getElementById("swingFreshnessLabel");
-  if(label) label.textContent=status==="PRICE_FRESH"?"SWING · LIVE":status==="MARKET_NOT_TRADING"?"SWING · MARKET CLOSED":`SWING · ${status.replaceAll("_"," ")}`;
+  const label=document.getElementById("idxFreshnessLabel");
+  if(label) label.textContent=status==="PRICE_FRESH"?"IHSG · PRICE FRESH":status==="MARKET_NOT_TRADING"?"IHSG · MARKET CLOSED":`IHSG · ${status.replaceAll("_"," ")}`;
   return status;
 }
 
 /* HEALTH */
+function renderFastCheck(row,now=Date.now()){
+  const scanAt=Date.parse(row?.last_scan_at || "");
+  const barAt=Date.parse(row?.last_market_bar_at || "");
+  const scanKnown=Number.isFinite(scanAt) && scanAt<=now;
+  const barKnown=Number.isFinite(barAt) && barAt<=now;
+  const reportedStatus=String(row?.data_status || "");
+  const supported=["FRESH","PARTIAL","STALE"].includes(reportedStatus);
+  const status=scanKnown && supported && (reportedStatus!=="FRESH" || barKnown)
+    ? reportedStatus : "UNVERIFIED";
+  const count=row?.symbols_monitored;
+  $("fastDataStatus").textContent=scanKnown && Number.isInteger(count) && count>=0
+    ? `${status} · ${count} scanned` : status;
+  $("fastScanTime").textContent=scanKnown ? formatTime(row.last_scan_at) : "—";
+  $("fastBarTime").textContent=barKnown ? formatTime(row.last_market_bar_at) : "—";
+}
+
+async function loadFastCheck(){
+  try{
+    const {data,error}=await supabase.from("hanz_dashboard_fast_status")
+      .select("data_status,last_scan_at,last_market_bar_at,symbols_monitored")
+      .eq("id","bei-fast").limit(1);
+    if(error) throw error;
+    renderFastCheck(data?.[0]);
+  }catch(error){
+    renderFastCheck(null);
+    console.warn("FAST check evidence unavailable",error);
+  }
+}
+
 async function loadHealth(){
   await hanzLoadIndexObservation();
   const {data,error} = await supabase
@@ -3145,7 +3176,8 @@ async function loadAll(){
   try{
     await Promise.all([
       loadWatchlist(),
-      loadHealth()
+      loadHealth(),
+      loadFastCheck()
     ]);
 
     if(currentUser){
