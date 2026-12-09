@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-08T18:36:36.762829+00:00",
+  "generated_at": "2026-12-09T11:32:11.561027+00:00",
   "sources_attempted": 6,
   "sources_healthy": 6,
-  "raw_jobs": 1344,
-  "matching_jobs": 75,
+  "raw_jobs": 1342,
+  "matching_jobs": 72,
   "source_status": [
     {
       "name": "Grab",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 422
+      "jobs": 421
     },
     {
       "name": "Publicis Groupe",
@@ -33,7 +33,7 @@
       "name": "NielsenIQ",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 422
+      "jobs": 421
     },
     {
       "name": "Visa",
@@ -59,15 +59,6 @@
       "location": "Medan, Indonesia",
       "url": "https://jobs.smartrecruiters.com/Grab/744000122667128-city-partnership-assistant-manager-medan",
       "published_at": "2026-04-24T12:06:12.866Z",
-      "source_verified": true
-    },
-    {
-      "id": "sr-744000163097879",
-      "title": "Intern [GIP] - Creative Marketing, Campaign, & Communications",
-      "company": "Grab",
-      "location": "Jakarta, Indonesia",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000163097879-intern-gip-creative-marketing-campaign-communications",
-      "published_at": "2026-11-22T17:19:16.000Z",
       "source_verified": true
     },
     {
@@ -122,6 +113,15 @@
       "location": "Singapore, Singapore",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164977039-business-development-manager",
       "published_at": "2026-12-03T08:42:15.562Z",
+      "source_verified": true
+    },
+    {
+      "id": "sr-744000166154459",
+      "title": "Controlling & Commercial Operations Specialist – Bosch LegendsLab",
+      "company": "Bosch Group",
+      "location": "Taguig City, Philippines",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166154459-controlling-commercial-operations-specialist-bosch-legendslab",
+      "published_at": "2026-12-09T09:10:26.619Z",
       "source_verified": true
     },
     {
@@ -269,12 +269,12 @@
       "source_verified": true
     },
     {
-      "id": "sr-744000164769759",
+      "id": "sr-744000166117889",
       "title": "Associate, Business Development",
       "company": "Grab",
       "location": "HCMC, Vietnam",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000164769759-associate-business-development",
-      "published_at": "2026-12-02T10:50:49.512Z",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000166117889-associate-business-development",
+      "published_at": "2026-12-09T02:47:37.098Z",
       "source_verified": true
     },
     {
@@ -377,15 +377,6 @@
       "source_verified": true
     },
     {
-      "id": "sr-744000157763549",
-      "title": "Associate, Strategy & Special Project - GrabFood (Food Locker and Local Partnership)",
-      "company": "Grab",
-      "location": "Bangkok, Thailand",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000157763549-associate-strategy-special-project-grabfood-food-locker-and-local-partnership",
-      "published_at": "2026-10-26T09:56:41.575Z",
-      "source_verified": true
-    },
-    {
       "id": "sr-744000135167151",
       "title": "Associate, User Growth - GrabMart",
       "company": "Grab",
@@ -440,15 +431,6 @@
       "source_verified": true
     },
     {
-      "id": "sr-744000155956440",
-      "title": "GrabFood Marketing Associate (Other cities)",
-      "company": "Grab",
-      "location": "Bangkok, Thailand",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000155956440-grabfood-marketing-associate-other-cities",
-      "published_at": "2026-10-16T09:59:45.692Z",
-      "source_verified": true
-    },
-    {
       "id": "sr-744000162221214",
       "title": "Intern, Account Management, Merchant Growth",
       "company": "Grab",
@@ -464,15 +446,6 @@
       "location": "Singapore, Singapore",
       "url": "https://jobs.smartrecruiters.com/Grab/744000149795174-intern-commercial-enablement-sales-enablement",
       "published_at": "2026-09-16T07:57:51.253Z",
-      "source_verified": true
-    },
-    {
-      "id": "sr-744000150507729",
-      "title": "Intern, Content Creation (HungryGoWhere)",
-      "company": "Grab",
-      "location": "Singapore, Singapore",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000150507729-intern-content-creation-hungrygowhere",
-      "published_at": "2026-09-19T15:33:53.673Z",
       "source_verified": true
     },
     {
