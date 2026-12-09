@@ -1,0 +1,55 @@
+name: HANZ FAST Session Recovery
+
+on:
+  schedule:
+    - cron: "8,23,38,53 2-10 * * 1-5"
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/hanz-fast-session-recovery.yml"
+      - "src/hanz_app/research/fast_session_evidence.py"
+      - "tests/test_fast_session_evidence.py"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: hanz-fast-runtime-evidence
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PYTHONPATH: src
+      HANZ_FAST_PERIOD: "5d"
+      HANZ_IDX_HOLIDAYS: ${{ vars.HANZ_IDX_HOLIDAYS }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: python -m pip install -e .
+      - run: python -m unittest discover -s tests -p 'test_fast_session_evidence.py' -v
+      - name: Run production FAST check and verify each recent session candle
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+        run: python -m hanz_app.research.fast_session_evidence
+      - name: Publish the production FAST state to the dashboard
+        if: ${{ !cancelled() }}
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+        run: python -m hanz_app.dashboard_fast_status
+      - name: Preserve per-symbol evidence
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: fast-session-${{ github.run_id }}-${{ github.run_attempt }}
+          path: artifacts/g1/fast-session.json
+          if-no-files-found: warn
+          retention-days: 14
