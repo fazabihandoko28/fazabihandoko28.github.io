@@ -3268,5 +3268,25 @@
     "source": "YAHOO_FINANCE_RESEARCH_ONLY",
     "recorded_at": "2026-12-08T03:06:57.284320+00:00",
     "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "UNVR",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-08T00:00:00+00:00",
+    "signal_close": 1610.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-09T00:14:40.643651+00:00",
+    "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "MAPA",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-08T00:00:00+00:00",
+    "signal_close": 605.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-09T00:14:40.643676+00:00",
+    "outcome": "PENDING"
   }
 ]
