@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-08T12:33:02.976444+00:00",
+  "generated_at": "2026-12-09T13:53:24.759800+00:00",
   "policy": "HIGH_CONFIDENCE_CAUSAL_ONLY",
   "selected_tickers": [
-    "BIRD",
-    "GGRM",
-    "HMSP",
-    "ICBP",
-    "TBIG"
+    "TBIG",
+    "UNTR",
+    "AMMN",
+    "INDF",
+    "BJTM"
   ],
   "catalysts": []
 }
