@@ -47,6 +47,17 @@ class FakeEngine:
 
 
 class PMR80ExecutionGuardTests(unittest.TestCase):
+    def test_publishes_three_percent_evaluation_threshold(self):
+        engine = FakeEngine()
+        result = pmr.publish(engine)
+        self.assertEqual(result["target"], "NEXT_SESSION_HIGH>=3.0%")
+        self.assertEqual(result["validation"], {
+            "status": "EXPLORATORY_NOT_OUT_OF_SAMPLE_VALIDATED",
+            "target_pct": 3.0,
+        })
+        for row in engine.published:
+            self.assertIn("next IDX session high at least +3.0% from reference close", row["reason"])
+
     def test_spoofed_eligible_entry_zone_cannot_publish_execution_levels(self):
         engine = FakeEngine()
         result = pmr.publish(engine)

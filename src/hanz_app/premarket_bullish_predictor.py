@@ -5,18 +5,13 @@ completed daily bar.  Strict rebound criteria are exploratory, not independently
 validated. Every row is a radar candidate, never an automatic BUY signal or
 an 80% win-probability claim.
 
-Validation target for the strict rule: next IDX session trades at least +1.0%
-above the signal close.  Historical checks on the persisted HANZ chart cache:
-prior ~45-day window 83.3% (18 observations), recent ~45-day window 86.4%
-(22 observations), using Rp40B minimum 20D average traded value.
+Evaluation target: the next IDX session trades at least 3.0% above the signal
+close. The ranking rules are unchanged and still need validation at this target.
 """
 from __future__ import annotations
 
 MODEL_VERSION = "PMR80_RADAR5_V4_LIVE_2026_10_12"
-TARGET_INTRADAY_UP_PCT = 1.0
-REFERENCE_PRIOR_HIT_RATE_PCT = 83.3
-REFERENCE_RECENT_HIT_RATE_PCT = 86.4
-REFERENCE_MIN_HIT_RATE_PCT = 80.0
+TARGET_INTRADAY_UP_PCT = 3.0
 STRICT_MIN_AVG_VALUE20 = 40_000_000_000.0
 RADAR_MIN_AVG_VALUE20 = 5_000_000_000.0
 MAX_ROWS = 5
@@ -187,7 +182,8 @@ def publish(engine):
             "reason": (
                 f"{label}: 1D {f['ret1_pct']:+.2f}% · 3D {f['ret3_pct']:+.2f}% · "
                 f"5D {f['ret5_pct']:+.2f}% · vs SMA20 {f['dist20_pct']:+.2f}% · "
-                f"RVOL {f['rvol20']:.2f}x · 20D value Rp{f['avg_value20']:,.0f}"
+                f"RVOL {f['rvol20']:.2f}x · 20D value Rp{f['avg_value20']:,.0f} · "
+                f"Evaluation: next IDX session high at least +{TARGET_INTRADAY_UP_PCT:.1f}% from reference close"
             ),
             "generated_at": engine.now_iso(),
         })
@@ -215,7 +211,10 @@ def publish(engine):
         "high_confidence": sum(1 for r in payload if r["prediction_label"] == "HIGH_CONFIDENCE_CALL_PMR80"),
         "top": [f"{r['ticker']}:{r['prediction_score']}:{r['prediction_label']}" for r in payload],
         "target": f"NEXT_SESSION_HIGH>={TARGET_INTRADAY_UP_PCT:.1f}%",
-        "validation": {"status": "EXPLORATORY_NOT_OUT_OF_SAMPLE_VALIDATED", "prior": REFERENCE_PRIOR_HIT_RATE_PCT, "recent": REFERENCE_RECENT_HIT_RATE_PCT},
+        "validation": {
+            "status": "EXPLORATORY_NOT_OUT_OF_SAMPLE_VALIDATED",
+            "target_pct": TARGET_INTRADAY_UP_PCT,
+        },
     }
 
 
