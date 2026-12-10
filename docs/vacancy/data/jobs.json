@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-09T11:32:11.561027+00:00",
+  "generated_at": "2026-12-10T03:11:18.295594+00:00",
   "sources_attempted": 6,
   "sources_healthy": 6,
-  "raw_jobs": 1342,
-  "matching_jobs": 72,
+  "raw_jobs": 1351,
+  "matching_jobs": 70,
   "source_status": [
     {
       "name": "Grab",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 421
+      "jobs": 422
     },
     {
       "name": "Publicis Groupe",
@@ -33,7 +33,7 @@
       "name": "NielsenIQ",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 421
+      "jobs": 429
     },
     {
       "name": "Visa",
@@ -107,30 +107,12 @@
       "source_verified": true
     },
     {
-      "id": "sr-744000164977039",
-      "title": "Business Development Manager",
-      "company": "Bosch Group",
-      "location": "Singapore, Singapore",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164977039-business-development-manager",
-      "published_at": "2026-12-03T08:42:15.562Z",
-      "source_verified": true
-    },
-    {
       "id": "sr-744000166154459",
       "title": "Controlling & Commercial Operations Specialist – Bosch LegendsLab",
       "company": "Bosch Group",
       "location": "Taguig City, Philippines",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166154459-controlling-commercial-operations-specialist-bosch-legendslab",
       "published_at": "2026-12-09T09:10:26.619Z",
-      "source_verified": true
-    },
-    {
-      "id": "sr-744000164947509",
-      "title": "Internship 2027, Engineering in Manufacturing (Connector Assembly), Power Solutions (HmjP/MOE1.2)",
-      "company": "Bosch Group",
-      "location": "Rayong, Thailand",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164947509-internship-2027-engineering-in-manufacturing-connector-assembly-power-solutions-hmjp-moe1-2",
-      "published_at": "2026-12-03T03:32:54.195Z",
       "source_verified": true
     },
     {
