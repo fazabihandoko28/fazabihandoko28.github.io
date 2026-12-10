@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-10T03:11:18.295594+00:00",
+  "generated_at": "2026-12-10T22:54:07.333981+00:00",
   "sources_attempted": 6,
   "sources_healthy": 6,
-  "raw_jobs": 1351,
+  "raw_jobs": 1353,
   "matching_jobs": 70,
   "source_status": [
     {
       "name": "Grab",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 422
+      "jobs": 419
     },
     {
       "name": "Publicis Groupe",
@@ -33,7 +33,7 @@
       "name": "NielsenIQ",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 429
+      "jobs": 434
     },
     {
       "name": "Visa",
@@ -59,6 +59,15 @@
       "location": "Medan, Indonesia",
       "url": "https://jobs.smartrecruiters.com/Grab/744000122667128-city-partnership-assistant-manager-medan",
       "published_at": "2026-04-24T12:06:12.866Z",
+      "source_verified": true
+    },
+    {
+      "id": "sr-744000166369929",
+      "title": "Intern [GIP] - Marketing & Partnership Execution",
+      "company": "Grab",
+      "location": "Balikpapan, Indonesia",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000166369929-intern-gip-marketing-partnership-execution",
+      "published_at": "2026-12-10T04:08:40.856Z",
       "source_verified": true
     },
     {
@@ -131,15 +140,6 @@
       "location": "Petaling Jaya, Malaysia",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165727623-office-of-executive-management-ofe-business-development",
       "published_at": "2026-12-07T11:11:02.772Z",
-      "source_verified": true
-    },
-    {
-      "id": "sr-744000151769657",
-      "title": "Acquisition & Market Expansion Lead",
-      "company": "Grab",
-      "location": "Johor Bahru, Malaysia",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000151769657-acquisition-market-expansion-lead",
-      "published_at": "2026-09-25T07:01:57.259Z",
       "source_verified": true
     },
     {
@@ -233,12 +233,12 @@
       "source_verified": true
     },
     {
-      "id": "sr-744000159786899",
+      "id": "sr-744000166402449",
       "title": "Assistant Marketing Manager, B2B",
       "company": "Grab",
       "location": "Petaling Jaya, Malaysia",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000159786899-assistant-marketing-manager-b2b",
-      "published_at": "2026-11-05T06:23:23.743Z",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000166402449-assistant-marketing-manager-b2b",
+      "published_at": "2026-12-10T09:20:35.181Z",
       "source_verified": true
     },
     {
@@ -347,6 +347,15 @@
       "location": "Bangkok, Thailand",
       "url": "https://jobs.smartrecruiters.com/Grab/744000163620799-associate-merchant-communication",
       "published_at": "2026-11-25T07:45:26.666Z",
+      "source_verified": true
+    },
+    {
+      "id": "sr-744000166411082",
+      "title": "Associate, Quality Merchant Acquisition",
+      "company": "Grab",
+      "location": "Bangkok, Thailand",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000166411082-associate-quality-merchant-acquisition",
+      "published_at": "2026-12-10T10:18:28.717Z",
       "source_verified": true
     },
     {
@@ -500,15 +509,6 @@
       "location": "Petaling Jaya, Malaysia",
       "url": "https://jobs.smartrecruiters.com/Grab/744000147731850-manager-user-growth-and-seller-programme",
       "published_at": "2026-09-07T01:47:43.029Z",
-      "source_verified": true
-    },
-    {
-      "id": "sr-744000148045930",
-      "title": "Merchant Growth Lead",
-      "company": "Grab",
-      "location": "Johor Bahru, Malaysia",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000148045930-merchant-growth-lead",
-      "published_at": "2026-09-08T02:14:18.170Z",
       "source_verified": true
     },
     {
