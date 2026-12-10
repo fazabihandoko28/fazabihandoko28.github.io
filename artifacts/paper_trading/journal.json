@@ -3288,5 +3288,55 @@
     "source": "YAHOO_FINANCE_RESEARCH_ONLY",
     "recorded_at": "2026-12-09T00:14:40.643676+00:00",
     "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "INDF",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-10T00:00:00+00:00",
+    "signal_close": 7500.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-10T04:25:16.846766+00:00",
+    "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "UNVR",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-10T00:00:00+00:00",
+    "signal_close": 1600.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-10T04:25:16.846790+00:00",
+    "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "HEAL",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-10T00:00:00+00:00",
+    "signal_close": 530.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-10T04:25:16.846797+00:00",
+    "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "ADRO",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-10T00:00:00+00:00",
+    "signal_close": 2360.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-10T04:25:16.846802+00:00",
+    "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "BMRI",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-10T00:00:00+00:00",
+    "signal_close": 3880.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-10T04:25:16.846807+00:00",
+    "outcome": "PENDING"
   }
 ]
