@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-10T22:54:07.333981+00:00",
+  "generated_at": "2026-12-11T15:14:19.904666+00:00",
   "sources_attempted": 6,
   "sources_healthy": 6,
-  "raw_jobs": 1353,
-  "matching_jobs": 70,
+  "raw_jobs": 1341,
+  "matching_jobs": 71,
   "source_status": [
     {
       "name": "Grab",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 419
+      "jobs": 422
     },
     {
       "name": "Publicis Groupe",
@@ -33,7 +33,7 @@
       "name": "NielsenIQ",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 434
+      "jobs": 419
     },
     {
       "name": "Visa",
@@ -62,12 +62,30 @@
       "source_verified": true
     },
     {
+      "id": "sr-744000166575899",
+      "title": "Country GrabKios Commercial Manager",
+      "company": "Grab",
+      "location": "Jakarta, Indonesia",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000166575899-country-grabkios-commercial-manager",
+      "published_at": "2026-12-11T02:51:34.087Z",
+      "source_verified": true
+    },
+    {
       "id": "sr-744000166369929",
       "title": "Intern [GIP] - Marketing & Partnership Execution",
       "company": "Grab",
       "location": "Balikpapan, Indonesia",
       "url": "https://jobs.smartrecruiters.com/Grab/744000166369929-intern-gip-marketing-partnership-execution",
       "published_at": "2026-12-10T04:08:40.856Z",
+      "source_verified": true
+    },
+    {
+      "id": "sr-744000166578119",
+      "title": "Intern [GIP]- Marketing & Partnership Execution",
+      "company": "Grab",
+      "location": "Manado, Indonesia",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000166578119-intern-gip-marketing-partnership-execution",
+      "published_at": "2026-12-11T03:50:13.707Z",
       "source_verified": true
     },
     {
@@ -512,21 +530,12 @@
       "source_verified": true
     },
     {
-      "id": "sr-744000153419129",
-      "title": "Merchant Growth Manager, Emerging",
-      "company": "Grab",
-      "location": "Singapore, Singapore",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000153419129-merchant-growth-manager-emerging",
-      "published_at": "2026-10-05T07:28:33.484Z",
-      "source_verified": true
-    },
-    {
-      "id": "sr-744000165696499",
+      "id": "sr-744000166586979",
       "title": "Merchant Growth Manager, Scaled",
       "company": "Grab",
       "location": "Singapore, Singapore",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000165696499-merchant-growth-manager-scaled",
-      "published_at": "2026-12-07T08:54:33.661Z",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000166586979-merchant-growth-manager-scaled",
+      "published_at": "2026-12-11T06:42:05.882Z",
       "source_verified": true
     },
     {
