@@ -3338,5 +3338,55 @@
     "source": "YAHOO_FINANCE_RESEARCH_ONLY",
     "recorded_at": "2026-12-10T04:25:16.846807+00:00",
     "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "BBRI",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-11T00:00:00+00:00",
+    "signal_close": 2920.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-11T06:44:10.799837+00:00",
+    "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "UNVR",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-11T00:00:00+00:00",
+    "signal_close": 1580.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-11T06:44:10.799870+00:00",
+    "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "PRDA",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-11T00:00:00+00:00",
+    "signal_close": 3200.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-11T06:44:10.799880+00:00",
+    "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "BBNI",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-11T00:00:00+00:00",
+    "signal_close": 3440.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-11T06:44:10.799887+00:00",
+    "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "PTBA",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-11T00:00:00+00:00",
+    "signal_close": 3010.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-11T06:44:10.799895+00:00",
+    "outcome": "PENDING"
   }
 ]
