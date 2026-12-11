@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-10T16:06:30.650905+00:00",
+  "generated_at": "2026-12-11T17:19:19.067939+00:00",
   "policy": "HIGH_CONFIDENCE_CAUSAL_ONLY",
   "selected_tickers": [
-    "IRRA",
-    "MYOR",
-    "DSNG",
-    "SIDO",
-    "JSMR"
+    "BIRD",
+    "INDF",
+    "JSMR",
+    "HEAL",
+    "TBIG"
   ],
   "catalysts": []
 }
