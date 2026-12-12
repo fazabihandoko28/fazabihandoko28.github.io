@@ -3388,5 +3388,15 @@
     "source": "YAHOO_FINANCE_RESEARCH_ONLY",
     "recorded_at": "2026-12-11T06:44:10.799895+00:00",
     "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "BUKA",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-11T00:00:00+00:00",
+    "signal_close": 98.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-12T06:41:09.881033+00:00",
+    "outcome": "PENDING"
   }
 ]
