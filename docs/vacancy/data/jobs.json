@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-11T15:14:19.904666+00:00",
+  "generated_at": "2026-12-12T09:40:15.229339+00:00",
   "sources_attempted": 6,
   "sources_healthy": 6,
-  "raw_jobs": 1341,
+  "raw_jobs": 1334,
   "matching_jobs": 71,
   "source_status": [
     {
       "name": "Grab",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 422
+      "jobs": 421
     },
     {
       "name": "Publicis Groupe",
@@ -33,7 +33,7 @@
       "name": "NielsenIQ",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 419
+      "jobs": 413
     },
     {
       "name": "Visa",
