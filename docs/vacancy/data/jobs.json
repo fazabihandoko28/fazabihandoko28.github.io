@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-13T04:32:33.383765+00:00",
+  "generated_at": "2026-12-13T21:45:12.098025+00:00",
   "sources_attempted": 6,
   "sources_healthy": 6,
-  "raw_jobs": 1334,
-  "matching_jobs": 71,
+  "raw_jobs": 1327,
+  "matching_jobs": 70,
   "source_status": [
     {
       "name": "Grab",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 422
+      "jobs": 420
     },
     {
       "name": "Publicis Groupe",
@@ -33,7 +33,7 @@
       "name": "NielsenIQ",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 412
+      "jobs": 407
     },
     {
       "name": "Visa",
@@ -149,15 +149,6 @@
       "location": "Amata City Rayong Industrial Estate, Thailand",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165929561-internship-2027-marketing-dcea-mkt",
       "published_at": "2026-12-08T08:51:53.098Z",
-      "source_verified": true
-    },
-    {
-      "id": "sr-744000165727623",
-      "title": "Office of Executive Management (OFE) & Business Development",
-      "company": "Bosch Group",
-      "location": "Petaling Jaya, Malaysia",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165727623-office-of-executive-management-ofe-business-development",
-      "published_at": "2026-12-07T11:11:02.772Z",
       "source_verified": true
     },
     {
