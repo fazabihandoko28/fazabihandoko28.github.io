@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-13T21:45:12.098025+00:00",
+  "generated_at": "2026-12-14T14:16:57.633668+00:00",
   "sources_attempted": 6,
   "sources_healthy": 6,
-  "raw_jobs": 1327,
+  "raw_jobs": 1323,
   "matching_jobs": 70,
   "source_status": [
     {
@@ -33,7 +33,7 @@
       "name": "NielsenIQ",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 407
+      "jobs": 403
     },
     {
       "name": "Visa",
@@ -143,12 +143,12 @@
       "source_verified": true
     },
     {
-      "id": "sr-744000165929561",
-      "title": "Internship 2027, Marketing (DCEA/MKT)",
+      "id": "sr-744000166879969",
+      "title": "Internship in Regional Corporate Strategy & Business Development (ASEAN)",
       "company": "Bosch Group",
-      "location": "Amata City Rayong Industrial Estate, Thailand",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165929561-internship-2027-marketing-dcea-mkt",
-      "published_at": "2026-12-08T08:51:53.098Z",
+      "location": "Petaling Jaya, Malaysia",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166879969-internship-in-regional-corporate-strategy-business-development-asean",
+      "published_at": "2026-12-14T06:50:07.342Z",
       "source_verified": true
     },
     {
@@ -224,21 +224,21 @@
       "source_verified": true
     },
     {
-      "id": "sr-744000163603419",
+      "id": "sr-744000166883041",
       "title": "Assistant Marketing Manager - Mobility Expansion, Vietnam",
       "company": "Grab",
       "location": "HCMC, Vietnam",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000163603419-assistant-marketing-manager-mobility-expansion-vietnam",
-      "published_at": "2026-11-25T03:26:33.841Z",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000166883041-assistant-marketing-manager-mobility-expansion-vietnam",
+      "published_at": "2026-12-14T07:26:29.041Z",
       "source_verified": true
     },
     {
-      "id": "sr-744000161025500",
+      "id": "sr-744000166882579",
       "title": "Assistant Marketing Manager for Grab Ecommerce",
       "company": "Grab",
       "location": "HCMC, Vietnam",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000161025500-assistant-marketing-manager-for-grab-ecommerce",
-      "published_at": "2026-11-11T05:15:36.975Z",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000166882579-assistant-marketing-manager-for-grab-ecommerce",
+      "published_at": "2026-12-14T07:21:20.682Z",
       "source_verified": true
     },
     {
@@ -251,6 +251,15 @@
       "source_verified": true
     },
     {
+      "id": "sr-744000166869539",
+      "title": "Associate Key Account Manager, Regional Restaurant Partnerships",
+      "company": "Grab",
+      "location": "Singapore, Singapore",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000166869539-associate-key-account-manager-regional-restaurant-partnerships",
+      "published_at": "2026-12-14T03:31:01.946Z",
+      "source_verified": true
+    },
+    {
       "id": "sr-744000131809679",
       "title": "Associate, BD & Strategic Partnerships",
       "company": "Grab",
@@ -260,12 +269,12 @@
       "source_verified": true
     },
     {
-      "id": "sr-744000166117889",
+      "id": "sr-744000166911089",
       "title": "Associate, Business Development",
       "company": "Grab",
       "location": "HCMC, Vietnam",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000166117889-associate-business-development",
-      "published_at": "2026-12-09T02:47:37.098Z",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000166911089-associate-business-development",
+      "published_at": "2026-12-14T10:02:27.696Z",
       "source_verified": true
     },
     {
@@ -296,12 +305,12 @@
       "source_verified": true
     },
     {
-      "id": "sr-744000161224565",
+      "id": "sr-744000166882489",
       "title": "Associate, Commercial Planning - Enterprise",
       "company": "Grab",
       "location": "HCMC, Vietnam",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000161224565-associate-commercial-planning-enterprise",
-      "published_at": "2026-11-12T06:33:26.919Z",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000166882489-associate-commercial-planning-enterprise",
+      "published_at": "2026-12-14T07:18:38.306Z",
       "source_verified": true
     },
     {
@@ -359,21 +368,21 @@
       "source_verified": true
     },
     {
-      "id": "sr-744000166411082",
+      "id": "sr-744000166871089",
       "title": "Associate, Quality Merchant Acquisition",
       "company": "Grab",
       "location": "Bangkok, Thailand",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000166411082-associate-quality-merchant-acquisition",
-      "published_at": "2026-12-10T10:18:28.717Z",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000166871089-associate-quality-merchant-acquisition",
+      "published_at": "2026-12-14T04:19:26.305Z",
       "source_verified": true
     },
     {
-      "id": "sr-744000162651429",
+      "id": "sr-744000166882539",
       "title": "Associate, Self-Serve Platform Growth",
       "company": "Grab",
       "location": "HCMC, Vietnam",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000162651429-associate-self-serve-platform-growth",
-      "published_at": "2026-11-20T02:41:46.514Z",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000166882539-associate-self-serve-platform-growth",
+      "published_at": "2026-12-14T07:20:24.045Z",
       "source_verified": true
     },
     {
@@ -458,12 +467,21 @@
       "source_verified": true
     },
     {
-      "id": "sr-744000165674199",
+      "id": "sr-744000166868120",
       "title": "Intern, Talent Acquisition",
       "company": "Grab",
       "location": "Singapore, Singapore",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000165674199-intern-talent-acquisition",
-      "published_at": "2026-12-07T05:22:25.599Z",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000166868120-intern-talent-acquisition",
+      "published_at": "2026-12-14T03:10:30.600Z",
+      "source_verified": true
+    },
+    {
+      "id": "sr-744000166869579",
+      "title": "Key Account Manager, Regional Restaurant Partnerships",
+      "company": "Grab",
+      "location": "Singapore, Singapore",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000166869579-key-account-manager-regional-restaurant-partnerships",
+      "published_at": "2026-12-14T03:31:11.310Z",
       "source_verified": true
     },
     {
@@ -602,21 +620,12 @@
       "source_verified": true
     },
     {
-      "id": "sr-744000162450429",
+      "id": "sr-744000166883179",
       "title": "Specialist, Campaign Planning - Mart (eCommerce)",
       "company": "Grab",
       "location": "HCMC, Vietnam",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000162450429-specialist-campaign-planning-mart-ecommerce",
-      "published_at": "2026-11-19T07:18:38.491Z",
-      "source_verified": true
-    },
-    {
-      "id": "sr-744000162216860",
-      "title": "Specialist, Growth Enablement",
-      "company": "Grab",
-      "location": "HCMC, Vietnam",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000162216860-specialist-growth-enablement",
-      "published_at": "2026-11-18T03:46:39.357Z",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000166883179-specialist-campaign-planning-mart-ecommerce",
+      "published_at": "2026-12-14T07:24:55.563Z",
       "source_verified": true
     },
     {
@@ -644,15 +653,6 @@
       "location": "Singapore, Singapore",
       "url": "https://jobs.smartrecruiters.com/Grab/744000155407329-team-lead-merchant-acquisition-f-b",
       "published_at": "2026-10-14T02:50:21.710Z",
-      "source_verified": true
-    },
-    {
-      "id": "sr-744000159032509",
-      "title": "CS Lead, Vietnam Consumer Insights & Brand",
-      "company": "NielsenIQ",
-      "location": "Ho Chi Minh City, Vietnam",
-      "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000159032509-cs-lead-vietnam-consumer-insights-brand",
-      "published_at": "2026-11-02T02:40:04.985Z",
       "source_verified": true
     },
     {
