@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-14T14:16:57.633668+00:00",
+  "generated_at": "2026-12-15T13:59:35.875924+00:00",
   "sources_attempted": 6,
   "sources_healthy": 6,
-  "raw_jobs": 1323,
-  "matching_jobs": 70,
+  "raw_jobs": 1330,
+  "matching_jobs": 69,
   "source_status": [
     {
       "name": "Grab",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 420
+      "jobs": 421
     },
     {
       "name": "Publicis Groupe",
@@ -33,7 +33,7 @@
       "name": "NielsenIQ",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 403
+      "jobs": 409
     },
     {
       "name": "Visa",
@@ -131,15 +131,6 @@
       "location": "Jakarta, Indonesia",
       "url": "https://jobs.smartrecruiters.com/Grab/744000163969499-regional-marketing-manager-brand-social",
       "published_at": "2026-11-27T06:48:09.063Z",
-      "source_verified": true
-    },
-    {
-      "id": "sr-744000166154459",
-      "title": "Controlling & Commercial Operations Specialist – Bosch LegendsLab",
-      "company": "Bosch Group",
-      "location": "Taguig City, Philippines",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166154459-controlling-commercial-operations-specialist-bosch-legendslab",
-      "published_at": "2026-12-09T09:10:26.619Z",
       "source_verified": true
     },
     {
@@ -269,12 +260,12 @@
       "source_verified": true
     },
     {
-      "id": "sr-744000166911089",
+      "id": "sr-744000167107145",
       "title": "Associate, Business Development",
       "company": "Grab",
       "location": "HCMC, Vietnam",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000166911089-associate-business-development",
-      "published_at": "2026-12-14T10:02:27.696Z",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000167107145-associate-business-development",
+      "published_at": "2026-12-15T08:57:39.260Z",
       "source_verified": true
     },
     {
@@ -329,15 +320,6 @@
       "location": "HCMC, Vietnam",
       "url": "https://jobs.smartrecruiters.com/Grab/744000145416309-associate-driver-acquisition",
       "published_at": "2026-08-25T04:15:19.171Z",
-      "source_verified": true
-    },
-    {
-      "id": "sr-744000157078081",
-      "title": "Associate, Merchant Acquisition & Sales Operations - GrabMart",
-      "company": "Grab",
-      "location": "Bangkok, Thailand",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000157078081-associate-merchant-acquisition-sales-operations-grabmart",
-      "published_at": "2026-10-22T09:13:00.815Z",
       "source_verified": true
     },
     {
@@ -437,6 +419,15 @@
       "location": "Singapore, Singapore",
       "url": "https://jobs.smartrecruiters.com/Grab/744000164262119-communications-senior-manager-product",
       "published_at": "2026-11-30T10:02:59.936Z",
+      "source_verified": true
+    },
+    {
+      "id": "sr-744000167084124",
+      "title": "GrabFood Marketing Associate",
+      "company": "Grab",
+      "location": "Bangkok, Thailand",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000167084124-grabfood-marketing-associate",
+      "published_at": "2026-12-15T04:22:38.737Z",
       "source_verified": true
     },
     {
