@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-16T08:38:26.474022+00:00",
+  "generated_at": "2026-12-16T21:08:06.388363+00:00",
   "sources_attempted": 6,
   "sources_healthy": 6,
-  "raw_jobs": 1340,
-  "matching_jobs": 69,
+  "raw_jobs": 1339,
+  "matching_jobs": 67,
   "source_status": [
     {
       "name": "Grab",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 421
+      "jobs": 419
     },
     {
       "name": "Publicis Groupe",
@@ -33,7 +33,7 @@
       "name": "NielsenIQ",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 419
+      "jobs": 420
     },
     {
       "name": "Visa",
@@ -68,15 +68,6 @@
       "location": "Jakarta, Indonesia",
       "url": "https://jobs.smartrecruiters.com/Grab/744000166575899-country-grabkios-commercial-manager",
       "published_at": "2026-12-11T02:51:34.087Z",
-      "source_verified": true
-    },
-    {
-      "id": "sr-744000166369929",
-      "title": "Intern [GIP] - Marketing & Partnership Execution",
-      "company": "Grab",
-      "location": "Balikpapan, Indonesia",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000166369929-intern-gip-marketing-partnership-execution",
-      "published_at": "2026-12-10T04:08:40.856Z",
       "source_verified": true
     },
     {
@@ -320,15 +311,6 @@
       "location": "HCMC, Vietnam",
       "url": "https://jobs.smartrecruiters.com/Grab/744000145416309-associate-driver-acquisition",
       "published_at": "2026-08-25T04:15:19.171Z",
-      "source_verified": true
-    },
-    {
-      "id": "sr-744000147192955",
-      "title": "Associate, Merchant Acquisition - GrabMart",
-      "company": "Grab",
-      "location": "HCMC, Vietnam",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000147192955-associate-merchant-acquisition-grabmart",
-      "published_at": "2026-09-03T09:03:16.060Z",
       "source_verified": true
     },
     {
@@ -584,12 +566,12 @@
       "source_verified": true
     },
     {
-      "id": "sr-744000162451524",
+      "id": "sr-744000167395909",
       "title": "Senior Associate, Business Development - eCommerce",
       "company": "Grab",
       "location": "HCMC, Vietnam",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000162451524-senior-associate-business-development-ecommerce",
-      "published_at": "2026-11-19T07:29:27.596Z",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000167395909-senior-associate-business-development-ecommerce",
+      "published_at": "2026-12-16T10:08:52.391Z",
       "source_verified": true
     },
     {
