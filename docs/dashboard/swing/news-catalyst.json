@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T20:57:32.586683+00:00",
+  "generated_at": "2026-12-16T12:57:31.087335+00:00",
   "policy": "HIGH_CONFIDENCE_CAUSAL_ONLY",
   "selected_tickers": [
-    "ACES",
+    "TRIM",
     "AGII",
-    "JSMR",
+    "AALI",
     "JRPT",
-    "MPMX"
+    "SRTG"
   ],
   "catalysts": []
 }
