@@ -13,32 +13,36 @@
     "all_selected_accounted_for": true,
     "backtest_complete": true
   },
-  "generated_at": "2026-12-16T04:49:34.752637+00:00",
+  "generated_at": "2026-12-16T19:59:56.116601+00:00",
   "universe_size": 200,
   "selected_top5": [
-    "ACES",
     "AGII",
-    "JSMR",
+    "AALI",
+    "JRPT",
     "ITMG",
-    "JRPT"
+    "MAIN"
   ],
   "live_monitor_top5": [
-    "ACES",
-    "AGII"
+    "TRIM"
   ],
   "candidate_diagnostics": {
     "monitor_rows": 198,
     "unique_tickers": 198,
-    "eligible_candidates": 145,
-    "research_candidates_attempted": 5,
-    "research_candidates_skipped": 0,
+    "eligible_candidates": 147,
+    "research_candidates_attempted": 9,
+    "research_candidates_skipped": 4,
     "shortfall_to_five": 0,
-    "eligible_production_shortfall": 3,
-    "research_pool_size": 145,
+    "eligible_production_shortfall": 4,
+    "research_pool_size": 147,
     "relaxed_research_only": true,
     "shortfall_reason": "INSUFFICIENT_ELIGIBLE_PRODUCTION_CANDIDATES"
   },
-  "skipped_candidates": {},
+  "skipped_candidates": {
+    "TRIM": "MISSING_UNIVERSE_MAPPING",
+    "KRYA": "SHORT_CALENDAR_SPAN",
+    "HATM": "MISSING_UNIVERSE_MAPPING",
+    "IRRA": "MISSING_UNIVERSE_MAPPING"
+  },
   "methodology": {
     "selection_mode": "RELAXED_RESEARCH_ONLY_VALID_HISTORY_BACKFILL",
     "research_relaxation": {
@@ -61,32 +65,6 @@
     "note": "Research-only candidates are backfilled from latest monitor symbols using relaxed research gates until five distinct tickers have validated 5Y history; missing or short history is skipped, never counted as PASS. Current monitor selection and fallback are subject to selection/survivorship bias; this is not point-in-time OOS validation, and returns exclude execution fees and slippage. Live V43 ranking market/flow layers are not fully reconstructible historically. Not a validated BUY signal."
   },
   "results": {
-    "ACES": {
-      "symbol": "ACES",
-      "status": "OK",
-      "distinct_trading_days": 1205,
-      "minimum_trading_days": 1000,
-      "max_gap_days": 12,
-      "max_allowed_gap_days": 45,
-      "history_gap_reason": null,
-      "span_start": "2021-12-08",
-      "span_end": "2026-12-15",
-      "span_years": 5.02,
-      "bars": 1205,
-      "evaluated_events": 1141,
-      "ready_signals": 8,
-      "target_first": 1,
-      "stop_first": 7,
-      "ambiguous_same_bar": 0,
-      "neither": 0,
-      "resolved_signals": 8,
-      "win_rate_pct": 12.5,
-      "target_hit_pct": 12.5,
-      "stop_hit_pct": 87.5,
-      "avg_5d_return_pct": -0.99,
-      "worst_mae_pct": -10.0,
-      "best_mfe_pct": 5.68
-    },
     "AGII": {
       "symbol": "AGII",
       "status": "OK",
@@ -113,8 +91,8 @@
       "worst_mae_pct": -21.11,
       "best_mfe_pct": 22.99
     },
-    "JSMR": {
-      "symbol": "JSMR",
+    "AALI": {
+      "symbol": "AALI",
       "status": "OK",
       "distinct_trading_days": 1205,
       "minimum_trading_days": 1000,
@@ -126,18 +104,44 @@
       "span_years": 5.02,
       "bars": 1205,
       "evaluated_events": 1141,
-      "ready_signals": 19,
-      "target_first": 4,
-      "stop_first": 15,
+      "ready_signals": 12,
+      "target_first": 5,
+      "stop_first": 6,
+      "ambiguous_same_bar": 0,
+      "neither": 1,
+      "resolved_signals": 11,
+      "win_rate_pct": 45.5,
+      "target_hit_pct": 41.7,
+      "stop_hit_pct": 50.0,
+      "avg_5d_return_pct": 0.61,
+      "worst_mae_pct": -7.52,
+      "best_mfe_pct": 12.5
+    },
+    "JRPT": {
+      "symbol": "JRPT",
+      "status": "OK",
+      "distinct_trading_days": 1205,
+      "minimum_trading_days": 1000,
+      "max_gap_days": 12,
+      "max_allowed_gap_days": 45,
+      "history_gap_reason": null,
+      "span_start": "2021-12-08",
+      "span_end": "2026-12-15",
+      "span_years": 5.02,
+      "bars": 1205,
+      "evaluated_events": 1141,
+      "ready_signals": 0,
+      "target_first": 0,
+      "stop_first": 0,
       "ambiguous_same_bar": 0,
       "neither": 0,
-      "resolved_signals": 19,
-      "win_rate_pct": 21.1,
-      "target_hit_pct": 21.1,
-      "stop_hit_pct": 78.9,
-      "avg_5d_return_pct": -1.37,
-      "worst_mae_pct": -12.05,
-      "best_mfe_pct": 12.72
+      "resolved_signals": 0,
+      "win_rate_pct": null,
+      "target_hit_pct": null,
+      "stop_hit_pct": null,
+      "avg_5d_return_pct": null,
+      "worst_mae_pct": null,
+      "best_mfe_pct": null
     },
     "ITMG": {
       "symbol": "ITMG",
@@ -165,8 +169,8 @@
       "worst_mae_pct": -8.05,
       "best_mfe_pct": 20.43
     },
-    "JRPT": {
-      "symbol": "JRPT",
+    "MAIN": {
+      "symbol": "MAIN",
       "status": "OK",
       "distinct_trading_days": 1205,
       "minimum_trading_days": 1000,
@@ -178,18 +182,18 @@
       "span_years": 5.02,
       "bars": 1205,
       "evaluated_events": 1141,
-      "ready_signals": 0,
-      "target_first": 0,
-      "stop_first": 0,
+      "ready_signals": 11,
+      "target_first": 7,
+      "stop_first": 4,
       "ambiguous_same_bar": 0,
       "neither": 0,
-      "resolved_signals": 0,
-      "win_rate_pct": null,
-      "target_hit_pct": null,
-      "stop_hit_pct": null,
-      "avg_5d_return_pct": null,
-      "worst_mae_pct": null,
-      "best_mfe_pct": null
+      "resolved_signals": 11,
+      "win_rate_pct": 63.6,
+      "target_hit_pct": 63.6,
+      "stop_hit_pct": 36.4,
+      "avg_5d_return_pct": 3.16,
+      "worst_mae_pct": -12.29,
+      "best_mfe_pct": 25.0
     }
   },
   "errors": {}
