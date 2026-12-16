@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T13:59:35.875924+00:00",
+  "generated_at": "2026-12-16T08:38:26.474022+00:00",
   "sources_attempted": 6,
   "sources_healthy": 6,
-  "raw_jobs": 1330,
+  "raw_jobs": 1340,
   "matching_jobs": 69,
   "source_status": [
     {
@@ -33,7 +33,7 @@
       "name": "NielsenIQ",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 409
+      "jobs": 419
     },
     {
       "name": "Visa",
@@ -368,6 +368,15 @@
       "source_verified": true
     },
     {
+      "id": "sr-744000167367009",
+      "title": "Associate, Strategy & Special Project - GrabFood (Food Locker and Local Partnership)",
+      "company": "Grab",
+      "location": "Bangkok, Thailand",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000167367009-associate-strategy-special-project-grabfood-food-locker-and-local-partnership",
+      "published_at": "2026-12-16T07:09:44.661Z",
+      "source_verified": true
+    },
+    {
       "id": "sr-744000135167151",
       "title": "Associate, User Growth - GrabMart",
       "company": "Grab",
@@ -458,12 +467,12 @@
       "source_verified": true
     },
     {
-      "id": "sr-744000166868120",
+      "id": "sr-744000167354119",
       "title": "Intern, Talent Acquisition",
       "company": "Grab",
       "location": "Singapore, Singapore",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000166868120-intern-talent-acquisition",
-      "published_at": "2026-12-14T03:10:30.600Z",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000167354119-intern-talent-acquisition",
+      "published_at": "2026-12-16T02:38:16.382Z",
       "source_verified": true
     },
     {
@@ -491,15 +500,6 @@
       "location": "Petaling Jaya, Malaysia",
       "url": "https://jobs.smartrecruiters.com/Grab/744000152892756-lead-product-marketing-manager",
       "published_at": "2026-10-01T10:20:24.710Z",
-      "source_verified": true
-    },
-    {
-      "id": "sr-744000144003539",
-      "title": "Lead, Strategic Acquisition Project",
-      "company": "Grab",
-      "location": "HCMC, Vietnam",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000144003539-lead-strategic-acquisition-project",
-      "published_at": "2026-08-18T07:47:39.236Z",
       "source_verified": true
     },
     {
