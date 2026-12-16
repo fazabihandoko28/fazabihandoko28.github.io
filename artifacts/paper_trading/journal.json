@@ -3448,5 +3448,55 @@
     "source": "YAHOO_FINANCE_RESEARCH_ONLY",
     "recorded_at": "2026-12-15T10:56:38.748408+00:00",
     "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "ULTJ",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-16T00:00:00+00:00",
+    "signal_close": 1970.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-16T06:44:00.973733+00:00",
+    "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "KLBF",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-16T00:00:00+00:00",
+    "signal_close": 745.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-16T06:44:00.973755+00:00",
+    "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "MYOR",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-16T00:00:00+00:00",
+    "signal_close": 1460.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-16T06:44:00.973762+00:00",
+    "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "ICBP",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-16T00:00:00+00:00",
+    "signal_close": 6750.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-16T06:44:00.973768+00:00",
+    "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "BBCA",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-16T00:00:00+00:00",
+    "signal_close": 5700.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-16T06:44:00.973774+00:00",
+    "outcome": "PENDING"
   }
 ]
