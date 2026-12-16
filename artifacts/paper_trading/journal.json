@@ -3498,5 +3498,15 @@
     "source": "YAHOO_FINANCE_RESEARCH_ONLY",
     "recorded_at": "2026-12-16T06:44:00.973774+00:00",
     "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "INTP",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-16T00:00:00+00:00",
+    "signal_close": 6150.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-16T21:52:55.141707+00:00",
+    "outcome": "PENDING"
   }
 ]
