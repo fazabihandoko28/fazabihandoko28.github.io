@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:52:54.988615+00:00",
+  "generated_at": "2026-12-17T18:34:30.991867+00:00",
   "mode": "PAPER_TRADE_RESEARCH",
   "source": {
     "name": "YAHOO_FINANCE_RESEARCH_ONLY",
@@ -39,8 +39,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 1985.0,
           "technical": {
-            "ema20": 2004.6995138961804,
-            "ema50": 1990.1444964697369,
+            "ema20": 2004.6995138959392,
+            "ema50": 1990.144333222571,
             "rsi14": 41.17647058823529,
             "atr14": 17.5,
             "relative_volume20": 2.530662060495572,
@@ -68,7 +68,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=7911464275.00",
-            "price_structure": "warning|technical_engine|2026-12-16T00:00:00+00:00|mixed close=1985.0000,ema20=2004.6995,ema50=1990.1445",
+            "price_structure": "warning|technical_engine|2026-12-16T00:00:00+00:00|mixed close=1985.0000,ema20=2004.6995,ema50=1990.1443",
             "volume_confirmation": "positive|technical_engine|2026-12-16T00:00:00+00:00|rvol20=2.53",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=2040.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=3.14;support20=1970.0000;atr14=17.5000",
@@ -95,8 +95,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 1435.0,
           "technical": {
-            "ema20": 1493.76958354328,
-            "ema50": 1478.4542928502428,
+            "ema20": 1493.7695835428333,
+            "ema50": 1478.4570568288145,
             "rsi14": 33.846153846153854,
             "atr14": 37.142857142857146,
             "relative_volume20": 0.9424961109140034,
@@ -124,7 +124,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=8014209325.00",
-            "price_structure": "warning|technical_engine|2026-12-16T00:00:00+00:00|mixed close=1435.0000,ema20=1493.7696,ema50=1478.4543",
+            "price_structure": "warning|technical_engine|2026-12-16T00:00:00+00:00|mixed close=1435.0000,ema20=1493.7696,ema50=1478.4571",
             "volume_confirmation": "neutral|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.94",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=1555.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=3.23;support20=1410.0000;atr14=37.1429",
@@ -151,8 +151,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 740.0,
           "technical": {
-            "ema20": 778.1723575770885,
-            "ema50": 769.2743574890912,
+            "ema20": 778.1723575775569,
+            "ema50": 769.2749859906786,
             "rsi14": 29.032258064516128,
             "atr14": 25.714285714285715,
             "relative_volume20": 0.8855747327004434,
@@ -180,7 +180,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=24219267600.00",
-            "price_structure": "warning|technical_engine|2026-12-16T00:00:00+00:00|mixed close=740.0000,ema20=778.1724,ema50=769.2744",
+            "price_structure": "warning|technical_engine|2026-12-16T00:00:00+00:00|mixed close=740.0000,ema20=778.1724,ema50=769.2750",
             "volume_confirmation": "neutral|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.89",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=830.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=3.50;support20=755.0000;atr14=25.7143",
@@ -207,8 +207,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 6150.0,
           "technical": {
-            "ema20": 6168.113226525514,
-            "ema50": 5901.071614677104,
+            "ema20": 6168.113226529189,
+            "ema50": 5901.080639184475,
             "rsi14": 47.61904761904762,
             "atr14": 178.57142857142858,
             "relative_volume20": 0.8587933669696123,
@@ -236,7 +236,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=7487897000.00",
-            "price_structure": "warning|technical_engine|2026-12-16T00:00:00+00:00|mixed close=6150.0000,ema20=6168.1132,ema50=5901.0716",
+            "price_structure": "warning|technical_engine|2026-12-16T00:00:00+00:00|mixed close=6150.0000,ema20=6168.1132,ema50=5901.0806",
             "volume_confirmation": "neutral|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.86",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=6500.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=1.96;support20=6000.0000;atr14=178.5714",
@@ -264,8 +264,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 6700.0,
           "technical": {
-            "ema20": 7026.058938396952,
-            "ema50": 6859.264246265407,
+            "ema20": 7026.058938394303,
+            "ema50": 6859.268006051689,
             "rsi14": 27.5,
             "atr14": 166.07142857142858,
             "relative_volume20": 0.682672123339625,
@@ -293,7 +293,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=28954783875.00",
-            "price_structure": "warning|technical_engine|2026-12-16T00:00:00+00:00|mixed close=6700.0000,ema20=7026.0589,ema50=6859.2642",
+            "price_structure": "warning|technical_engine|2026-12-16T00:00:00+00:00|mixed close=6700.0000,ema20=7026.0589,ema50=6859.2680",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.68",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=7300.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=3.61;support20=6850.0000;atr14=166.0714",
@@ -323,8 +323,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 16425.0,
           "technical": {
-            "ema20": 16866.17412769737,
-            "ema50": 16801.569053768995,
+            "ema20": 16866.174127690287,
+            "ema50": 16801.589781057555,
             "rsi14": 56.78391959798994,
             "atr14": 625.0,
             "relative_volume20": 0.6133462811347186,
@@ -352,7 +352,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=14963890500.00",
-            "price_structure": "warning|technical_engine|2026-12-16T00:00:00+00:00|mixed close=16425.0000,ema20=16866.1741,ema50=16801.5691",
+            "price_structure": "warning|technical_engine|2026-12-16T00:00:00+00:00|mixed close=16425.0000,ema20=16866.1741,ema50=16801.5898",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.61",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=18250.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=2.28;support20=15625.0000;atr14=625.0000",
@@ -380,8 +380,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 2900.0,
           "technical": {
-            "ema20": 3032.577000079313,
-            "ema50": 3031.118871051031,
+            "ema20": 3032.5770000786288,
+            "ema50": 3031.116277461687,
             "rsi14": 45.16129032258065,
             "atr14": 85.0,
             "relative_volume20": 0.5679290688076076,
@@ -409,7 +409,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=45260717100.00",
-            "price_structure": "warning|technical_engine|2026-12-16T00:00:00+00:00|mixed close=2900.0000,ema20=3032.5770,ema50=3031.1189",
+            "price_structure": "warning|technical_engine|2026-12-16T00:00:00+00:00|mixed close=2900.0000,ema20=3032.5770,ema50=3031.1163",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.57",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=3220.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=3.76;support20=2900.0000;atr14=85.0000",
@@ -437,8 +437,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 5700.0,
           "technical": {
-            "ema20": 5820.080389176848,
-            "ema50": 5769.355876516948,
+            "ema20": 5820.080389177947,
+            "ema50": 5769.357473278286,
             "rsi14": 43.33333333333333,
             "atr14": 164.28571428571428,
             "relative_volume20": 0.5561210093696457,
@@ -466,7 +466,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=917734646125.00",
-            "price_structure": "warning|technical_engine|2026-12-16T00:00:00+00:00|mixed close=5700.0000,ema20=5820.0804,ema50=5769.3559",
+            "price_structure": "warning|technical_engine|2026-12-16T00:00:00+00:00|mixed close=5700.0000,ema20=5820.0804,ema50=5769.3575",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.56",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=6200.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=1.82;support20=5425.0000;atr14=164.2857",
@@ -494,8 +494,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 1525.0,
           "technical": {
-            "ema20": 1557.5243078342612,
-            "ema50": 1510.3920997710761,
+            "ema20": 1557.5243078339654,
+            "ema50": 1510.3921630293523,
             "rsi14": 46.42857142857143,
             "atr14": 42.857142857142854,
             "relative_volume20": 0.5276633787919552,
@@ -523,7 +523,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=40913122525.00",
-            "price_structure": "warning|technical_engine|2026-12-16T00:00:00+00:00|mixed close=1525.0000,ema20=1557.5243,ema50=1510.3921",
+            "price_structure": "warning|technical_engine|2026-12-16T00:00:00+00:00|mixed close=1525.0000,ema20=1557.5243,ema50=1510.3922",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.53",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=1650.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=2.92;support20=1500.0000;atr14=42.8571",
@@ -551,8 +551,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 600.0,
           "technical": {
-            "ema20": 615.0007129993193,
-            "ema50": 614.2203249674396,
+            "ema20": 615.0007129993699,
+            "ema50": 614.2202953788909,
             "rsi14": 46.15384615384615,
             "atr14": 24.642857142857142,
             "relative_volume20": 0.4961372283627643,
@@ -608,8 +608,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 7175.0,
           "technical": {
-            "ema20": 7291.157725339629,
-            "ema50": 7118.58316057763,
+            "ema20": 7291.157725340297,
+            "ema50": 7118.588027383752,
             "rsi14": 52.17391304347826,
             "atr14": 182.14285714285714,
             "relative_volume20": 0.4163251327771477,
@@ -637,7 +637,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=50411608125.00",
-            "price_structure": "warning|technical_engine|2026-12-16T00:00:00+00:00|mixed close=7175.0000,ema20=7291.1577,ema50=7118.5832",
+            "price_structure": "warning|technical_engine|2026-12-16T00:00:00+00:00|mixed close=7175.0000,ema20=7291.1577,ema50=7118.5880",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.42",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=7650.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=1.90;support20=6925.0000;atr14=182.1429",
@@ -664,8 +664,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 3110.0,
           "technical": {
-            "ema20": 3277.620490034203,
-            "ema50": 3270.5759003414487,
+            "ema20": 3277.620490033324,
+            "ema50": 3270.5739597407683,
             "rsi14": 26.92307692307692,
             "atr14": 80.0,
             "relative_volume20": 0.23545297269927,
@@ -693,7 +693,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "neutral|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=735786850.00",
-            "price_structure": "warning|technical_engine|2026-12-16T00:00:00+00:00|mixed close=3110.0000,ema20=3277.6205,ema50=3270.5759",
+            "price_structure": "warning|technical_engine|2026-12-16T00:00:00+00:00|mixed close=3110.0000,ema20=3277.6205,ema50=3270.5740",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.24",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=3630.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=6.50;support20=3050.0000;atr14=80.0000",
@@ -721,8 +721,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 805.0,
           "technical": {
-            "ema20": 866.9769745182762,
-            "ema50": 908.9865523546266,
+            "ema20": 866.9769745169789,
+            "ema50": 908.9874808228806,
             "rsi14": 29.729729729729726,
             "atr14": 26.785714285714285,
             "relative_volume20": 0.7900574885758052,
@@ -751,7 +751,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=12381391875.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<866.9770<908.9866",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<866.9770<908.9875",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.79",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=915.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=4.11;support20=820.0000;atr14=26.7857",
@@ -779,8 +779,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 97.0,
           "technical": {
-            "ema20": 105.86070857356628,
-            "ema50": 107.05473587694915,
+            "ema20": 105.86070857345528,
+            "ema50": 107.05473873377457,
             "rsi14": 4.545454545454547,
             "atr14": 3.5714285714285716,
             "relative_volume20": 0.7534875662600345,
@@ -837,8 +837,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 128.0,
           "technical": {
-            "ema20": 136.31386073935178,
-            "ema50": 146.11600179483523,
+            "ema20": 136.3138607382909,
+            "ema50": 146.11519943501645,
             "rsi14": 43.24324324324324,
             "atr14": 5.642857142857143,
             "relative_volume20": 0.7508919401765825,
@@ -867,7 +867,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=4713600750.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<136.3139<146.1160",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<136.3139<146.1152",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.75",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=151.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=4.08;support20=125.0000;atr14=5.6429",
@@ -895,8 +895,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 1360.0,
           "technical": {
-            "ema20": 1430.812213634563,
-            "ema50": 1581.9600676873793,
+            "ema20": 1430.8122136343181,
+            "ema50": 1581.9593453186715,
             "rsi14": 56.060606060606055,
             "atr14": 50.0,
             "relative_volume20": 0.7223657419851032,
@@ -925,7 +925,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=70177804900.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<1430.8122<1581.9601",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<1430.8122<1581.9593",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.72",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=1555.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=3.90;support20=1310.0000;atr14=50.0000",
@@ -953,8 +953,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 1085.0,
           "technical": {
-            "ema20": 1125.4362715140742,
-            "ema50": 1154.8852338587778,
+            "ema20": 1125.4362715133316,
+            "ema50": 1154.8853338476665,
             "rsi14": 25.0,
             "atr14": 23.571428571428573,
             "relative_volume20": 0.7089670301854156,
@@ -983,7 +983,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=2060253125.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<1125.4363<1154.8852",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<1125.4363<1154.8853",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.71",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=1185.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=4.24;support20=1075.0000;atr14=23.5714",
@@ -1011,8 +1011,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 1435.0,
           "technical": {
-            "ema20": 1524.9070001868672,
-            "ema50": 1527.3817123686044,
+            "ema20": 1524.907000185332,
+            "ema50": 1527.3816062579463,
             "rsi14": 37.2093023255814,
             "atr14": 49.285714285714285,
             "relative_volume20": 0.6953589208286495,
@@ -1041,7 +1041,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=12620056350.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<1524.9070<1527.3817",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<1524.9070<1527.3816",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.70",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=1670.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=4.77;support20=1430.0000;atr14=49.2857",
@@ -1069,8 +1069,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 3800.0,
           "technical": {
-            "ema20": 3901.1724573546057,
-            "ema50": 3926.0952501832244,
+            "ema20": 3901.172457353586,
+            "ema50": 3926.0941758128156,
             "rsi14": 33.89830508474576,
             "atr14": 77.85714285714286,
             "relative_volume20": 0.6808814585984903,
@@ -1099,7 +1099,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=497278033950.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<3901.1725<3926.0953",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<3901.1725<3926.0942",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.68",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=4140.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=3.40;support20=3700.0000;atr14=77.8571",
@@ -1127,8 +1127,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 945.0,
           "technical": {
-            "ema20": 1041.591859994805,
-            "ema50": 1162.5749080979544,
+            "ema20": 1041.59185999478,
+            "ema50": 1162.5760773557777,
             "rsi14": 28.94736842105263,
             "atr14": 28.928571428571427,
             "relative_volume20": 0.6703765886320949,
@@ -1157,7 +1157,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=4736151575.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<1041.5919<1162.5749",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<1041.5919<1162.5761",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.67",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=1140.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=6.74;support20=950.0000;atr14=28.9286",
@@ -1185,8 +1185,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 1170.0,
           "technical": {
-            "ema20": 1252.2552700914905,
-            "ema50": 1368.6076440556412,
+            "ema20": 1252.255270086788,
+            "ema50": 1368.6184897892037,
             "rsi14": 48.71794871794872,
             "atr14": 79.28571428571429,
             "relative_volume20": 0.6610053468977941,
@@ -1215,7 +1215,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=129281813675.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<1252.2553<1368.6076",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<1252.2553<1368.6185",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.66",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=1475.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=3.85;support20=1105.0000;atr14=79.2857",
@@ -1243,8 +1243,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 2130.0,
           "technical": {
-            "ema20": 2304.595647256379,
-            "ema50": 2479.5925232651603,
+            "ema20": 2304.5956472577336,
+            "ema50": 2479.5985715726447,
             "rsi14": 29.268292682926827,
             "atr14": 61.42857142857143,
             "relative_volume20": 0.6379685913127119,
@@ -1273,7 +1273,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=37564568350.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<2304.5956<2479.5925",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<2304.5956<2479.5986",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.64",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=2440.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=5.05;support20=2130.0000;atr14=61.4286",
@@ -1301,8 +1301,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 2550.0,
           "technical": {
-            "ema20": 2696.297685835035,
-            "ema50": 2772.020272961166,
+            "ema20": 2696.297685833255,
+            "ema50": 2772.0276435706915,
             "rsi14": 41.81818181818182,
             "atr14": 76.42857142857143,
             "relative_volume20": 0.6364446200148237,
@@ -1331,7 +1331,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=128621043750.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<2696.2977<2772.0203",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<2696.2977<2772.0276",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.64",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=2850.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=3.93;support20=2520.0000;atr14=76.4286",
@@ -1359,8 +1359,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 2830.0,
           "technical": {
-            "ema20": 2940.9892207066305,
-            "ema50": 3055.2736910263784,
+            "ema20": 2940.989220706667,
+            "ema50": 3055.273242096674,
             "rsi14": 28.57142857142857,
             "atr14": 61.42857142857143,
             "relative_volume20": 0.6359888905130828,
@@ -1389,7 +1389,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=4840301450.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<2940.9892<3055.2737",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<2940.9892<3055.2732",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.64",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=3200.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=6.02;support20=2780.0000;atr14=61.4286",
@@ -1417,8 +1417,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 1180.0,
           "technical": {
-            "ema20": 1249.0594511575569,
-            "ema50": 1299.5222774638285,
+            "ema20": 1249.0594511568036,
+            "ema50": 1299.5228712753926,
             "rsi14": 31.914893617021278,
             "atr14": 40.357142857142854,
             "relative_volume20": 0.6208342682131333,
@@ -1447,7 +1447,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=26668935700.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<1249.0595<1299.5223",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<1249.0595<1299.5229",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.62",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=1330.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=3.72;support20=1160.0000;atr14=40.3571",
@@ -1475,8 +1475,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 464.0,
           "technical": {
-            "ema20": 501.7602942112825,
-            "ema50": 523.0654016226354,
+            "ema20": 501.7602942108573,
+            "ema50": 523.0640997264899,
             "rsi14": 31.451612903225808,
             "atr14": 17.571428571428573,
             "relative_volume20": 0.6170201140884645,
@@ -1505,7 +1505,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=18353598080.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<501.7603<523.0654",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<501.7603<523.0641",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.62",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=545.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=4.61;support20=460.0000;atr14=17.5714",
@@ -1533,8 +1533,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 404.0,
           "technical": {
-            "ema20": 450.0670593272609,
-            "ema50": 498.114093380131,
+            "ema20": 450.067059328605,
+            "ema50": 498.11553954595894,
             "rsi14": 48.943661971830984,
             "atr14": 33.5,
             "relative_volume20": 0.6165484443219296,
@@ -1563,7 +1563,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=56097881345.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<450.0671<498.1141",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<450.0671<498.1155",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.62",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=535.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=3.91;support20=410.0000;atr14=33.5000",
@@ -1591,8 +1591,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 5650.0,
           "technical": {
-            "ema20": 6148.397672858356,
-            "ema50": 6659.063211669111,
+            "ema20": 6148.397672858283,
+            "ema50": 6659.074751203128,
             "rsi14": 20.0,
             "atr14": 185.71428571428572,
             "relative_volume20": 0.5912040912590913,
@@ -1621,7 +1621,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=16119745875.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<6148.3977<6659.0632",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<6148.3977<6659.0748",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.59",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=6800.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=6.19;support20=5600.0000;atr14=185.7143",
@@ -1649,8 +1649,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 492.0,
           "technical": {
-            "ema20": 585.8796829088645,
-            "ema50": 693.494728110175,
+            "ema20": 585.879682908693,
+            "ema50": 693.4991406810603,
             "rsi14": 28.806584362139915,
             "atr14": 34.285714285714285,
             "relative_volume20": 0.5777062835789484,
@@ -1679,7 +1679,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=37153003845.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<585.8797<693.4947",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<585.8797<693.4991",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.58",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=725.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=6.80;support20=500.0000;atr14=34.2857",
@@ -1707,8 +1707,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 458.0,
           "technical": {
-            "ema20": 477.78678933444525,
-            "ema50": 515.423963534779,
+            "ema20": 477.7867893345604,
+            "ema50": 515.4242604405615,
             "rsi14": 38.23529411764706,
             "atr14": 22.214285714285715,
             "relative_volume20": 0.5319134126193253,
@@ -1737,7 +1737,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=5285136470.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<477.7868<515.4240",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<477.7868<515.4243",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.53",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=540.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=3.69;support20=444.0000;atr14=22.2143",
@@ -1765,8 +1765,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 710.0,
           "technical": {
-            "ema20": 823.266756725587,
-            "ema50": 999.8231033204256,
+            "ema20": 823.2667567246932,
+            "ema50": 999.8221177156632,
             "rsi14": 40.69767441860465,
             "atr14": 51.07142857142857,
             "relative_volume20": 0.5058117672943799,
@@ -1795,7 +1795,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=65576901900.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<823.2668<999.8231",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<823.2668<999.8221",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.51",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=950.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=4.70;support20=705.0000;atr14=51.0714",
@@ -1823,8 +1823,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 620.0,
           "technical": {
-            "ema20": 661.3152943254119,
-            "ema50": 701.8877436527972,
+            "ema20": 661.3152943259234,
+            "ema50": 701.8892689935003,
             "rsi14": 32.0,
             "atr14": 20.0,
             "relative_volume20": 0.498538986179894,
@@ -1853,7 +1853,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=4732617800.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<661.3153<701.8877",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<661.3153<701.8893",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.50",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=710.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=4.50;support20=620.0000;atr14=20.0000",
@@ -1881,8 +1881,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 153.0,
           "technical": {
-            "ema20": 162.25700842348243,
-            "ema50": 168.6531309069471,
+            "ema20": 162.2570084234183,
+            "ema50": 168.65320967370448,
             "rsi14": 22.727272727272734,
             "atr14": 3.2857142857142856,
             "relative_volume20": 0.49504928754597427,
@@ -1911,7 +1911,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=7209886265.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<162.2570<168.6531",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<162.2570<168.6532",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.50",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=171.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=5.48;support20=153.0000;atr14=3.2857",
@@ -1939,8 +1939,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 470.0,
           "technical": {
-            "ema20": 505.2759474261836,
-            "ema50": 518.0564705402181,
+            "ema20": 505.2759474262082,
+            "ema50": 518.0565537962724,
             "rsi14": 41.379310344827594,
             "atr14": 20.428571428571427,
             "relative_volume20": 0.4753377406417523,
@@ -1969,7 +1969,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=17636692805.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<505.2759<518.0565",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<505.2759<518.0566",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.48",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=560.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=4.41;support20=464.0000;atr14=20.4286",
@@ -1997,8 +1997,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 1540.0,
           "technical": {
-            "ema20": 1596.1186190166993,
-            "ema50": 1601.7562422839003,
+            "ema20": 1596.118619015762,
+            "ema50": 1601.7575462206357,
             "rsi14": 37.2093023255814,
             "atr14": 30.0,
             "relative_volume20": 0.4694123255451067,
@@ -2027,7 +2027,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=5260059750.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<1596.1186<1601.7562",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<1596.1186<1601.7575",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.47",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=1685.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=4.83;support20=1530.0000;atr14=30.0000",
@@ -2055,8 +2055,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 570.0,
           "technical": {
-            "ema20": 603.1902643613711,
-            "ema50": 616.0070894174511,
+            "ema20": 603.1902643610656,
+            "ema50": 616.0065641696958,
             "rsi14": 31.818181818181827,
             "atr14": 16.785714285714285,
             "relative_volume20": 0.46875946854926676,
@@ -2085,7 +2085,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=6296851375.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<603.1903<616.0071",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<603.1903<616.0066",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.47",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=635.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=3.87;support20=570.0000;atr14=16.7857",
@@ -2113,8 +2113,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 1420.0,
           "technical": {
-            "ema20": 1591.4821207225118,
-            "ema50": 1832.1512890909335,
+            "ema20": 1591.4821207133373,
+            "ema50": 1832.1539541009108,
             "rsi14": 43.39622641509434,
             "atr14": 80.71428571428571,
             "relative_volume20": 0.4604314657604101,
@@ -2143,7 +2143,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=35294605425.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<1591.4821<1832.1513",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<1591.4821<1832.1540",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.46",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=1820.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=4.96;support20=1355.0000;atr14=80.7143",
@@ -2171,8 +2171,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 2320.0,
           "technical": {
-            "ema20": 2421.2313744236003,
-            "ema50": 2439.225178462726,
+            "ema20": 2421.2313744226894,
+            "ema50": 2439.22598959708,
             "rsi14": 39.62264150943396,
             "atr14": 62.142857142857146,
             "relative_volume20": 0.45063415049309935,
@@ -2201,7 +2201,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=84389072750.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<2421.2314<2439.2252",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<2421.2314<2439.2260",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.45",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=2630.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=4.99;support20=2280.0000;atr14=62.1429",
@@ -2229,8 +2229,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 234.0,
           "technical": {
-            "ema20": 265.16714732404,
-            "ema50": 308.49621783141333,
+            "ema20": 265.16714732035723,
+            "ema50": 308.49387115340824,
             "rsi14": 39.99999999999999,
             "atr14": 14.571428571428571,
             "relative_volume20": 0.4394892448170391,
@@ -2259,7 +2259,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=19848544130.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<265.1671<308.4962",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<265.1671<308.4939",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.44",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=312.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=5.35;support20=226.0000;atr14=14.5714",
@@ -2287,8 +2287,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 745.0,
           "technical": {
-            "ema20": 767.1947005586333,
-            "ema50": 792.0137071193277,
+            "ema20": 767.1947005583738,
+            "ema50": 792.0134295991463,
             "rsi14": 30.769230769230774,
             "atr14": 17.857142857142858,
             "relative_volume20": 0.432361380700768,
@@ -2317,7 +2317,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=7584891725.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<767.1947<792.0137",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<767.1947<792.0134",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.43",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=815.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=3.92;support20=745.0000;atr14=17.8571",
@@ -2345,8 +2345,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 496.0,
           "technical": {
-            "ema20": 534.4664679756063,
-            "ema50": 604.0639325222414,
+            "ema20": 534.4664679739343,
+            "ema50": 604.0642722804049,
             "rsi14": 41.89944134078212,
             "atr14": 30.071428571428573,
             "relative_volume20": 0.4204762217983293,
@@ -2375,7 +2375,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=6160067910.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<534.4665<604.0639",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<534.4665<604.0643",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.42",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=615.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=3.96;support20=486.0000;atr14=30.0714",
@@ -2403,8 +2403,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 1455.0,
           "technical": {
-            "ema20": 1564.0306754066614,
-            "ema50": 1564.4305443957173,
+            "ema20": 1564.030675408946,
+            "ema50": 1564.4305933698677,
             "rsi14": 22.535211267605646,
             "atr14": 50.357142857142854,
             "relative_volume20": 0.41188110201364714,
@@ -2433,7 +2433,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=30871961900.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<1564.0307<1564.4305",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<1564.0307<1564.4306",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.41",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=1800.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=6.85;support20=1455.0000;atr14=50.3571",
@@ -2461,8 +2461,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 1120.0,
           "technical": {
-            "ema20": 1212.1992459519315,
-            "ema50": 1265.3838829248039,
+            "ema20": 1212.1992459531423,
+            "ema50": 1265.3836911093845,
             "rsi14": 36.708860759493675,
             "atr14": 50.0,
             "relative_volume20": 0.4102481425980046,
@@ -2491,7 +2491,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=59083418925.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<1212.1992<1265.3839",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<1212.1992<1265.3837",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.41",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=1310.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=3.80;support20=1105.0000;atr14=50.0000",
@@ -2519,8 +2519,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 444.0,
           "technical": {
-            "ema20": 466.34857441707373,
-            "ema50": 501.0834168664729,
+            "ema20": 466.34857441634574,
+            "ema50": 501.08441063359317,
             "rsi14": 28.205128205128204,
             "atr14": 12.428571428571429,
             "relative_volume20": 0.40083932187493543,
@@ -2549,7 +2549,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=24187517495.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<466.3486<501.0834",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<466.3486<501.0844",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.40",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=535.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=7.32;support20=434.0000;atr14=12.4286",
@@ -2577,8 +2577,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 2920.0,
           "technical": {
-            "ema20": 3155.767324913399,
-            "ema50": 3432.755839112599,
+            "ema20": 3155.767324911173,
+            "ema50": 3432.755386101714,
             "rsi14": 54.166666666666664,
             "atr14": 122.85714285714286,
             "relative_volume20": 0.3970470044539985,
@@ -2607,7 +2607,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=119065153450.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<3155.7673<3432.7558",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<3155.7673<3432.7554",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.40",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=3480.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=4.56;support20=2820.0000;atr14=122.8571",
@@ -2635,8 +2635,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 1075.0,
           "technical": {
-            "ema20": 1135.4438633207271,
-            "ema50": 1207.0537402615348,
+            "ema20": 1135.4438633198693,
+            "ema50": 1207.0542014347777,
             "rsi14": 35.9375,
             "atr14": 36.785714285714285,
             "relative_volume20": 0.38229045205369533,
@@ -2665,7 +2665,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=45275385050.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<1135.4439<1207.0537",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<1135.4439<1207.0542",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.38",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=1260.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=5.03;support20=1080.0000;atr14=36.7857",
@@ -2693,8 +2693,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 8925.0,
           "technical": {
-            "ema20": 9700.239684279155,
-            "ema50": 10185.224969803638,
+            "ema20": 9700.239684275843,
+            "ema50": 10185.211680464061,
             "rsi14": 24.793388429752056,
             "atr14": 323.2142857142857,
             "relative_volume20": 0.38210634790317155,
@@ -2723,7 +2723,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=151695267375.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<9700.2397<10185.2250",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<9700.2397<10185.2117",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.38",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=10900.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=6.11;support20=8800.0000;atr14=323.2143",
@@ -2751,8 +2751,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 600.0,
           "technical": {
-            "ema20": 707.8993125217486,
-            "ema50": 923.3899365791234,
+            "ema20": 707.8993125185918,
+            "ema50": 923.3883132901207,
             "rsi14": 30.882352941176478,
             "atr14": 49.642857142857146,
             "relative_volume20": 0.3730345839025326,
@@ -2781,7 +2781,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=361703647975.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<707.8993<923.3899",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<707.8993<923.3883",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.37",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=810.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=4.23;support20=575.0000;atr14=49.6429",
@@ -2809,8 +2809,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 384.0,
           "technical": {
-            "ema20": 425.0642218231893,
-            "ema50": 467.3073786006518,
+            "ema20": 425.0642218226308,
+            "ema50": 467.3083937939627,
             "rsi14": 4.347826086956516,
             "atr14": 12.285714285714286,
             "relative_volume20": 0.3575609727284004,
@@ -2839,7 +2839,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=7128873620.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<425.0642<467.3074",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<425.0642<467.3084",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.36",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=486.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=8.30;support20=382.0000;atr14=12.2857",
@@ -2867,8 +2867,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 310.0,
           "technical": {
-            "ema20": 359.93498965771585,
-            "ema50": 450.14480726269835,
+            "ema20": 359.9349896563321,
+            "ema50": 450.1449358198413,
             "rsi14": 33.76623376623377,
             "atr14": 22.571428571428573,
             "relative_volume20": 0.35113573310024165,
@@ -2897,7 +2897,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=84428251520.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<359.9350<450.1448",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<359.9350<450.1449",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.35",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=426.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=5.14;support20=302.0000;atr14=22.5714",
@@ -2925,8 +2925,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 1295.0,
           "technical": {
-            "ema20": 1420.8840196540837,
-            "ema50": 1591.629775345265,
+            "ema20": 1420.8840196512008,
+            "ema50": 1591.6326036024086,
             "rsi14": 30.434782608695656,
             "atr14": 41.785714285714285,
             "relative_volume20": 0.3440120000614338,
@@ -2955,7 +2955,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=39944717400.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<1420.8840<1591.6298",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<1420.8840<1591.6326",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.34",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=1550.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=6.10;support20=1295.0000;atr14=41.7857",
@@ -2983,8 +2983,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 695.0,
           "technical": {
-            "ema20": 711.8461024088579,
-            "ema50": 748.4094644289007,
+            "ema20": 711.8461024088614,
+            "ema50": 748.4131028001033,
             "rsi14": 42.857142857142854,
             "atr14": 20.0,
             "relative_volume20": 0.33361235977715226,
@@ -3013,7 +3013,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=25330485200.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<711.8461<748.4095",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<711.8461<748.4131",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.33",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=755.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=3.00;support20=680.0000;atr14=20.0000",
@@ -3041,8 +3041,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 910.0,
           "technical": {
-            "ema20": 972.4934885433463,
-            "ema50": 1000.4824312918306,
+            "ema20": 972.4934885430326,
+            "ema50": 1000.4828149226702,
             "rsi14": 28.57142857142857,
             "atr14": 27.5,
             "relative_volume20": 0.28923238612430935,
@@ -3071,7 +3071,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=13244139950.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<972.4935<1000.4824",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<972.4935<1000.4828",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.29",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=1080.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=6.18;support20=910.0000;atr14=27.5000",
@@ -3099,8 +3099,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 1810.0,
           "technical": {
-            "ema20": 1948.9803391015182,
-            "ema50": 2118.044090006697,
+            "ema20": 1948.9803390959542,
+            "ema50": 2118.0453694563575,
             "rsi14": 54.83870967741936,
             "atr14": 101.42857142857143,
             "relative_volume20": 0.28509467806408284,
@@ -3129,7 +3129,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=71904919900.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<1948.9803<2118.0441",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<1948.9803<2118.0454",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.29",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=2270.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=4.54;support20=1710.0000;atr14=101.4286",
@@ -3157,8 +3157,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 254.0,
           "technical": {
-            "ema20": 265.45179754410583,
-            "ema50": 268.0644683520138,
+            "ema20": 265.45179754407985,
+            "ema50": 268.0649291171386,
             "rsi14": 28.125,
             "atr14": 8.428571428571429,
             "relative_volume20": 0.14633697962292647,
@@ -3187,7 +3187,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=3787115450.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<265.4518<268.0645",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<265.4518<268.0649",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.15",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=296.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=4.98;support20=248.0000;atr14=8.4286",
@@ -3215,8 +3215,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 5525.0,
           "technical": {
-            "ema20": 5544.283335457842,
-            "ema50": 5313.850401424296,
+            "ema20": 5544.283335455302,
+            "ema50": 5313.8552631289485,
             "rsi14": 43.75,
             "atr14": 155.35714285714286,
             "relative_volume20": 0.6729174862921088,
@@ -3244,7 +3244,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=219982395625.00",
-            "price_structure": "warning|technical_engine|2026-12-16T00:00:00+00:00|mixed close=5525.0000,ema20=5544.2833,ema50=5313.8504",
+            "price_structure": "warning|technical_engine|2026-12-16T00:00:00+00:00|mixed close=5525.0000,ema20=5544.2833,ema50=5313.8553",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.67",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=5900.0000",
             "risk_reward": "warning|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=1.15;support20=5200.0000;atr14=155.3571",
@@ -3272,8 +3272,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 1650.0,
           "technical": {
-            "ema20": 1663.322699088055,
-            "ema50": 1659.1042872177893,
+            "ema20": 1663.3226990881994,
+            "ema50": 1659.1045351494224,
             "rsi14": 50.0,
             "atr14": 25.0,
             "relative_volume20": 0.46543836473614686,
@@ -3301,7 +3301,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=2867348375.00",
-            "price_structure": "warning|technical_engine|2026-12-16T00:00:00+00:00|mixed close=1650.0000,ema20=1663.3227,ema50=1659.1043",
+            "price_structure": "warning|technical_engine|2026-12-16T00:00:00+00:00|mixed close=1650.0000,ema20=1663.3227,ema50=1659.1045",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.47",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=1720.0000",
             "risk_reward": "warning|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=1.40;support20=1600.0000;atr14=25.0000",
@@ -3329,8 +3329,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 1080.0,
           "technical": {
-            "ema20": 1091.2179282486736,
-            "ema50": 1055.71793389456,
+            "ema20": 1091.2179282488253,
+            "ema50": 1055.7192113036301,
             "rsi14": 43.24324324324324,
             "atr14": 26.785714285714285,
             "relative_volume20": 0.42408391809740276,
@@ -3358,7 +3358,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=4914881325.00",
-            "price_structure": "warning|technical_engine|2026-12-16T00:00:00+00:00|mixed close=1080.0000,ema20=1091.2179,ema50=1055.7179",
+            "price_structure": "warning|technical_engine|2026-12-16T00:00:00+00:00|mixed close=1080.0000,ema20=1091.2179,ema50=1055.7192",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.42",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=1150.0000",
             "risk_reward": "warning|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=1.56;support20=1035.0000;atr14=26.7857",
@@ -3386,8 +3386,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 302.0,
           "technical": {
-            "ema20": 303.1830035374992,
-            "ema50": 291.171498642766,
+            "ema20": 303.1830035373421,
+            "ema50": 291.1717508596367,
             "rsi14": 46.34146341463415,
             "atr14": 11.428571428571429,
             "relative_volume20": 0.40462989956850687,
@@ -3415,7 +3415,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=11982248240.00",
-            "price_structure": "warning|technical_engine|2026-12-16T00:00:00+00:00|mixed close=302.0000,ema20=303.1830,ema50=291.1715",
+            "price_structure": "warning|technical_engine|2026-12-16T00:00:00+00:00|mixed close=302.0000,ema20=303.1830,ema50=291.1718",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.40",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=338.0000",
             "risk_reward": "warning|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=1.12;support20=270.0000;atr14=11.4286",
@@ -3443,8 +3443,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 320.0,
           "technical": {
-            "ema20": 327.3614667555975,
-            "ema50": 325.83094903462995,
+            "ema20": 327.3614667557258,
+            "ema50": 325.831451427782,
             "rsi14": 33.33333333333333,
             "atr14": 8.0,
             "relative_volume20": 0.36948211466189534,
@@ -3472,7 +3472,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=9844469290.00",
-            "price_structure": "warning|technical_engine|2026-12-16T00:00:00+00:00|mixed close=320.0000,ema20=327.3615,ema50=325.8309",
+            "price_structure": "warning|technical_engine|2026-12-16T00:00:00+00:00|mixed close=320.0000,ema20=327.3615,ema50=325.8315",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.37",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=348.0000",
             "risk_reward": "warning|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=1.56;support20=302.0000;atr14=8.0000",
@@ -3499,8 +3499,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 505.0,
           "technical": {
-            "ema20": 507.6719090379282,
-            "ema50": 506.34109957167885,
+            "ema20": 507.67190903770836,
+            "ema50": 506.3411240587536,
             "rsi14": 40.0,
             "atr14": 8.571428571428571,
             "relative_volume20": 0.2301222474255776,
@@ -3555,8 +3555,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 39.0,
           "technical": {
-            "ema20": 40.18768575929877,
-            "ema50": 43.014162408752476,
+            "ema20": 40.18768575922815,
+            "ema50": 43.01427872235794,
             "rsi14": 33.33333333333333,
             "atr14": 1.6428571428571428,
             "relative_volume20": 1.365868014983302,
@@ -3584,7 +3584,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=1687277125.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<40.1877<43.0142",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<40.1877<43.0143",
             "volume_confirmation": "neutral|technical_engine|2026-12-16T00:00:00+00:00|rvol20=1.37",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=43.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=2.00;support20=37.0000;atr14=1.6429",
@@ -3611,8 +3611,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 220.0,
           "technical": {
-            "ema20": 242.81237525257058,
-            "ema50": 251.2699385677548,
+            "ema20": 242.81237525279255,
+            "ema50": 251.27031934176853,
             "rsi14": 31.42857142857143,
             "atr14": 9.285714285714286,
             "relative_volume20": 1.3557812041264667,
@@ -3640,7 +3640,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=2712769210.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<242.8124<251.2699",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<242.8124<251.2703",
             "volume_confirmation": "neutral|technical_engine|2026-12-16T00:00:00+00:00|rvol20=1.36",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=274.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=5.82;support20=224.0000;atr14=9.2857",
@@ -3667,8 +3667,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 3290.0,
           "technical": {
-            "ema20": 3488.4146765125606,
-            "ema50": 3492.8498892135767,
+            "ema20": 3488.4146765079413,
+            "ema50": 3492.8514686299036,
             "rsi14": 23.63636363636364,
             "atr14": 72.85714285714286,
             "relative_volume20": 1.3512317089896293,
@@ -3696,7 +3696,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=121109811550.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<3488.4147<3492.8499",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<3488.4147<3492.8515",
             "volume_confirmation": "neutral|technical_engine|2026-12-16T00:00:00+00:00|rvol20=1.35",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=3710.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=5.76;support20=3250.0000;atr14=72.8571",
@@ -3723,8 +3723,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 1485.0,
           "technical": {
-            "ema20": 1590.3634978877194,
-            "ema50": 1708.8102554296524,
+            "ema20": 1590.3634978885195,
+            "ema50": 1708.8108329165007,
             "rsi14": 37.96296296296296,
             "atr14": 61.785714285714285,
             "relative_volume20": 1.2800783721452333,
@@ -3752,7 +3752,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=1540519475.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<1590.3635<1708.8103",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<1590.3635<1708.8108",
             "volume_confirmation": "neutral|technical_engine|2026-12-16T00:00:00+00:00|rvol20=1.28",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=1680.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=3.16;support20=1475.0000;atr14=61.7857",
@@ -3779,8 +3779,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 222.0,
           "technical": {
-            "ema20": 261.5975718106073,
-            "ema50": 317.1682528691836,
+            "ema20": 261.59757181091356,
+            "ema50": 317.16863854061233,
             "rsi14": 33.33333333333333,
             "atr14": 13.142857142857142,
             "relative_volume20": 1.179550813458638,
@@ -3808,7 +3808,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=16999576620.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<261.5976<317.1683",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<261.5976<317.1686",
             "volume_confirmation": "neutral|technical_engine|2026-12-16T00:00:00+00:00|rvol20=1.18",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=316.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=7.15;support20=228.0000;atr14=13.1429",
@@ -3835,8 +3835,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 1390.0,
           "technical": {
-            "ema20": 1420.3421605040671,
-            "ema50": 1464.6566893846853,
+            "ema20": 1420.342160504096,
+            "ema50": 1464.6577382477242,
             "rsi14": 30.612244897959187,
             "atr14": 40.0,
             "relative_volume20": 1.1784674703201914,
@@ -3864,7 +3864,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=3811481850.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<1420.3422<1464.6567",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<1420.3422<1464.6577",
             "volume_confirmation": "neutral|technical_engine|2026-12-16T00:00:00+00:00|rvol20=1.18",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=1545.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=3.88;support20=1375.0000;atr14=40.0000",
@@ -3891,8 +3891,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 1000.0,
           "technical": {
-            "ema20": 1034.563587935467,
-            "ema50": 1074.249930021644,
+            "ema20": 1034.563587936696,
+            "ema50": 1074.2526174781076,
             "rsi14": 41.81818181818182,
             "atr14": 33.57142857142857,
             "relative_volume20": 1.1114210124452268,
@@ -3920,7 +3920,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=42335583050.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<1034.5636<1074.2499",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<1034.5636<1074.2526",
             "volume_confirmation": "neutral|technical_engine|2026-12-16T00:00:00+00:00|rvol20=1.11",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=1145.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=4.32;support20=990.0000;atr14=33.5714",
@@ -3947,8 +3947,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 23.0,
           "technical": {
-            "ema20": 25.442409026859163,
-            "ema50": 28.226220592001738,
+            "ema20": 25.4424090268361,
+            "ema50": 28.226229366536884,
             "rsi14": 16.666666666666657,
             "atr14": 1.4285714285714286,
             "relative_volume20": 1.0330634167298356,
@@ -4003,8 +4003,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 344.0,
           "technical": {
-            "ema20": 367.00932963033125,
-            "ema50": 380.01105125614464,
+            "ema20": 367.0093296307816,
+            "ema50": 380.0117358739451,
             "rsi14": 35.55555555555554,
             "atr14": 10.428571428571429,
             "relative_volume20": 0.9540189641701718,
@@ -4032,7 +4032,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=8141293390.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<367.0093<380.0111",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<367.0093<380.0117",
             "volume_confirmation": "neutral|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.95",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=396.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=4.99;support20=350.0000;atr14=10.4286",
@@ -4059,8 +4059,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 1140.0,
           "technical": {
-            "ema20": 1173.2547368280602,
-            "ema50": 1182.393965586216,
+            "ema20": 1173.254736827743,
+            "ema50": 1182.394522667168,
             "rsi14": 41.935483870967744,
             "atr14": 23.571428571428573,
             "relative_volume20": 0.9464349110834586,
@@ -4088,7 +4088,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=3109972425.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<1173.2547<1182.3940",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<1173.2547<1182.3945",
             "volume_confirmation": "neutral|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.95",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=1220.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=3.39;support20=1140.0000;atr14=23.5714",
@@ -4115,8 +4115,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 328.0,
           "technical": {
-            "ema20": 338.10542203014336,
-            "ema50": 339.35415255407185,
+            "ema20": 338.1054220301361,
+            "ema50": 339.354156635251,
             "rsi14": 41.379310344827594,
             "atr14": 7.0,
             "relative_volume20": 0.9009426660517341,
@@ -4171,8 +4171,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 2880.0,
           "technical": {
-            "ema20": 2989.0532653936953,
-            "ema50": 3003.485196964176,
+            "ema20": 2989.0532653926143,
+            "ema50": 3003.486482535604,
             "rsi14": 27.272727272727266,
             "atr14": 68.57142857142857,
             "relative_volume20": 0.8858611477282801,
@@ -4200,7 +4200,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=589608217700.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<2989.0533<3003.4852",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<2989.0533<3003.4865",
             "volume_confirmation": "neutral|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.89",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=3160.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=3.11;support20=2790.0000;atr14=68.5714",
@@ -4227,8 +4227,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 4630.0,
           "technical": {
-            "ema20": 5319.137651759374,
-            "ema50": 5886.596567999724,
+            "ema20": 5319.13765175914,
+            "ema50": 5886.5823348874765,
             "rsi14": 24.691358024691354,
             "atr14": 193.21428571428572,
             "relative_volume20": 0.8686220091529044,
@@ -4256,7 +4256,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=7891685550.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<5319.1377<5886.5966",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<5319.1377<5886.5823",
             "volume_confirmation": "neutral|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.87",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=6150.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=7.87;support20=4580.0000;atr14=193.2143",
@@ -4283,8 +4283,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 565.0,
           "technical": {
-            "ema20": 629.8525925859085,
-            "ema50": 728.9470414415628,
+            "ema20": 629.8525925884561,
+            "ema50": 728.9424011408818,
             "rsi14": 52.4390243902439,
             "atr14": 50.714285714285715,
             "relative_volume20": 0.8303723729881655,
@@ -4312,7 +4312,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=84035219725.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<629.8526<728.9470",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<629.8526<728.9424",
             "volume_confirmation": "neutral|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.83",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=750.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=3.08;support20=505.0000;atr14=50.7143",
@@ -4338,8 +4338,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 510.0,
           "technical": {
-            "ema20": 537.554858349988,
-            "ema50": 563.4117174545007,
+            "ema20": 537.5548583500564,
+            "ema50": 563.4118878437297,
             "rsi14": 31.818181818181827,
             "atr14": 16.428571428571427,
             "relative_volume20": 0.9572324131484388,
@@ -4367,7 +4367,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "neutral|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=237794000.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<537.5549<563.4117",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<537.5549<563.4119",
             "volume_confirmation": "neutral|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.96",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=565.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=3.35;support20=510.0000;atr14=16.4286",
@@ -4394,8 +4394,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 740.0,
           "technical": {
-            "ema20": 765.5969432629843,
-            "ema50": 778.7417529784589,
+            "ema20": 765.5969432632005,
+            "ema50": 778.7423967844682,
             "rsi14": 17.647058823529406,
             "atr14": 24.285714285714285,
             "relative_volume20": 0.6843694621636166,
@@ -4424,7 +4424,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "neutral|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=973249250.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<765.5969<778.7418",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<765.5969<778.7424",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.68",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=810.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=2.88;support20=725.0000;atr14=24.2857",
@@ -4451,8 +4451,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 400.0,
           "technical": {
-            "ema20": 419.0175799068776,
-            "ema50": 438.0987676302792,
+            "ema20": 419.0175799071875,
+            "ema50": 438.09888190329514,
             "rsi14": 14.285714285714292,
             "atr14": 7.571428571428571,
             "relative_volume20": 0.47436480603028136,
@@ -4481,7 +4481,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "neutral|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=224601150.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<419.0176<438.0988",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<419.0176<438.0989",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.47",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=440.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=5.28;support20=400.0000;atr14=7.5714",
@@ -4508,8 +4508,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 810.0,
           "technical": {
-            "ema20": 820.3532007139246,
-            "ema50": 825.9374293124009,
+            "ema20": 820.353200710213,
+            "ema50": 825.9382128987955,
             "rsi14": 32.14285714285715,
             "atr14": 25.0,
             "relative_volume20": 0.2708223012330736,
@@ -4538,7 +4538,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "neutral|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=500035525.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<820.3532<825.9374",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<820.3532<825.9382",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.27",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=870.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=2.40;support20=790.0000;atr14=25.0000",
@@ -4565,8 +4565,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 2220.0,
           "technical": {
-            "ema20": 2257.760080884947,
-            "ema50": 2340.5988075774862,
+            "ema20": 2257.7600808849757,
+            "ema50": 2340.599219776579,
             "rsi14": 35.294117647058826,
             "atr14": 42.857142857142854,
             "relative_volume20": 1.1032154064804127,
@@ -4595,7 +4595,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=1190887700.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<2257.7601<2340.5988",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<2257.7601<2340.5992",
             "volume_confirmation": "neutral|technical_engine|2026-12-16T00:00:00+00:00|rvol20=1.10",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=2290.0000",
             "risk_reward": "warning|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=1.63;support20=2190.0000;atr14=42.8571",
@@ -4622,8 +4622,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 955.0,
           "technical": {
-            "ema20": 981.0430432869658,
-            "ema50": 1013.8159371279279,
+            "ema20": 981.0430432871782,
+            "ema50": 1013.8166860243,
             "rsi14": 46.15384615384615,
             "atr14": 27.5,
             "relative_volume20": 0.8315863842207063,
@@ -4652,7 +4652,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=6141531200.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<981.0430<1013.8159",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<981.0430<1013.8167",
             "volume_confirmation": "neutral|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.83",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=1030.0000",
             "risk_reward": "warning|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=1.15;support20=890.0000;atr14=27.5000",
@@ -4680,8 +4680,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 78.0,
           "technical": {
-            "ema20": 80.36579068246547,
-            "ema50": 94.05067923726209,
+            "ema20": 80.3657906825563,
+            "ema50": 94.05097185780636,
             "rsi14": 46.875,
             "atr14": 4.428571428571429,
             "relative_volume20": 0.6387938169019636,
@@ -4710,7 +4710,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=2631355200.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<80.3658<94.0507",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<80.3658<94.0510",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.64",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=90.0000",
             "risk_reward": "warning|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=1.50;support20=70.0000;atr14=4.4286",
@@ -4738,8 +4738,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 3450.0,
           "technical": {
-            "ema20": 3561.024139073709,
-            "ema50": 3726.2601288138976,
+            "ema20": 3561.024139086361,
+            "ema50": 3726.2832293081206,
             "rsi14": 52.17391304347826,
             "atr14": 157.14285714285714,
             "relative_volume20": 0.4557208776129483,
@@ -4768,7 +4768,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=44924283550.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<3561.0241<3726.2601",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<3561.0241<3726.2832",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.46",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=3950.0000",
             "risk_reward": "warning|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=1.56;support20=3130.0000;atr14=157.1429",
@@ -4796,8 +4796,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 7750.0,
           "technical": {
-            "ema20": 7784.594504959834,
-            "ema50": 7899.574227620459,
+            "ema20": 7784.594504959942,
+            "ema50": 7899.574640839847,
             "rsi14": 46.15384615384615,
             "atr14": 62.5,
             "relative_volume20": 0.23598161278916122,
@@ -4826,7 +4826,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=1975714750.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<7784.5945<7899.5742",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<7784.5945<7899.5746",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.24",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=7875.0000",
             "risk_reward": "warning|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=1.67;support20=7675.0000;atr14=62.5000",
@@ -4858,8 +4858,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 366.0,
           "technical": {
-            "ema20": 357.30654114857595,
-            "ema50": 350.19510876287393,
+            "ema20": 357.3065411485716,
+            "ema50": 350.1951144765247,
             "rsi14": 59.25925925925926,
             "atr14": 8.714285714285714,
             "relative_volume20": 1.3045514565507053,
@@ -4917,8 +4917,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 4380.0,
           "technical": {
-            "ema20": 4323.470940676025,
-            "ema50": 4318.938780975734,
+            "ema20": 4323.470940678854,
+            "ema50": 4318.942821343082,
             "rsi14": 64.77272727272728,
             "atr14": 117.85714285714286,
             "relative_volume20": 0.9158820878886333,
@@ -4946,7 +4946,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=12107557550.00",
-            "price_structure": "positive|technical_engine|2026-12-16T00:00:00+00:00|close>4323.4709>4318.9388",
+            "price_structure": "positive|technical_engine|2026-12-16T00:00:00+00:00|close>4323.4709>4318.9428",
             "volume_confirmation": "neutral|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.92",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=4520.0000",
             "risk_reward": "negative|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=0.50;support20=4100.0000;atr14=117.8571",
@@ -4977,8 +4977,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 24825.0,
           "technical": {
-            "ema20": 24700.718733986043,
-            "ema50": 24543.836410762597,
+            "ema20": 24700.718733997335,
+            "ema50": 24543.840160345928,
             "rsi14": 60.3448275862069,
             "atr14": 612.5,
             "relative_volume20": 0.7808419264445556,
@@ -5007,7 +5007,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=61499096500.00",
-            "price_structure": "positive|technical_engine|2026-12-16T00:00:00+00:00|close>24700.7187>24543.8364",
+            "price_structure": "positive|technical_engine|2026-12-16T00:00:00+00:00|close>24700.7187>24543.8402",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.78",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=25700.0000",
             "risk_reward": "negative|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=0.49;support20=23025.0000;atr14=612.5000",
@@ -5038,8 +5038,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 2690.0,
           "technical": {
-            "ema20": 2621.678612093668,
-            "ema50": 2562.7555295726434,
+            "ema20": 2621.678612089812,
+            "ema50": 2562.7605494229842,
             "rsi14": 62.893081761006286,
             "atr14": 215.71428571428572,
             "relative_volume20": 0.7763946693472763,
@@ -5068,7 +5068,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=98032840950.00",
-            "price_structure": "positive|technical_engine|2026-12-16T00:00:00+00:00|close>2621.6786>2562.7555",
+            "price_structure": "positive|technical_engine|2026-12-16T00:00:00+00:00|close>2621.6786>2562.7605",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.78",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=2960.0000",
             "risk_reward": "negative|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=0.37;support20=1960.0000;atr14=215.7143",
@@ -5099,8 +5099,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 24900.0,
           "technical": {
-            "ema20": 24847.180196733378,
-            "ema50": 24836.127289371903,
+            "ema20": 24847.180196736732,
+            "ema50": 24836.101572841842,
             "rsi14": 53.125,
             "atr14": 225.0,
             "relative_volume20": 0.62240463284788,
@@ -5129,7 +5129,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=22363752000.00",
-            "price_structure": "positive|technical_engine|2026-12-16T00:00:00+00:00|close>24847.1802>24836.1273",
+            "price_structure": "positive|technical_engine|2026-12-16T00:00:00+00:00|close>24847.1802>24836.1016",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.62",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=25450.0000",
             "risk_reward": "negative|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=0.65;support20=24050.0000;atr14=225.0000",
@@ -5160,8 +5160,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 286.0,
           "technical": {
-            "ema20": 259.9278723733325,
-            "ema50": 374.7262757349103,
+            "ema20": 259.92787239203506,
+            "ema50": 374.7933703199594,
             "rsi14": 56.14035087719298,
             "atr14": 23.071428571428573,
             "relative_volume20": 7.191061568278502,
@@ -5190,7 +5190,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=4421304140.00",
-            "price_structure": "warning|technical_engine|2026-12-16T00:00:00+00:00|mixed close=286.0000,ema20=259.9279,ema50=374.7263",
+            "price_structure": "warning|technical_engine|2026-12-16T00:00:00+00:00|mixed close=286.0000,ema20=259.9279,ema50=374.7934",
             "volume_confirmation": "positive|technical_engine|2026-12-16T00:00:00+00:00|rvol20=7.19",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=336.0000",
             "risk_reward": "negative|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=0.48;support20=181.0000;atr14=23.0714",
@@ -5220,8 +5220,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 1695.0,
           "technical": {
-            "ema20": 1690.9604002967828,
-            "ema50": 1692.7308114512343,
+            "ema20": 1690.9604002953383,
+            "ema50": 1692.733371370849,
             "rsi14": 52.7027027027027,
             "atr14": 47.5,
             "relative_volume20": 1.0433938389039183,
@@ -5250,7 +5250,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=3048091325.00",
-            "price_structure": "warning|technical_engine|2026-12-16T00:00:00+00:00|mixed close=1695.0000,ema20=1690.9604,ema50=1692.7308",
+            "price_structure": "warning|technical_engine|2026-12-16T00:00:00+00:00|mixed close=1695.0000,ema20=1690.9604,ema50=1692.7334",
             "volume_confirmation": "neutral|technical_engine|2026-12-16T00:00:00+00:00|rvol20=1.04",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=1770.0000",
             "risk_reward": "negative|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=0.62;support20=1575.0000;atr14=47.5000",
@@ -5280,8 +5280,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 1305.0,
           "technical": {
-            "ema20": 1345.4605333076545,
-            "ema50": 1297.0155172020445,
+            "ema20": 1345.4605333142417,
+            "ema50": 1297.0203380949024,
             "rsi14": 51.94805194805195,
             "atr14": 60.714285714285715,
             "relative_volume20": 3.4937909864657457,
@@ -5310,7 +5310,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "neutral|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=713738500.00",
-            "price_structure": "warning|technical_engine|2026-12-16T00:00:00+00:00|mixed close=1305.0000,ema20=1345.4605,ema50=1297.0155",
+            "price_structure": "warning|technical_engine|2026-12-16T00:00:00+00:00|mixed close=1305.0000,ema20=1345.4605,ema50=1297.0203",
             "volume_confirmation": "positive|technical_engine|2026-12-16T00:00:00+00:00|rvol20=3.49",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=1490.0000",
             "risk_reward": "negative|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=0.86;support20=1090.0000;atr14=60.7143",
@@ -5342,8 +5342,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 2810.0,
           "technical": {
-            "ema20": 2699.7336946521477,
-            "ema50": 2681.845400842776,
+            "ema20": 2699.733694651867,
+            "ema50": 2681.8499758445914,
             "rsi14": 71.69811320754718,
             "atr14": 86.42857142857143,
             "relative_volume20": 0.5629754020029719,
@@ -5372,7 +5372,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=23241902500.00",
-            "price_structure": "positive|technical_engine|2026-12-16T00:00:00+00:00|close>2699.7337>2681.8454",
+            "price_structure": "positive|technical_engine|2026-12-16T00:00:00+00:00|close>2699.7337>2681.8500",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.56",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=2880.0000",
             "risk_reward": "negative|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=0.21;support20=2470.0000;atr14=86.4286",
@@ -5404,8 +5404,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 690.0,
           "technical": {
-            "ema20": 671.511246042619,
-            "ema50": 661.8929884130474,
+            "ema20": 671.5112460425578,
+            "ema50": 661.8934424442266,
             "rsi14": 70.96774193548387,
             "atr14": 26.785714285714285,
             "relative_volume20": 0.36990965633086664,
@@ -5434,7 +5434,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=8833513825.00",
-            "price_structure": "positive|technical_engine|2026-12-16T00:00:00+00:00|close>671.5112>661.8930",
+            "price_structure": "positive|technical_engine|2026-12-16T00:00:00+00:00|close>671.5112>661.8934",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.37",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=720.0000",
             "risk_reward": "negative|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=0.38;support20=610.0000;atr14=26.7857",
@@ -5465,8 +5465,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 2140.0,
           "technical": {
-            "ema20": 2107.3999375504172,
-            "ema50": 2152.3302839614557,
+            "ema20": 2107.3999375493504,
+            "ema50": 2152.332944890255,
             "rsi14": 61.81818181818182,
             "atr14": 67.14285714285714,
             "relative_volume20": 0.740350621570492,
@@ -5495,7 +5495,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=318213889600.00",
-            "price_structure": "warning|technical_engine|2026-12-16T00:00:00+00:00|mixed close=2140.0000,ema20=2107.3999,ema50=2152.3303",
+            "price_structure": "warning|technical_engine|2026-12-16T00:00:00+00:00|mixed close=2140.0000,ema20=2107.3999,ema50=2152.3329",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.74",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=2250.0000",
             "risk_reward": "negative|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=0.73;support20=1990.0000;atr14=67.1429",
@@ -5526,8 +5526,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 380.0,
           "technical": {
-            "ema20": 375.76886133060464,
-            "ema50": 383.70027116321273,
+            "ema20": 375.7688613301217,
+            "ema50": 383.70189241162575,
             "rsi14": 69.64285714285714,
             "atr14": 20.142857142857142,
             "relative_volume20": 0.21728538641412112,
@@ -5556,7 +5556,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=66851712330.00",
-            "price_structure": "warning|technical_engine|2026-12-16T00:00:00+00:00|mixed close=380.0000,ema20=375.7689,ema50=383.7003",
+            "price_structure": "warning|technical_engine|2026-12-16T00:00:00+00:00|mixed close=380.0000,ema20=375.7689,ema50=383.7019",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.22",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=418.0000",
             "risk_reward": "negative|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=0.44;support20=294.0000;atr14=20.1429",
@@ -5587,8 +5587,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 3550.0,
           "technical": {
-            "ema20": 3604.847743151895,
-            "ema50": 3726.0127143444415,
+            "ema20": 3604.8477431531737,
+            "ema50": 3726.0295185995465,
             "rsi14": 62.40601503759399,
             "atr14": 159.28571428571428,
             "relative_volume20": 0.766502242338504,
@@ -5617,7 +5617,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=143091147950.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<3604.8477<3726.0127",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<3604.8477<3726.0295",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.77",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=3840.0000",
             "risk_reward": "negative|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=0.56;support20=3030.0000;atr14=159.2857",
@@ -5648,8 +5648,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 1765.0,
           "technical": {
-            "ema20": 1799.2817712158587,
-            "ema50": 1867.374931095258,
+            "ema20": 1799.2817712136462,
+            "ema50": 1867.3802019381164,
             "rsi14": 56.70103092783505,
             "atr14": 71.42857142857143,
             "relative_volume20": 0.41121902235053187,
@@ -5678,7 +5678,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "positive|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=33586503625.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<1799.2818<1867.3749",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<1799.2818<1867.3802",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.41",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=1920.0000",
             "risk_reward": "negative|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=0.60;support20=1505.0000;atr14=71.4286",
@@ -5709,8 +5709,8 @@
           "signal_timestamp": "2026-12-16T00:00:00+00:00",
           "signal_close": 123000.0,
           "technical": {
-            "ema20": 134299.9912671577,
-            "ema50": 151999.6657146803,
+            "ema20": 134299.9912669151,
+            "ema50": 151999.5908556519,
             "rsi14": 0.4739336492890942,
             "atr14": 1585.7142857142858,
             "relative_volume20": 0.5660377358490566,
@@ -5739,7 +5739,7 @@
           "audit": {
             "data_freshness": "positive|technical_engine|2026-12-16T00:00:00+00:00|valid",
             "liquidity": "negative|technical_engine|2026-12-16T00:00:00+00:00|avg_value20=70178375.00",
-            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<134299.9913<151999.6657",
+            "price_structure": "negative|technical_engine|2026-12-16T00:00:00+00:00|close<134299.9913<151999.5909",
             "volume_confirmation": "warning|technical_engine|2026-12-16T00:00:00+00:00|rvol20=0.57",
             "resistance": "neutral|technical_engine|2026-12-16T00:00:00+00:00|room_to_resistance20=145400.0000",
             "risk_reward": "positive|technical_engine|2026-12-16T00:00:00+00:00|proxy_rr=14.13;support20=124950.0000;atr14=1585.7143",
