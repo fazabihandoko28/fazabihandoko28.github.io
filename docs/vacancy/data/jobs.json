@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-17T13:14:43.349058+00:00",
+  "generated_at": "2026-12-17T22:09:23.699088+00:00",
   "sources_attempted": 6,
   "sources_healthy": 6,
-  "raw_jobs": 1333,
-  "matching_jobs": 65,
+  "raw_jobs": 1324,
+  "matching_jobs": 63,
   "source_status": [
     {
       "name": "Grab",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 415
+      "jobs": 412
     },
     {
       "name": "Publicis Groupe",
@@ -33,7 +33,7 @@
       "name": "NielsenIQ",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 418
+      "jobs": 412
     },
     {
       "name": "Visa",
@@ -68,15 +68,6 @@
       "location": "Jakarta, Indonesia",
       "url": "https://jobs.smartrecruiters.com/Grab/744000166575899-country-grabkios-commercial-manager",
       "published_at": "2026-12-11T02:51:34.087Z",
-      "source_verified": true
-    },
-    {
-      "id": "sr-744000166578119",
-      "title": "Intern [GIP]- Marketing & Partnership Execution",
-      "company": "Grab",
-      "location": "Manado, Indonesia",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000166578119-intern-gip-marketing-partnership-execution",
-      "published_at": "2026-12-11T03:50:13.707Z",
       "source_verified": true
     },
     {
@@ -410,15 +401,6 @@
       "location": "Bangkok, Thailand",
       "url": "https://jobs.smartrecruiters.com/Grab/744000167084124-grabfood-marketing-associate",
       "published_at": "2026-12-15T04:22:38.737Z",
-      "source_verified": true
-    },
-    {
-      "id": "sr-744000162221214",
-      "title": "Intern, Account Management, Merchant Growth",
-      "company": "Grab",
-      "location": "Singapore, Singapore",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000162221214-intern-account-management-merchant-growth",
-      "published_at": "2026-11-18T05:18:24.949Z",
       "source_verified": true
     },
     {
