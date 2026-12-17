@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-16T21:08:06.388363+00:00",
+  "generated_at": "2026-12-17T05:58:16.654225+00:00",
   "sources_attempted": 6,
   "sources_healthy": 6,
-  "raw_jobs": 1339,
-  "matching_jobs": 67,
+  "raw_jobs": 1335,
+  "matching_jobs": 65,
   "source_status": [
     {
       "name": "Grab",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 419
+      "jobs": 416
     },
     {
       "name": "Publicis Groupe",
@@ -33,7 +33,7 @@
       "name": "NielsenIQ",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 420
+      "jobs": 419
     },
     {
       "name": "Visa",
@@ -251,15 +251,6 @@
       "source_verified": true
     },
     {
-      "id": "sr-744000167107145",
-      "title": "Associate, Business Development",
-      "company": "Grab",
-      "location": "HCMC, Vietnam",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000167107145-associate-business-development",
-      "published_at": "2026-12-15T08:57:39.260Z",
-      "source_verified": true
-    },
-    {
       "id": "sr-744000144294728",
       "title": "Associate, Business Development - Omni",
       "company": "Grab",
@@ -449,12 +440,12 @@
       "source_verified": true
     },
     {
-      "id": "sr-744000167354119",
+      "id": "sr-744000167593819",
       "title": "Intern, Talent Acquisition",
       "company": "Grab",
       "location": "Singapore, Singapore",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000167354119-intern-talent-acquisition",
-      "published_at": "2026-12-16T02:38:16.382Z",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000167593819-intern-talent-acquisition",
+      "published_at": "2026-12-17T05:55:06.940Z",
       "source_verified": true
     },
     {
@@ -581,15 +572,6 @@
       "location": "Pasig City, Philippines",
       "url": "https://jobs.smartrecruiters.com/Grab/744000153427615-senior-associate-talent-acquisition-business-partner",
       "published_at": "2026-10-05T08:16:12.823Z",
-      "source_verified": true
-    },
-    {
-      "id": "sr-744000141409609",
-      "title": "Senior Data Scientist (Analytics) - Country & Marketing Analytics",
-      "company": "Grab",
-      "location": "Petaling Jaya, Malaysia",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000141409609-senior-data-scientist-analytics-country-marketing-analytics",
-      "published_at": "2026-08-04T05:13:40.715Z",
       "source_verified": true
     },
     {
