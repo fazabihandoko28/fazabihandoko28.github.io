@@ -1,10 +1,12 @@
 {
-  "generated_at": "2026-12-18T07:29:17.310676+00:00",
+  "generated_at": "2026-12-18T14:13:24.502293+00:00",
   "policy": "HIGH_CONFIDENCE_CAUSAL_ONLY",
   "selected_tickers": [
-    "BTPN",
-    "EDGE",
-    "FAPA"
+    "SRTG",
+    "TLKM",
+    "TPIA",
+    "AGII",
+    "BDMN"
   ],
   "catalysts": []
 }
