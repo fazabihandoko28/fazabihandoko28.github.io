@@ -1,12 +1,10 @@
 {
-  "generated_at": "2026-12-17T14:44:04.612375+00:00",
+  "generated_at": "2026-12-18T07:29:17.310676+00:00",
   "policy": "HIGH_CONFIDENCE_CAUSAL_ONLY",
   "selected_tickers": [
-    "ABMM",
-    "AGII",
-    "JRPT",
-    "ACES",
-    "GEMS"
+    "BTPN",
+    "EDGE",
+    "FAPA"
   ],
   "catalysts": []
 }
