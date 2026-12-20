@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-20T05:09:42.207035+00:00",
+  "generated_at": "2026-12-20T12:26:33.434990+00:00",
   "sources_attempted": 6,
   "sources_healthy": 6,
-  "raw_jobs": 1336,
-  "matching_jobs": 64,
+  "raw_jobs": 1339,
+  "matching_jobs": 65,
   "source_status": [
     {
       "name": "Grab",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 413
+      "jobs": 415
     },
     {
       "name": "Publicis Groupe",
@@ -33,7 +33,7 @@
       "name": "NielsenIQ",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 423
+      "jobs": 424
     },
     {
       "name": "Visa",
@@ -113,6 +113,15 @@
       "location": "Jakarta, Indonesia",
       "url": "https://jobs.smartrecruiters.com/Grab/744000160861909-merchant-business-growth-assistant-manager",
       "published_at": "2026-11-10T12:19:27.548Z",
+      "source_verified": true
+    },
+    {
+      "id": "sr-744000168036539",
+      "title": "Merchant Business Growth, Associate",
+      "company": "Grab",
+      "location": "Jakarta, Indonesia",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000168036539-merchant-business-growth-associate",
+      "published_at": "2026-12-20T06:52:36.792Z",
       "source_verified": true
     },
     {
