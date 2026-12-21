@@ -3558,5 +3558,55 @@
     "source": "YAHOO_FINANCE_RESEARCH_ONLY",
     "recorded_at": "2026-12-18T18:16:32.354864+00:00",
     "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "SRTG",
+    "status": "READY",
+    "signal_timestamp": "2026-12-21T00:00:00+00:00",
+    "signal_close": 1785.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-21T21:47:38.912848+00:00",
+    "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "TBIG",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-21T00:00:00+00:00",
+    "signal_close": 1290.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-21T21:47:38.912877+00:00",
+    "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "ICBP",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-21T00:00:00+00:00",
+    "signal_close": 6850.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-21T21:47:38.912887+00:00",
+    "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "PGAS",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-21T00:00:00+00:00",
+    "signal_close": 1560.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-21T21:47:38.912894+00:00",
+    "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "MYOR",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-21T00:00:00+00:00",
+    "signal_close": 1455.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-21T21:47:38.912901+00:00",
+    "outcome": "PENDING"
   }
 ]
