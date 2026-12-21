@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-20T21:40:07.457689+00:00",
+  "generated_at": "2026-12-21T05:46:49.658065+00:00",
   "sources_attempted": 6,
   "sources_healthy": 6,
-  "raw_jobs": 1339,
-  "matching_jobs": 65,
+  "raw_jobs": 1337,
+  "matching_jobs": 66,
   "source_status": [
     {
       "name": "Grab",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 415
+      "jobs": 411
     },
     {
       "name": "Publicis Groupe",
@@ -33,7 +33,7 @@
       "name": "NielsenIQ",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 424
+      "jobs": 426
     },
     {
       "name": "Visa",
@@ -71,12 +71,12 @@
       "source_verified": true
     },
     {
-      "id": "sr-744000167846979",
-      "title": "Intern [GIP] - Marketing & Partnership Execution",
+      "id": "sr-744000168137832",
+      "title": "Intern [GIP] - Marketing & Partnership Execution (Balikpapan)",
       "company": "Grab",
       "location": "Balikpapan, Indonesia",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000167846979-intern-gip-marketing-partnership-execution",
-      "published_at": "2026-12-18T10:13:50.775Z",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000168137832-intern-gip-marketing-partnership-execution-balikpapan",
+      "published_at": "2026-12-21T03:09:53.786Z",
       "source_verified": true
     },
     {
@@ -239,6 +239,15 @@
       "location": "Petaling Jaya, Malaysia",
       "url": "https://jobs.smartrecruiters.com/Grab/744000166402449-assistant-marketing-manager-b2b",
       "published_at": "2026-12-10T09:20:35.181Z",
+      "source_verified": true
+    },
+    {
+      "id": "sr-744000168158915",
+      "title": "Associate Key Account Manager, Regional FMCG Partnerships",
+      "company": "Grab",
+      "location": "Singapore, Singapore",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000168158915-associate-key-account-manager-regional-fmcg-partnerships",
+      "published_at": "2026-12-21T03:49:16.275Z",
       "source_verified": true
     },
     {
