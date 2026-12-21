@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-21T05:46:49.658065+00:00",
+  "generated_at": "2026-12-21T15:33:27.088456+00:00",
   "sources_attempted": 6,
   "sources_healthy": 6,
-  "raw_jobs": 1337,
-  "matching_jobs": 66,
+  "raw_jobs": 1335,
+  "matching_jobs": 67,
   "source_status": [
     {
       "name": "Grab",
@@ -33,7 +33,7 @@
       "name": "NielsenIQ",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 426
+      "jobs": 424
     },
     {
       "name": "Visa",
@@ -77,6 +77,15 @@
       "location": "Balikpapan, Indonesia",
       "url": "https://jobs.smartrecruiters.com/Grab/744000168137832-intern-gip-marketing-partnership-execution-balikpapan",
       "published_at": "2026-12-21T03:09:53.786Z",
+      "source_verified": true
+    },
+    {
+      "id": "sr-744000168181869",
+      "title": "Intern [GIP] - Marketing (Batam)",
+      "company": "Grab",
+      "location": "Batam, Indonesia",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000168181869-intern-gip-marketing-batam",
+      "published_at": "2026-12-21T08:48:24.747Z",
       "source_verified": true
     },
     {
@@ -248,15 +257,6 @@
       "location": "Singapore, Singapore",
       "url": "https://jobs.smartrecruiters.com/Grab/744000168158915-associate-key-account-manager-regional-fmcg-partnerships",
       "published_at": "2026-12-21T03:49:16.275Z",
-      "source_verified": true
-    },
-    {
-      "id": "sr-744000166869539",
-      "title": "Associate Key Account Manager, Regional Restaurant Partnerships",
-      "company": "Grab",
-      "location": "Singapore, Singapore",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000166869539-associate-key-account-manager-regional-restaurant-partnerships",
-      "published_at": "2026-12-14T03:31:01.946Z",
       "source_verified": true
     },
     {
@@ -617,6 +617,15 @@
       "location": "Singapore, Singapore",
       "url": "https://jobs.smartrecruiters.com/Grab/744000155407329-team-lead-merchant-acquisition-f-b",
       "published_at": "2026-10-14T02:50:21.710Z",
+      "source_verified": true
+    },
+    {
+      "id": "sr-744000168249594",
+      "title": "Consulting Senior Manager - CBI & Brand",
+      "company": "NielsenIQ",
+      "location": "Pasig City, Philippines",
+      "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000168249594-consulting-senior-manager-cbi-brand",
+      "published_at": "2026-12-21T14:47:24.903Z",
       "source_verified": true
     },
     {
