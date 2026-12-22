@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-21T18:01:23.442597+00:00",
+  "generated_at": "2026-12-22T08:09:16.015338+00:00",
   "policy": "HIGH_CONFIDENCE_CAUSAL_ONLY",
   "selected_tickers": [
     "TPIA",
+    "ITMG",
     "ACES",
-    "KRYA",
-    "APIC",
-    "ASII"
+    "ASII",
+    "TLKM"
   ],
   "catalysts": []
 }
