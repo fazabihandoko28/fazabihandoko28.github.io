@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-21T15:33:27.088456+00:00",
+  "generated_at": "2026-12-22T00:41:48.558584+00:00",
   "sources_attempted": 6,
   "sources_healthy": 6,
-  "raw_jobs": 1335,
+  "raw_jobs": 1343,
   "matching_jobs": 67,
   "source_status": [
     {
@@ -33,7 +33,7 @@
       "name": "NielsenIQ",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 424
+      "jobs": 432
     },
     {
       "name": "Visa",
@@ -80,21 +80,21 @@
       "source_verified": true
     },
     {
-      "id": "sr-744000168181869",
+      "id": "sr-744000168291109",
       "title": "Intern [GIP] - Marketing (Batam)",
       "company": "Grab",
       "location": "Batam, Indonesia",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000168181869-intern-gip-marketing-batam",
-      "published_at": "2026-12-21T08:48:24.747Z",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000168291109-intern-gip-marketing-batam",
+      "published_at": "2026-12-21T18:05:25.745Z",
       "source_verified": true
     },
     {
-      "id": "sr-744000167847719",
-      "title": "Intern [GIP]- Marketing & Partnership Execution",
+      "id": "sr-744000168290879",
+      "title": "Intern [GIP]- Marketing & Partnership Execution (Manado)",
       "company": "Grab",
       "location": "Manado, Indonesia",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000167847719-intern-gip-marketing-partnership-execution",
-      "published_at": "2026-12-18T10:16:58.984Z",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000168290879-intern-gip-marketing-partnership-execution-manado",
+      "published_at": "2026-12-21T18:02:59.308Z",
       "source_verified": true
     },
     {
