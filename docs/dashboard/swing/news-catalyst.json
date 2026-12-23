@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T07:59:34.930556+00:00",
+  "generated_at": "2026-12-23T15:33:33.401801+00:00",
   "policy": "HIGH_CONFIDENCE_CAUSAL_ONLY",
   "selected_tickers": [
-    "ABMM",
-    "PGAS",
-    "MPMX",
-    "NISP",
-    "ASII"
+    "SIDO",
+    "AGII",
+    "BTPS",
+    "LPPF",
+    "ABMM"
   ],
   "catalysts": []
 }
