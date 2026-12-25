@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T06:11:23.837927+00:00",
+  "generated_at": "2026-12-25T13:56:03.822058+00:00",
   "sources_attempted": 6,
   "sources_healthy": 6,
-  "raw_jobs": 1338,
-  "matching_jobs": 67,
+  "raw_jobs": 1340,
+  "matching_jobs": 68,
   "source_status": [
     {
       "name": "Grab",
@@ -33,7 +33,7 @@
       "name": "NielsenIQ",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 422
+      "jobs": 424
     },
     {
       "name": "Visa",
@@ -149,6 +149,15 @@
       "location": "Jakarta, Indonesia",
       "url": "https://jobs.smartrecruiters.com/Grab/744000163969499-regional-marketing-manager-brand-social",
       "published_at": "2026-11-27T06:48:09.063Z",
+      "source_verified": true
+    },
+    {
+      "id": "sr-744000168970669",
+      "title": "[COR] Social Media Intern",
+      "company": "Bosch Group",
+      "location": "Ho Chi Minh, Vietnam",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168970669-cor-social-media-intern",
+      "published_at": "2026-12-25T08:06:24.243Z",
       "source_verified": true
     },
     {
