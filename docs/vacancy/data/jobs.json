@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-27T13:26:41.837332+00:00",
+  "generated_at": "2026-12-27T22:21:22.980693+00:00",
   "sources_attempted": 6,
   "sources_healthy": 6,
-  "raw_jobs": 1341,
+  "raw_jobs": 1339,
   "matching_jobs": 68,
   "source_status": [
     {
@@ -33,7 +33,7 @@
       "name": "NielsenIQ",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 425
+      "jobs": 423
     },
     {
       "name": "Visa",
