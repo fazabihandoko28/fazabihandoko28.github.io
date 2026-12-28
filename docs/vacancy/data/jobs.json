@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T22:21:22.980693+00:00",
+  "generated_at": "2026-12-28T06:45:34.775628+00:00",
   "sources_attempted": 6,
   "sources_healthy": 6,
-  "raw_jobs": 1339,
-  "matching_jobs": 68,
+  "raw_jobs": 1337,
+  "matching_jobs": 67,
   "source_status": [
     {
       "name": "Grab",
@@ -33,7 +33,7 @@
       "name": "NielsenIQ",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 423
+      "jobs": 421
     },
     {
       "name": "Visa",
@@ -473,15 +473,6 @@
       "location": "Petaling Jaya, Malaysia",
       "url": "https://jobs.smartrecruiters.com/Grab/744000157402698-lead-data-scientist-analytics-digital-marketing",
       "published_at": "2026-10-23T07:38:08.626Z",
-      "source_verified": true
-    },
-    {
-      "id": "sr-744000152892756",
-      "title": "Lead Product Marketing Manager",
-      "company": "Grab",
-      "location": "Petaling Jaya, Malaysia",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000152892756-lead-product-marketing-manager",
-      "published_at": "2026-10-01T10:20:24.710Z",
       "source_verified": true
     },
     {
