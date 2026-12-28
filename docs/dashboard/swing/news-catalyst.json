@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-25T15:52:13.959850+00:00",
+  "generated_at": "2026-12-28T08:58:49.742704+00:00",
   "policy": "HIGH_CONFIDENCE_CAUSAL_ONLY",
   "selected_tickers": [
-    "AGII",
     "ABMM",
-    "SRTG",
     "BTPS",
-    "ACES"
+    "EXCL",
+    "UNTR",
+    "WIIM"
   ],
   "catalysts": []
 }
