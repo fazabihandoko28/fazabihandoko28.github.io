@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-28T22:33:29.044147+00:00",
+  "generated_at": "2026-12-29T07:15:02.880852+00:00",
   "sources_attempted": 6,
   "sources_healthy": 6,
-  "raw_jobs": 1337,
-  "matching_jobs": 68,
+  "raw_jobs": 1331,
+  "matching_jobs": 67,
   "source_status": [
     {
       "name": "Grab",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 410
+      "jobs": 405
     },
     {
       "name": "Publicis Groupe",
@@ -33,7 +33,7 @@
       "name": "NielsenIQ",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 427
+      "jobs": 426
     },
     {
       "name": "Visa",
@@ -59,15 +59,6 @@
       "location": "Medan, Indonesia",
       "url": "https://jobs.smartrecruiters.com/Grab/744000122667128-city-partnership-assistant-manager-medan",
       "published_at": "2026-04-24T12:06:12.866Z",
-      "source_verified": true
-    },
-    {
-      "id": "sr-744000166575899",
-      "title": "Country GrabKios Commercial Manager",
-      "company": "Grab",
-      "location": "Jakarta, Indonesia",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000166575899-country-grabkios-commercial-manager",
-      "published_at": "2026-12-11T02:51:34.087Z",
       "source_verified": true
     },
     {
@@ -161,12 +152,12 @@
       "source_verified": true
     },
     {
-      "id": "sr-744000168970669",
+      "id": "sr-744000169185500",
       "title": "[COR] Social Media Intern",
       "company": "Bosch Group",
       "location": "Ho Chi Minh, Vietnam",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168970669-cor-social-media-intern",
-      "published_at": "2026-12-25T08:06:24.243Z",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169185500-cor-social-media-intern",
+      "published_at": "2026-12-29T02:46:09.027Z",
       "source_verified": true
     },
     {
@@ -242,15 +233,6 @@
       "source_verified": true
     },
     {
-      "id": "sr-744000159539640",
-      "title": "Assistant Marketing Manager",
-      "company": "Grab",
-      "location": "Pasig City, Philippines",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000159539640-assistant-marketing-manager",
-      "published_at": "2026-11-04T02:39:56.388Z",
-      "source_verified": true
-    },
-    {
       "id": "sr-744000166883041",
       "title": "Assistant Marketing Manager - Mobility Expansion, Vietnam",
       "company": "Grab",
@@ -275,6 +257,15 @@
       "location": "Petaling Jaya, Malaysia",
       "url": "https://jobs.smartrecruiters.com/Grab/744000166402449-assistant-marketing-manager-b2b",
       "published_at": "2026-12-10T09:20:35.181Z",
+      "source_verified": true
+    },
+    {
+      "id": "sr-744000169186719",
+      "title": "Assistant Marketing Manager, Brand and Social",
+      "company": "Grab",
+      "location": "Pasig City, Philippines",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000169186719-assistant-marketing-manager-brand-and-social",
+      "published_at": "2026-12-29T03:19:22.621Z",
       "source_verified": true
     },
     {
