@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-30T06:38:02.173037+00:00",
+  "generated_at": "2026-12-30T19:37:37.740667+00:00",
   "sources_attempted": 6,
   "sources_healthy": 6,
-  "raw_jobs": 1330,
-  "matching_jobs": 66,
+  "raw_jobs": 1329,
+  "matching_jobs": 64,
   "source_status": [
     {
       "name": "Grab",
@@ -33,7 +33,7 @@
       "name": "NielsenIQ",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 426
+      "jobs": 425
     },
     {
       "name": "Visa",
@@ -428,24 +428,6 @@
       "location": "Bangkok, Thailand",
       "url": "https://jobs.smartrecruiters.com/Grab/744000167084124-grabfood-marketing-associate",
       "published_at": "2026-12-15T04:22:38.737Z",
-      "source_verified": true
-    },
-    {
-      "id": "sr-744000149795174",
-      "title": "Intern, Commercial Enablement, Sales Enablement",
-      "company": "Grab",
-      "location": "Singapore, Singapore",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000149795174-intern-commercial-enablement-sales-enablement",
-      "published_at": "2026-09-16T07:57:51.253Z",
-      "source_verified": true
-    },
-    {
-      "id": "sr-744000168705989",
-      "title": "Intern, Talent Acquisition",
-      "company": "Grab",
-      "location": "Singapore, Singapore",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000168705989-intern-talent-acquisition",
-      "published_at": "2026-12-23T09:33:37.737Z",
       "source_verified": true
     },
     {
