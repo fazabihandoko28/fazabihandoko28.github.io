@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T08:46:48.904784+00:00",
+  "generated_at": "2026-12-30T16:40:32.088503+00:00",
   "policy": "HIGH_CONFIDENCE_CAUSAL_ONLY",
   "selected_tickers": [
-    "SIDO",
-    "CLEO",
+    "IRRA",
+    "JSMR",
     "LPKR",
-    "TAPG",
-    "WIIM"
+    "SPTO",
+    "ASSA"
   ],
   "catalysts": [
     {
