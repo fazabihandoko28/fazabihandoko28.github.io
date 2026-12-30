@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-29T20:01:34.179419+00:00",
+  "generated_at": "2026-12-30T06:38:02.173037+00:00",
   "sources_attempted": 6,
   "sources_healthy": 6,
-  "raw_jobs": 1333,
+  "raw_jobs": 1330,
   "matching_jobs": 66,
   "source_status": [
     {
@@ -33,7 +33,7 @@
       "name": "NielsenIQ",
       "provider": "smartrecruiters",
       "ok": true,
-      "jobs": 429
+      "jobs": 426
     },
     {
       "name": "Visa",
@@ -494,12 +494,12 @@
       "source_verified": true
     },
     {
-      "id": "sr-744000167822939",
+      "id": "sr-744000169353009",
       "title": "Merchant Growth Manager, Scaled",
       "company": "Grab",
       "location": "Singapore, Singapore",
-      "url": "https://jobs.smartrecruiters.com/Grab/744000167822939-merchant-growth-manager-scaled",
-      "published_at": "2026-12-18T08:22:09.242Z",
+      "url": "https://jobs.smartrecruiters.com/Grab/744000169353009-merchant-growth-manager-scaled",
+      "published_at": "2026-12-30T03:07:28.554Z",
       "source_verified": true
     },
     {
