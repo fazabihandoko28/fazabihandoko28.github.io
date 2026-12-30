@@ -3758,5 +3758,55 @@
     "source": "YAHOO_FINANCE_RESEARCH_ONLY",
     "recorded_at": "2026-12-28T23:28:36.613544+00:00",
     "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "MIKA",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-29T00:00:00+00:00",
+    "signal_close": 1415.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-30T20:22:41.268150+00:00",
+    "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "ASII",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-29T00:00:00+00:00",
+    "signal_close": 5500.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-30T20:22:41.268176+00:00",
+    "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "BTPS",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-29T00:00:00+00:00",
+    "signal_close": 1095.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-30T20:22:41.268185+00:00",
+    "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "TBIG",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-29T00:00:00+00:00",
+    "signal_close": 1340.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-30T20:22:41.268192+00:00",
+    "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "UNTR",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-29T00:00:00+00:00",
+    "signal_close": 24100.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-30T20:22:41.268199+00:00",
+    "outcome": "PENDING"
   }
 ]
