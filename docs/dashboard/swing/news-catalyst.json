@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T08:44:55.314586+00:00",
+  "generated_at": "2026-12-31T16:52:29.160819+00:00",
   "policy": "HIGH_CONFIDENCE_CAUSAL_ONLY",
   "selected_tickers": [
     "IRRA",
@@ -8,17 +8,5 @@
     "SPTO",
     "ASSA"
   ],
-  "catalysts": [
-    {
-      "scope": "IHSG",
-      "direction": "NEGATIVE",
-      "confidence": "HIGH",
-      "score": 7,
-      "headline": "IHSG Berbalik Melemah Setelah Sempat Menguat pada Awal Sesi - cwibc.co.id",
-      "source": "cwibc.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BT3VBZnJYcFZsQVpZQzVPbnVtTzFTY0hWcmUxTk13WkpZUE1yYUt5aE5MV3FqckxsSjlWZGplQUVyOVdvZlhacE5ydDdPWnNncFA2Smh0VEo3QjhiUzJndlNNX0dWaVB3ZWc?oc=5",
-      "published_at": "2026-12-30T02:28:47+00:00",
-      "note": "Likely index news catalyst based on explicit causal headline language. Hidden when causal evidence is weak."
-    }
-  ]
+  "catalysts": []
 }
