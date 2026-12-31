@@ -3808,5 +3808,55 @@
     "source": "YAHOO_FINANCE_RESEARCH_ONLY",
     "recorded_at": "2026-12-30T20:22:41.268199+00:00",
     "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "SIDO",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-30T00:00:00+00:00",
+    "signal_close": 358.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-31T20:39:05.147355+00:00",
+    "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "SRTG",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-30T00:00:00+00:00",
+    "signal_close": 1555.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-31T20:39:05.147376+00:00",
+    "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "ASII",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-30T00:00:00+00:00",
+    "signal_close": 5525.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-31T20:39:05.147384+00:00",
+    "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "INTP",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-30T00:00:00+00:00",
+    "signal_close": 5925.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-31T20:39:05.147389+00:00",
+    "outcome": "PENDING"
+  },
+  {
+    "market": "BEI",
+    "symbol": "TBIG",
+    "status": "WAIT",
+    "signal_timestamp": "2026-12-30T00:00:00+00:00",
+    "signal_close": 1340.0,
+    "source": "YAHOO_FINANCE_RESEARCH_ONLY",
+    "recorded_at": "2026-12-31T20:39:05.147395+00:00",
+    "outcome": "PENDING"
   }
 ]
