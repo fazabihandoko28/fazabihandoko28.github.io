@@ -7,9 +7,9 @@
   "change_pct": 0.603,
   "market_date": "2026-12-30",
   "quote_at": "2026-12-30T00:00:00+07:00",
-  "updated_at": "2027-01-01T16:36:03.478687+07:00",
+  "updated_at": "2027-01-02T00:34:20.300982+07:00",
   "quote_type": "LAST_CLOSE",
-  "market_state": "CLOSED_HOLIDAY",
+  "market_state": "CLOSED_WEEKEND",
   "stale": true,
   "policy": "LIVE_WHEN_OPEN_LAST_CLOSE_WHEN_CLOSED"
 }
